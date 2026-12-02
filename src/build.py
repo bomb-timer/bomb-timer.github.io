@@ -123,7 +123,7 @@ def app_html(h1, world, bomb):
   <div class="world" id="world" aria-hidden="true"></div>
   <div class="tint" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div>
   <div class="topbar">
-    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span>Bomb Timer</span></a>
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer<small>by Dhaval Patel</small></span></a>
     <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
     <button type="button" class="ibtn" id="sound" aria-label="Sound: loud"><svg class="ic" id="sndIc" viewBox="0 0 24 24" aria-hidden="true" focusable="false"></svg><span class="sr" id="sndTx">Loud</span></button>
     <button type="button" class="ibtn" id="fsBtn" aria-label="Full screen" aria-pressed="false">{svg("fs")}</button>
@@ -272,16 +272,16 @@ def activity_grid(cur):
 
 def site_header():
     return f"""<header class="page-top"><div class="topbar">
-  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span>Bomb Timer</span></a>
+  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer<small>by Dhaval Patel</small></span></a>
   <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
 </div></header>"""
 
 
 def footer():
     return f"""<footer><div class="in">
-  <p>Bomb Timer is a free countdown tool by <a href="{PNP}/">Pass and Play Games</a>, made by {AUTHOR} in Adelaide, Australia. Free, with no ads and no sign-up.</p>
+  <p>Bomb Timer is a free countdown tool made by {AUTHOR}. Free, with no ads and no sign-up.</p>
   <nav aria-label="Site"><a href="/">Bomb timer</a><a href="/faq/">FAQ</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
-  <nav aria-label="Pass and Play Games"><a href="{PNP}/">Pass and Play Games</a><a href="{PNP}/party-games">Party games for one phone</a><a href="{PNP}/tools/timer">Sand timer and turn timer</a></nav>
+  <nav aria-label="More free games"><span class="navlbl">More free games:</span><a href="{PNP}/">Pass and Play Games</a><a href="https://chess.passandplaygames.com/">Chess Pass and Play</a><a href="https://checkers-pass-and-play.netlify.app/">Checkers Pass &amp; Play</a></nav>
 </div></footer>"""
 
 
@@ -469,7 +469,7 @@ def main():
             "## Timer lengths"] + [f"- [{by[length_slug(s)]['h1']}]({url_of(length_slug(s))})" for s, _ in LENGTHS if length_slug(s) in by] + \
            ["", "## Activity timers"] + [f"- [{by[s]['h1']}]({url_of(s)})" for s, _, _ in ACTIVITIES if s in by] + \
            ["", "## Help", f"- [FAQ]({SITE}/faq/)", f"- [About]({SITE}/about/)", "", "## Related",
-            f"- [Pass and Play Games]({PNP}/): free board and party games for one shared phone", f"- [Hot Potato word game]({PNP}/hot-potato)"]
+            f"- [Pass and Play Games]({PNP}/): free board and party games for one shared phone", f"- [Hot Potato word game]({PNP}/hot-potato)", "- [Chess Pass and Play](https://chess.passandplaygames.com/): chess for two players on one device", "- [Checkers Pass & Play](https://checkers-pass-and-play.netlify.app/): free two-player checkers"]
     (ROOT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8", newline="\n")
 
     rel = sorted(set([vhash(f) for f in out_files] + list(vers.values())))

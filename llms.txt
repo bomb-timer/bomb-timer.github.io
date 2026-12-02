@@ -45,3 +45,5 @@ Key facts:
 ## Related
 - [Pass and Play Games](https://passandplaygames.com/): free board and party games for one shared phone
 - [Hot Potato word game](https://passandplaygames.com/hot-potato)
+- [Chess Pass and Play](https://chess.passandplaygames.com/): chess for two players on one device
+- [Checkers Pass & Play](https://checkers-pass-and-play.netlify.app/): free two-player checkers
