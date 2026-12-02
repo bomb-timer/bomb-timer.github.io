@@ -1,126 +1,126 @@
 {
  "": {
-  "hash": "ba3803ed75d6d0e46f567bd47a1fd4116d37809e",
+  "hash": "6c87dc26831e5a7d41d6cac400d70197c518f632",
   "date": "2026-12-02"
  },
  "10-second-bomb-timer": {
-  "hash": "353d184177ac895b0adf78d4220a609181a1c466",
+  "hash": "8460e271521b8cc6b882710e92216b6a2fc42f90",
   "date": "2026-12-02"
  },
  "15-second-bomb-timer": {
-  "hash": "f9eea44484c6564edf7915068c2dd1f8ed0027cf",
+  "hash": "501ed5f997157a334a8805cb4b5d2838673d9b4a",
   "date": "2026-12-02"
  },
  "30-second-bomb-timer": {
-  "hash": "ccfeb8c100030dddf0efa08a24753429dc286872",
+  "hash": "41bca3e1fe933812ddbeff4ffa282d52985b178f",
   "date": "2026-12-02"
  },
  "45-second-bomb-timer": {
-  "hash": "07897e0a4157568d09e03c92eff523218ca10944",
+  "hash": "bc59d6146a602057d14e8c6bb46dda8533f55402",
   "date": "2026-12-02"
  },
  "1-minute-bomb-timer": {
-  "hash": "80d82fccaec998bda03496444d6c1641f7ebe2a6",
+  "hash": "5b066bcabf9e5c4153501b6bf2f6c98bf6406a15",
   "date": "2026-12-02"
  },
  "2-minute-bomb-timer": {
-  "hash": "2c82d615a549e79ec859b71257d01a7560a3d2c4",
+  "hash": "dc20ea3cb0367b92c8263898c325b9c88c6dc6e5",
   "date": "2026-12-02"
  },
  "3-minute-bomb-timer": {
-  "hash": "04ec94ba55cf9116ead9e9e9b68fc95ace188c41",
+  "hash": "069b8e200abf4f76176991a259304121f44f1ffb",
   "date": "2026-12-02"
  },
  "4-minute-bomb-timer": {
-  "hash": "b8b6f108b34438384f9541e19fbd02742e288851",
+  "hash": "8cef4aaa49f735a3199a9c928188044d1998f355",
   "date": "2026-12-02"
  },
  "5-minute-bomb-timer": {
-  "hash": "175c26c32f7a78cdb63fa16e8af4d83d5d046ecb",
+  "hash": "3d495342ae1e16f016d53cdb6f96b43576f31333",
   "date": "2026-12-02"
  },
  "6-minute-bomb-timer": {
-  "hash": "f423387053faa45b43a684b3cbec697fdee2c188",
+  "hash": "bf31fca2796d804e418b974178edff859f8e1f52",
   "date": "2026-12-02"
  },
  "8-minute-bomb-timer": {
-  "hash": "c5330829dac225efe0576361b4fcee926c9281db",
+  "hash": "4fc21f58b20d844c3eee0f3b6dc97c7f0e8e93e4",
   "date": "2026-12-02"
  },
  "10-minute-bomb-timer": {
-  "hash": "2d27b5d887d07fb97e0d33cb142a983465342ba2",
+  "hash": "1cbfb6261dd7c659661e11b734ac26bfab22c136",
   "date": "2026-12-02"
  },
  "15-minute-bomb-timer": {
-  "hash": "1f7c076b471008f7aeec6b1c729079871cd3d4ca",
+  "hash": "54c6dcf286c8f9729fd86ec2480dc5cbf23f1e41",
   "date": "2026-12-02"
  },
  "20-minute-bomb-timer": {
-  "hash": "8b9d53c68190ef741af364134e35ceedae761ffa",
+  "hash": "d66ef7f0dc11b272216d96dad606d0dd14e7750f",
   "date": "2026-12-02"
  },
  "30-minute-bomb-timer": {
-  "hash": "176f5690d46cbf9e33dd5e45817e9b54bf439891",
+  "hash": "70493a7e10c2cb02c1e8495953107d6f2c81d54a",
   "date": "2026-12-02"
  },
  "1-hour-bomb-timer": {
-  "hash": "9469f656dbd57c9c3bbe77b94102e9fc4f93f547",
+  "hash": "155839cd5cc923ba69a93060c0811faedd6452da",
   "date": "2026-12-02"
  },
  "hot-potato-timer": {
-  "hash": "2aebc9bbd254fd1835302c3f40ad8b6736d0e4a8",
+  "hash": "4009d60043b83d5578f7c05845368ab902858b75",
   "date": "2026-12-02"
  },
  "dynamite-timer": {
-  "hash": "88a9580c9ae2992c7ea982fbf3d302e94f106121",
+  "hash": "2c35d2ac77c20e68891254fcebf54344d18656cf",
   "date": "2026-12-02"
  },
  "classroom-timer": {
-  "hash": "45223a246d378ec72ec52c3e56aa7de4e7a07057",
+  "hash": "26734476218e99ae599c153463f91898fa3cbfe3",
   "date": "2026-12-02"
  },
  "cleanup-timer": {
-  "hash": "5111861e40672300cc0cc933d80d076ba0cf2b19",
+  "hash": "3b901e55f214dff85d1bd531ea478bd7ea366d24",
   "date": "2026-12-02"
  },
  "quiz-timer": {
-  "hash": "7cf08688fb246c060f67f9b493a2ea6c2ba6883a",
+  "hash": "8e4705e0b5987090bbc929e12c91b1b76a04b6f4",
   "date": "2026-12-02"
  },
  "transition-timer": {
-  "hash": "e224bb2b5d19750d97ccb99133e0270ff5a63e72",
+  "hash": "c9459b4ef37f889b43b540382a40c2dc7f75e7ff",
   "date": "2026-12-02"
  },
  "minute-to-win-it-timer": {
-  "hash": "5dc9ccc4e0d260457898d2b89ad014f1a544fa42",
+  "hash": "cfb2292a5925a9275bff7755a1f4af7ab73ad8b4",
   "date": "2026-12-02"
  },
  "halloween-timer": {
-  "hash": "708c867c2a7ef19901e67719a18e3a0f7cf695fe",
+  "hash": "f13a7fdb7b90e191cf509710f6d9c703c139caae",
   "date": "2026-12-02"
  },
  "christmas-timer": {
-  "hash": "db59bf067ffc5ae660f212c68af1a13d18097929",
+  "hash": "82b906e0bfdf1377e731677a55327e1b6166da35",
   "date": "2026-12-02"
  },
  "faq": {
-  "hash": "8d891ca97f68537cb46b0327cd983a4f4761d338",
+  "hash": "4d386bd69ac7a914dd86863363425b45ebeba995",
   "date": "2026-12-02"
  },
  "about": {
-  "hash": "02bf0842e5c041174af8ea618bc88098a63c6c40",
+  "hash": "4bc4925313d84e95b290f12d1d746102fc799179",
   "date": "2026-12-02"
  },
  "contact": {
-  "hash": "292a7053ff5235206124a9727b1c20ba2b57e1a7",
+  "hash": "3d03eefa8ffef07cfbf4530b608ea7b3e13ee65b",
   "date": "2026-12-02"
  },
  "privacy": {
-  "hash": "add9b3a5c2f029cf4a85dc6b52d0471cd0d101b9",
+  "hash": "a67c4ff8d96093b15077d3062867acda0305fcfd",
   "date": "2026-12-02"
  },
  "terms": {
-  "hash": "aaf45cb5a76cbe4b31acbc6245f8fea8730b61bf",
+  "hash": "5fda7e1621270fa97fa88e9547c75cd701e39f72",
   "date": "2026-12-02"
  }
 }

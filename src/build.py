@@ -14,6 +14,9 @@ PNP = "https://passandplaygames.com"
 TODAY = datetime.date.today().isoformat()
 AUTHOR = "Dhaval Patel"
 ORG_ID = PNP + "/#organization"
+SCRIPTS = ["vendor/gsap.min.js", "art-legacy.js", "art.js", "fx.js", "app.js"]
+CHAR_NAMES = [("classic", "Classic Bomb"), ("dynamite", "Dynamite"), ("potato", "Hot Potato"), ("pumpkin", "Pumpkin"), ("ornament", "Ornament"), ("cherry", "Cherry Bomb"), ("robo", "Robo Bomb"), ("beach", "Beach Ball")]
+WORLD_NAMES = [("night", "Night"), ("classroom", "Classroom"), ("space", "Outer Space"), ("kitchen", "Kitchen"), ("haunted", "Haunted House"), ("snowy", "Snowy Village"), ("party", "Party"), ("beach", "Beach"), ("canyon", "Desert Canyon"), ("plain", "Plain")]
 INDEXNOW_KEY = "6f1c2b9e8d4a47f3b5e0c7a9d2f81e64"
 
 LENGTHS = [(10, "10 sec"), (15, "15 sec"), (30, "30 sec"), (45, "45 sec"), (60, "1 min"), (120, "2 min"), (180, "3 min"),
@@ -74,36 +77,77 @@ def strip_tags(s):
 
 
 ICON = {
-    "reset": '<path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
-    "bomb": '<circle cx="10" cy="14" r="7" fill="currentColor"/><path d="M14 8l2-2M17 3l1 2M20 6l-2 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
-    "world": '<rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 16l5-5 4 4 3-3 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
-    "more": '<circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
-    "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
-    "chat": '<path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
-    "share": '<path d="M12 3v12M7 8l5-5 5 5M5 14v5h14v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+    "reset": '<path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4.5H9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',
+    "bomb": '<circle cx="10" cy="14" r="6.5" fill="currentColor"/><path d="M13.5 8.5l2-2M17 3.5l.8 1.8M20.5 6.5l-1.8.6M19 2.5l-.5 1.5" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
+    "world": '<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.25"/><path d="M3.5 16l5-5 4 4 3-3 5 5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round"/><circle cx="16" cy="9" r="1.6" fill="currentColor"/>',
+    "more": '<circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2.25"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
+    "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
+    "chat": '<path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round"/>',
+    "share": '<path d="M12 3v12M7 8l5-5 5 5M5 14v5h14v-5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>',
+    "close": '<path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.75" stroke-linecap="round"/>',
+    "menu": '<path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
+    "fs": '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',
+    "down": '<path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>',
 }
+CHAR_HOME = {"classic": "night", "dynamite": "canyon", "potato": "kitchen", "pumpkin": "haunted", "ornament": "snowy", "cherry": "party", "robo": "space", "beach": "beach"}
 
 
 def svg(name, cls="ic"):
     return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{ICON[name]}</svg>'
 
 
-APP_HTML = f"""<section class="app" id="app" aria-label="Bomb timer">
-  <div class="modes" role="group" aria-label="Timer mode">
-    <button type="button" id="mTimer" aria-pressed="true">Timer</button>
-    <button type="button" id="mHidden" aria-pressed="false">Hidden fuse</button>
+def starburst():
+    import math
+
+    def pts(n, r1, r2, jit):
+        out = []
+        for i in range(n * 2):
+            r = r1 if i % 2 == 0 else r2
+            r *= 1 + (jit if i % 4 == 0 else -jit if i % 4 == 2 else 0)
+            a = math.pi * i / n - math.pi / 2
+            out.append(f"{300 + r * math.cos(a):.0f},{200 + r * math.sin(a) * 0.72:.0f}")
+        return " ".join(out)
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="5"/>' for x in range(150, 460, 26) for y in range(110, 300, 26)
+                   if (x - 300) ** 2 + ((y - 200) / 0.72) ** 2 < 150 ** 2)
+    return (f'<svg viewBox="0 0 600 400" aria-hidden="true" focusable="false"><polygon points="{pts(14, 290, 175, .08)}" fill="#FF5A36" stroke="#1D1A39" stroke-width="10" stroke-linejoin="round"/>'
+            f'<polygon points="{pts(14, 220, 150, .06)}" fill="#FFD23F" stroke="#1D1A39" stroke-width="7" stroke-linejoin="round"/>'
+            f'<g fill="#FF5A36" opacity=".35">{dots}</g></svg>')
+
+
+def close_btn():
+    return f'<button type="button" class="ibtn x" data-close aria-label="Close">{svg("close")}</button>'
+
+
+def app_html(h1, world, bomb):
+    return f"""<section class="scene" id="app" aria-label="Bomb timer" data-world="{world}">
+  <div class="world" id="world" aria-hidden="true"></div>
+  <div class="tint" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div>
+  <div class="topbar">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span>Bomb Timer</span></a>
+    <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
+    <button type="button" class="ibtn" id="sound" aria-label="Sound: loud"><svg class="ic" id="sndIc" viewBox="0 0 24 24" aria-hidden="true" focusable="false"></svg><span class="sr" id="sndTx">Loud</span></button>
+    <button type="button" class="ibtn" id="fsBtn" aria-label="Full screen" aria-pressed="false">{svg("fs")}</button>
+    <button type="button" class="ibtn" id="menuBtn" aria-label="Menu">{svg("menu")}</button>
   </div>
+  <h1 class="scene-h1">{e(h1)}</h1>
   <div class="stage idle" id="stage" data-ex="calm" data-heat="calm">
-    <div class="world" id="world"></div>
-    <button type="button" class="bomb" id="bomb" aria-label="Start the timer"></button>
+    <div class="scorch" id="scorch" aria-hidden="true"></div>
+    <img class="poster" src="/assets/pre/char-{bomb}.svg" width="400" height="440" alt="" fetchpriority="high">
+    <button type="button" class="char" id="bomb" aria-label="Start the timer"></button>
+    <p class="bubble" id="hint">Tap me to start</p>
+    <p class="count5" id="count5" aria-hidden="true"></p>
+    <p class="floattext" id="floatText" aria-hidden="true"></p>
     <canvas class="fx" id="fx" aria-hidden="true"></canvas>
-    <div class="flash" aria-hidden="true"></div>
-    <div class="boomword" aria-hidden="true"><b>BOOM!</b></div>
+    <div class="boomword" id="boomWord" aria-hidden="true">{starburst()}<b>BOOM!</b></div>
+    <div class="side r">
+      <button type="button" class="rbtn" id="pickBomb" aria-label="Choose a bomb">{svg("bomb")}</button>
+      <button type="button" class="rbtn" id="pickWorld" aria-label="Choose a world">{svg("world")}</button>
+    </div>
     <div class="end" id="end" hidden>
-      <p class="end-t">BOOM! Time's up</p>
+      <p class="end-t">BOOM! Time&#39;s up</p>
       <p class="end-s" id="endSub"></p>
       <div class="end-b">
-        <button type="button" class="btn go" id="again">Run again</button>
+        <button type="button" class="btn primary" id="again">Run again</button>
         <button type="button" class="btn" id="change">Change time</button>
       </div>
       <div class="end-share">
@@ -111,55 +155,61 @@ APP_HTML = f"""<section class="app" id="app" aria-label="Bomb timer">
         <button type="button" class="btn" data-share="wa">{svg("chat")}WhatsApp</button>
       </div>
     </div>
-    <p class="hint" id="hint">Tap the bomb to start</p>
-    <noscript><p class="hint">Turn on JavaScript to run the timer.</p></noscript>
+    <noscript><p class="bubble">Turn on JavaScript to run the timer.</p></noscript>
   </div>
-  <div class="chips" id="presets" role="group" aria-label="Timer length"></div>
-  <div class="chips" id="ranges" role="group" aria-label="Random fuse range" hidden></div>
-  <form class="custom" id="customT" hidden novalidate>
-    <label>Minutes <input type="number" id="cMin" inputmode="numeric" min="0" max="60" value="0"></label>
-    <label>Seconds <input type="number" id="cSec" inputmode="numeric" min="0" max="59" value="45"></label>
-    <button type="submit" class="btn">Set time</button>
-    <p class="msg" id="cMsg" role="alert"></p>
-  </form>
-  <form class="custom" id="customR" hidden novalidate>
-    <label>Shortest (seconds) <input type="number" id="rMin" inputmode="numeric" min="5" max="3600" value="20"></label>
-    <label>Longest (seconds) <input type="number" id="rMax" inputmode="numeric" min="5" max="3600" value="60"></label>
-    <button type="submit" class="btn">Set range</button>
-    <p class="msg" id="rMsg" role="alert"></p>
-  </form>
-  <div class="row main" id="mainRow">
-    <button type="button" class="btn" id="minus" aria-label="Minus 30 seconds">−30 s</button>
-    <button type="button" class="btn go" id="go">Start</button>
-    <button type="button" class="btn" id="plus" aria-label="Plus 30 seconds">+30 s</button>
-  </div>
-  <div class="row tools">
-    <button type="button" class="btn tool" id="reset">{svg("reset")}<span>Reset</span></button>
-    <button type="button" class="btn tool" id="sound" aria-label="Sound: loud"><svg class="ic" id="sndIc" viewBox="0 0 24 24" aria-hidden="true" focusable="false"></svg><span id="sndTx">Sound</span></button>
-    <button type="button" class="btn tool" id="pickBomb">{svg("bomb")}<span>Bomb</span></button>
-    <button type="button" class="btn tool" id="pickWorld">{svg("world")}<span>World</span></button>
-    <button type="button" class="btn tool" id="more">{svg("more")}<span>Settings</span></button>
+  <div class="controls">
+    <div class="modes" role="group" aria-label="Timer mode">
+      <button type="button" id="mTimer" aria-pressed="true">Timer</button>
+      <button type="button" id="mHidden" aria-pressed="false">Hidden fuse</button>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Timer length"></div>
+    <div class="chips" id="ranges" role="group" aria-label="Random fuse range" hidden></div>
+    <div class="dock" id="dock">
+      <button type="button" class="key" id="reset" aria-label="Reset">{svg("reset")}<span class="lbl">Reset</span></button>
+      <button type="button" class="key" id="minus" aria-label="Minus 30 seconds"><b>−30</b><span class="lbl">s</span></button>
+      <button type="button" class="key go" id="go"><svg class="ic" id="goIc" viewBox="0 0 24 24" aria-hidden="true" focusable="false"></svg><span id="goTx">Start</span></button>
+      <button type="button" class="key" id="plus" aria-label="Plus 30 seconds"><b>+30</b><span class="lbl">s</span></button>
+      <button type="button" class="key" id="more" aria-label="Settings">{svg("more")}<span class="lbl">Settings</span></button>
+    </div>
+    <a class="below" href="#about-timer">How it works{svg("down")}</a>
   </div>
   <p class="sr" id="live" aria-live="polite"></p>
-  <dialog id="dlgBomb" aria-labelledby="dlgBombH"><div class="dlg-h"><h2 id="dlgBombH">Choose a bomb</h2><button type="button" class="x" data-close aria-label="Close">✕</button></div>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <div class="flash" aria-hidden="true"></div>
+  <dialog id="dlgBomb" aria-labelledby="dlgBombH"><div class="dlg-h"><h2 id="dlgBombH">Choose a bomb</h2>{close_btn()}</div>
     <div class="dlg-b"><div class="grid" id="charGrid"></div></div></dialog>
-  <dialog id="dlgWorld" aria-labelledby="dlgWorldH"><div class="dlg-h"><h2 id="dlgWorldH">Choose a world</h2><button type="button" class="x" data-close aria-label="Close">✕</button></div>
+  <dialog id="dlgWorld" aria-labelledby="dlgWorldH"><div class="dlg-h"><h2 id="dlgWorldH">Choose a world</h2>{close_btn()}</div>
     <div class="dlg-b"><div class="grid" id="worldGrid"></div></div></dialog>
-  <dialog id="dlgSet" aria-labelledby="dlgSetH"><div class="dlg-h"><h2 id="dlgSetH">Settings</h2><button type="button" class="x" data-close aria-label="Close">✕</button></div>
+  <dialog id="dlgCustom" aria-labelledby="dlgCustomH"><div class="dlg-h"><h2 id="dlgCustomH">Set your own time</h2>{close_btn()}</div>
+    <div class="dlg-b"><form class="form" id="customT" novalidate>
+      <label>Minutes <input type="number" id="cMin" inputmode="numeric" min="0" max="60" value="0"></label>
+      <label>Seconds <input type="number" id="cSec" inputmode="numeric" min="0" max="59" value="45"></label>
+      <button type="submit" class="btn primary">Set time</button>
+      <p class="msg" id="cMsg" role="alert"></p></form></div></dialog>
+  <dialog id="dlgRange" aria-labelledby="dlgRangeH"><div class="dlg-h"><h2 id="dlgRangeH">Random fuse range</h2>{close_btn()}</div>
+    <div class="dlg-b"><form class="form" id="customR" novalidate>
+      <label>Shortest (seconds) <input type="number" id="rMin" inputmode="numeric" min="5" max="3600" value="20"></label>
+      <label>Longest (seconds) <input type="number" id="rMax" inputmode="numeric" min="5" max="3600" value="60"></label>
+      <button type="submit" class="btn primary">Set range</button>
+      <p class="msg" id="rMsg" role="alert"></p></form></div></dialog>
+  <dialog id="dlgSet" aria-labelledby="dlgSetH"><div class="dlg-h"><h2 id="dlgSetH">Settings</h2>{close_btn()}</div>
     <div class="dlg-b">
       <div class="share3">
-        <button type="button" class="btn tool" data-share="copy">{svg("link")}<span>Copy link</span></button>
-        <button type="button" class="btn tool" data-share="wa">{svg("chat")}<span>WhatsApp</span></button>
-        <button type="button" class="btn tool" data-share="native" id="nativeShare">{svg("share")}<span>Share</span></button>
+        <button type="button" class="btn v" data-share="copy">{svg("link")}<span>Copy link</span></button>
+        <button type="button" class="btn v" data-share="wa">{svg("chat")}<span>WhatsApp</span></button>
+        <button type="button" class="btn v" data-share="native" id="nativeShare">{svg("share")}<span>Share</span></button>
       </div>
       <div class="setrow" id="rowFs"><span>Full screen</span><button type="button" class="sw" role="switch" id="swFs" aria-checked="false" aria-label="Full screen"></button></div>
       <div class="setrow" id="rowAuto"><span>Full screen on start</span><button type="button" class="sw" role="switch" id="swAuto" aria-checked="false" aria-label="Full screen on start"></button></div>
-      <div class="setrow"><span>Motion<small>Off: no shaking, still backgrounds, no particles</small></span><button type="button" class="sw" role="switch" id="swMotion" aria-checked="true" aria-label="Motion"></button></div>
-      <div class="setrow"><span>Lite mode<small>Fewer particles for older devices</small></span><div class="seg" id="segLite" role="group" aria-label="Lite mode"><button type="button" data-v="auto">Auto</button><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div></div>
+      <div class="setrow"><span>Motion<small>Off: no shaking, still backgrounds, no flying pieces</small></span><button type="button" class="sw" role="switch" id="swMotion" aria-checked="true" aria-label="Motion"></button></div>
+      <div class="setrow"><span>Lite mode<small>Fewer pieces for older devices</small></span><div class="seg" id="segLite" role="group" aria-label="Lite mode"><button type="button" data-v="auto">Auto</button><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div></div>
       <div class="setrow"><span>Add to home screen<small id="installTip">On iPhone: Share, then Add to Home Screen. Works offline after the first visit.</small></span><button type="button" class="btn" id="installBtn" hidden>Install</button></div>
       <p class="keys"><kbd>Space</kbd> start / pause · <kbd>R</kbd> reset · <kbd>F</kbd> full screen · <kbd>Esc</kbd> close</p>
     </div></dialog>
-  <p class="toast" id="toast" role="status" hidden></p>
+  <dialog id="dlgMenu" aria-labelledby="dlgMenuH"><div class="dlg-h"><h2 id="dlgMenuH">Menu</h2>{close_btn()}</div>
+    <div class="dlg-b"><ul class="menu-links">
+      <li><a href="/">Bomb timer home</a></li><li><a href="/#lengths">All timer lengths</a></li><li><a href="/hot-potato-timer/">Hot potato timer</a></li>
+      <li><a href="/classroom-timer/">Classroom timer</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/about/">About</a></li></ul></div></dialog>
 </section>"""
 
 
@@ -178,7 +228,9 @@ def head(p, cfg, css, extra_ld):
 <meta name="robots" content="{robots}">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#0d0e12">
+<meta name="theme-color" content="#1D1A39">
+<link rel="preload" href="/assets/fonts/lilita-one-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito-var.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="author" content="{AUTHOR}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bomb Timer">
@@ -218,12 +270,19 @@ def activity_grid(cur):
     return f'<ul class="linkgrid">{items}</ul>'
 
 
+def site_header():
+    return f"""<header class="page-top"><div class="topbar">
+  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span>Bomb Timer</span></a>
+  <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
+</div></header>"""
+
+
 def footer():
-    return f"""<footer>
+    return f"""<footer><div class="in">
   <p>Bomb Timer is a free countdown tool by <a href="{PNP}/">Pass and Play Games</a>, made by {AUTHOR} in Adelaide, Australia. Free, with no ads and no sign-up.</p>
   <nav aria-label="Site"><a href="/">Bomb timer</a><a href="/faq/">FAQ</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
   <nav aria-label="Pass and Play Games"><a href="{PNP}/">Pass and Play Games</a><a href="{PNP}/party-games">Party games for one phone</a><a href="{PNP}/tools/timer">Sand timer and turn timer</a></nav>
-</footer>"""
+</div></footer>"""
 
 
 def page_html(p, css, vers):
@@ -271,45 +330,66 @@ def page_html(p, css, vers):
         faqs = f'<section class="faq"><h2>{e(faq_title)}</h2>' + "".join(f'<h3>{e(f["q"])}</h3><p>{e(f["a"])}</p>' for f in p["faqs"]) + "</section>"
     lengths = f'<h2 id="lengths">Bomb timer lengths</h2><p>Every length opens with the timer already set. You can still pick any time from 5 seconds to an hour.</p>{length_grid(slug)}' if is_tool else ""
     acts = f'<h2>Timers for activities</h2>{activity_grid(slug)}' if is_tool or slug == "faq" else ""
-    byline = f'<p class="byline">By {AUTHOR}, <a href="/about/">Pass and Play Games</a> · Updated <time datetime="{p["_lastmod"]}">{datetime.date.fromisoformat(p["_lastmod"]).strftime("%-d %B %Y") if sys.platform != "win32" else datetime.date.fromisoformat(p["_lastmod"]).strftime("%#d %B %Y")}</time></p>'
-    scripts = f'<script src="/assets/art.js?v={vers["art"]}" defer></script>\n<script src="/assets/app.js?v={vers["app"]}" defer></script>' if is_tool else ""
-    return head(p, cfg, css, ld) + f"""
-<body {data}>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Bomb Timer</a>
-  <nav class="topnav" aria-label="Main"><a class="opt" href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
-</header>
-<main id="main">
-{crumbs_html(p)}
-<h1>{e(p["h1"])}</h1>
-{APP_HTML if is_tool else ""}
-<article class="text">
+    d = datetime.date.fromisoformat(p["_lastmod"])
+    nice = d.strftime("%#d %B %Y") if sys.platform == "win32" else d.strftime("%-d %B %Y")
+    byline = f'<p class="byline">By {AUTHOR}, <a href="/about/">Pass and Play Games</a> · Updated <time datetime="{p["_lastmod"]}">{nice}</time></p>'
+    gallery = home_gallery() if not slug else ""
+    article = f"""<article class="text">
+{"" if is_tool else f'<h1>{e(p["h1"])}</h1>'}
 <p class="lede">{e(p["lede"])}</p>
 {byline}
+{gallery}
 {lengths if slug else ""}
 {sections}
 {lengths if not slug else ""}
 {faqs}
 {acts}
-</article>
+</article>"""
+    if is_tool:
+        bomb = cfg.get("bomb", "classic")
+        world = cfg.get("world") or CHAR_HOME.get(bomb, "night")
+        scripts = "\n".join(f'<script src="/assets/{n}?v={vers[n]}" defer></script>' for n in SCRIPTS)
+        body = f"""<a class="skip" href="#about-timer">Skip to content</a>
+<main id="main">
+{app_html(p["h1"], world, bomb)}
+<div class="content" id="about-timer">
+{crumbs_html(p)}
+{article}
+</div>
 </main>
 {footer()}
-{scripts}
+{scripts}"""
+    else:
+        body = f"""<a class="skip" href="#main">Skip to content</a>
+{site_header()}
+<main id="main"><div class="content">
+{crumbs_html(p)}
+{article}
+</div></main>
+{footer()}"""
+    return head(p, cfg, css, ld) + f"""
+<body {data}>
+{body}
 </body>
 </html>
 """
+
+
+def home_gallery():
+    bombs = "".join(f'<button type="button" data-pick-bomb="{i}"><img src="/assets/pre/char-{i}.svg" width="400" height="440" loading="lazy" alt="{e(n)} character">{e(n)}</button>' for i, n in CHAR_NAMES)
+    worlds = "".join(f'<button type="button" data-pick-world="{i}"><img src="/assets/pre/world-{i}.svg" width="1600" height="900" loading="lazy" alt="{e(n)} background">{e(n)}</button>' for i, n in WORLD_NAMES)
+    return f'<h2 id="bombs">Pick a bomb</h2><div class="gallery">{bombs}</div><h2 id="worlds">Pick a world</h2><div class="gallery">{worlds}</div>'
 
 
 def page_404(css):
     p = {"slug": "404", "title": "Page not found | Bomb Timer", "description": "This page does not exist. Go back to the free online bomb timer.", "h1": "Page not found", "noindex": True}
     return head(p, None, css, []) + f"""
 <body>
-<header class="top"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Bomb Timer</a></header>
-<main id="main"><h1>Page not found</h1>
-<article class="text"><p class="lede">That address doesn't exist. Try one of these instead.</p>
+{site_header()}
+<main id="main"><div class="content"><article class="text"><h1>Page not found</h1>
+<p class="lede">That address doesn't exist. Try one of these instead.</p>
 <p><a href="/">Bomb timer home</a> · <a href="/5-minute-bomb-timer/">5 minute bomb timer</a> · <a href="/hot-potato-timer/">Hot potato timer</a> · <a href="/faq/">FAQ</a></p>
-{length_grid("")}</article></main>
+{length_grid("")}</article></div></main>
 {footer()}
 </body>
 </html>
@@ -319,7 +399,16 @@ def page_404(css):
 def main():
     pages = json.loads(Path(sys.argv[1] if len(sys.argv) > 1 else SRC / "pages.json").read_text(encoding="utf-8"))
     css = re.sub(r"\s*\n\s*", "", (SRC / "app.css").read_text(encoding="utf-8"))
-    vers = {"art": vhash(ROOT / "assets/art.js"), "app": vhash(ROOT / "assets/app.js")}
+    for n in SCRIPTS:
+        if not (ROOT / "assets" / n).exists():
+            sys.exit(f"missing assets/{n}")
+    for i, _ in CHAR_NAMES:
+        if not (ROOT / f"assets/pre/char-{i}.svg").exists():
+            sys.exit(f"missing assets/pre/char-{i}.svg: run node src/prerender.mjs first")
+    for i, _ in WORLD_NAMES:
+        if not (ROOT / f"assets/pre/world-{i}.svg").exists():
+            sys.exit(f"missing assets/pre/world-{i}.svg: run node src/prerender.mjs first")
+    vers = {n: vhash(ROOT / "assets" / n) for n in SCRIPTS}
     crumbs = {"": "Bomb Timer"}
     for s, lab in LENGTHS:
         crumbs[length_slug(s)] = lab.replace("sec", "second").replace("min", "minute") + " bomb timer"
@@ -388,7 +477,7 @@ def main():
     (ROOT / "sw.js").write_text(SW.replace("__CACHE__", cache), encoding="utf-8", newline="\n")
     (ROOT / "manifest.webmanifest").write_text(json.dumps({
         "name": "Bomb Timer", "short_name": "Bomb Timer", "description": "Free bomb countdown timer with a burning fuse and a hidden random fuse mode.",
-        "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#0d0e12", "theme_color": "#0d0e12",
+        "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#1D1A39", "theme_color": "#1D1A39",
         "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
                   {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                   {"src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}, indent=1), encoding="utf-8")

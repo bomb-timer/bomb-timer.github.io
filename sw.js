@@ -1,5 +1,5 @@
 // Network-first service worker: fresh pages online, cached copy offline. Cache name changes every release.
-const CACHE = 'bt-495c5d9377';
+const CACHE = 'bt-ae77fa2884';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(['/', '/favicon.svg']).catch(() => {}))); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
