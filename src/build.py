@@ -272,13 +272,13 @@ def page_html(p, css, vers):
         faqs = f'<section class="faq"><h2>{e(faq_title)}</h2>' + "".join(f'<h3>{e(f["q"])}</h3><p>{e(f["a"])}</p>' for f in p["faqs"]) + "</section>"
     lengths = f'<h2 id="lengths">Bomb timer lengths</h2><p>Every length opens with the timer already set. You can still pick any time from 5 seconds to an hour.</p>{length_grid(slug)}' if is_tool else ""
     acts = f'<h2>Timers for activities</h2>{activity_grid(slug)}' if is_tool or slug == "faq" else ""
-    byline = f'<p class="byline">By {AUTHOR}, <a href="/about/">Pass and Play Games</a> · Updated <time datetime="{p["_lastmod"]}">{datetime.date.fromisoformat(p["_lastmod"]).strftime("%-d %B %Y") if sys.platform != "win32" else datetime.date.fromisoformat(p["_lastmod"]).strftime("%#d %B %Y")}</time></p>'
+    byline = f'<p class="byline">Updated <time datetime="{p["_lastmod"]}">{datetime.date.fromisoformat(p["_lastmod"]).strftime("%-d %B %Y") if sys.platform != "win32" else datetime.date.fromisoformat(p["_lastmod"]).strftime("%#d %B %Y")}</time></p>'
     scripts = f'<script src="/assets/art.js?v={vers["art"]}" defer></script>\n<script src="/assets/app.js?v={vers["app"]}" defer></script>' if is_tool else ""
     return head(p, cfg, css, ld) + f"""
 <body {data}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span class="bt">Bomb Timer<small>by Dhaval Patel</small></span></a>
+  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span class="bt">Bomb Timer</span></a>
   <nav class="topnav" aria-label="Main"><a class="opt" href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
 </header>
 <main id="main">
@@ -306,7 +306,7 @@ def page_404(css):
     p = {"slug": "404", "title": "Page not found | Bomb Timer", "description": "This page does not exist. Go back to the free online bomb timer.", "h1": "Page not found", "noindex": True}
     return head(p, None, css, []) + f"""
 <body>
-<header class="top"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span class="bt">Bomb Timer<small>by Dhaval Patel</small></span></a></header>
+<header class="top"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span class="bt">Bomb Timer</span></a></header>
 <main id="main"><h1>Page not found</h1>
 <article class="text"><p class="lede">That address doesn't exist. Try one of these instead.</p>
 <p><a href="/">Bomb timer home</a> · <a href="/5-minute-bomb-timer/">5 minute bomb timer</a> · <a href="/hot-potato-timer/">Hot potato timer</a> · <a href="/faq/">FAQ</a></p>
