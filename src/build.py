@@ -123,7 +123,7 @@ def app_html(h1, world, bomb):
   <div class="world" id="world" aria-hidden="true"></div>
   <div class="tint" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div>
   <div class="topbar">
-    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer<small>by Dhaval Patel</small></span></a>
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer</span></a>
     <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
     <button type="button" class="ibtn" id="sound" aria-label="Sound: loud"><svg class="ic" id="sndIc" viewBox="0 0 24 24" aria-hidden="true" focusable="false"></svg><span class="sr" id="sndTx">Loud</span></button>
     <button type="button" class="ibtn" id="fsBtn" aria-label="Full screen" aria-pressed="false">{svg("fs")}</button>
@@ -273,7 +273,7 @@ def activity_grid(cur):
 
 def site_header():
     return f"""<header class="page-top"><div class="topbar">
-  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer<small>by Dhaval Patel</small></span></a>
+  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer</span></a>
   <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
 </div></header>"""
 
@@ -333,7 +333,7 @@ def page_html(p, css, vers):
     acts = f'<h2>Timers for activities</h2>{activity_grid(slug)}' if is_tool or slug == "faq" else ""
     d = datetime.date.fromisoformat(p["_lastmod"])
     nice = d.strftime("%#d %B %Y") if sys.platform == "win32" else d.strftime("%-d %B %Y")
-    byline = f'<p class="byline">By {AUTHOR}, <a href="/about/">Pass and Play Games</a> · Updated <time datetime="{p["_lastmod"]}">{nice}</time></p>'
+    byline = f'<p class="byline">Updated <time datetime="{p["_lastmod"]}">{nice}</time></p>'
     gallery = home_gallery() if not slug else ""
     article = f"""<article class="text">
 {"" if is_tool else f'<h1>{e(p["h1"])}</h1>'}
