@@ -224,7 +224,7 @@
     killList(heatT); stopIdle();
     if (boomTl) boomTl.kill();
     var m = motionOn();
-    if (o.late) { g.set(E.charEl, { autoAlpha: 0 }); return; }
+    if (o.late) { g.set([E.charEl, E.tint, E.vignette], { autoAlpha: 0 }); return; }
     var sr = E.stage.getBoundingClientRect(), br = E.charEl.getBoundingClientRect();
     var cx = br.left - sr.left + br.width / 2, cy = br.top - sr.top + br.height * 0.58;
     if (E.canvas) {
@@ -234,7 +234,7 @@
     }
     boomTl = g.timeline();
     if (!m) {
-      boomTl.set(E.charEl, { autoAlpha: 0 }, 0)
+      boomTl.set(E.charEl, { autoAlpha: 0 }, 0).set([E.tint, E.vignette], { autoAlpha: 0 }, 0)
         .fromTo(E.boomWord, { autoAlpha: 0, scale: 1, rotation: -6 }, { autoAlpha: 1, duration: 0.3 }, 0)
         .to(E.boomWord, { autoAlpha: 0, duration: 0.3 }, 1.6);
       return;
@@ -261,6 +261,7 @@
       .call(function () { puffs(cx, cy + br.height * 0.2, lite ? 4 : 8); }, null, 'smoke')
       .fromTo(E.scorch, { autoAlpha: 0, scale: 0.5 }, { autoAlpha: 0.85, scale: 1, duration: 0.3, ease: 'power2.out' }, 'smoke')
       .addLabel('settle', 1.6)
+      .to([E.tint, E.vignette], { autoAlpha: 0, duration: 0.6, ease: 'power1.out' }, 'smoke')
       .to(E.boomWord, { scale: 0.6, autoAlpha: 0, duration: 0.35, ease: 'power2.in' }, 'settle');
   };
 

@@ -99,10 +99,10 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .key:active{transform:translateY(3px);border-bottom-width:2px}
 .key:disabled{opacity:.4;cursor:default;transform:none}
 .key .lbl{display:none}
-.go{flex:1 1 auto;flex-direction:row;gap:8px;min-width:120px;background:var(--spark);color:var(--ink);border:3px solid var(--ink3);border-bottom-width:7px;font:400 24px/1 var(--disp);letter-spacing:.02em}
-.go.pause{background:var(--paper)}
-.go:active{border-bottom-width:4px}
-.go .ic{width:26px;height:26px}
+.key.go{flex:1 1 auto;flex-direction:row;gap:8px;min-width:120px;background:var(--spark);color:var(--ink);border:3px solid var(--ink3);border-bottom-width:7px;font:400 clamp(18px,5.2vw,24px)/1 var(--disp);letter-spacing:.02em;white-space:nowrap}
+.key.go.pause{background:var(--paper)}
+.key.go:active{border-bottom-width:4px}
+.key.go .ic{width:26px;height:26px}
 .below{display:none}
 
 /* sheets */
