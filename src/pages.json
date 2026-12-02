@@ -1,0 +1,1367 @@
+[
+ {
+  "slug": "",
+  "title": "Bomb Timer: Free Online Countdown with a Burning Fuse",
+  "description": "Free online bomb timer with a burning fuse, ticking sound and a cartoon BOOM. Set up to 60 minutes, pick 8 bombs. No sign-up, works offline.",
+  "h1": "Online Bomb Timer with a Burning Fuse",
+  "lede": "This bomb timer is a free online countdown: pick a time, press Start, and a cartoon bomb burns its fuse to a BOOM.",
+  "sections": [
+   {
+    "h2": "How does the bomb timer work?",
+    "html": "<p>This bomb timer counts down any time from 5 seconds to 60 minutes while a cartoon bomb burns its fuse, then explodes on screen with sound. It runs in your browser, right on this page.</p><ol><li>Pick a preset chip or choose <strong>Custom</strong> to enter your own time.</li><li>Choose a bomb and a world if you want a change from the default.</li><li>Press <strong>Start</strong>, tap the bomb, or press <kbd>Space</kbd>.</li><li>Watch the fuse shorten as the display moves from green to amber to red.</li><li>At zero, the bomb explodes and a \"BOOM! Time's up\" screen offers <strong>Run again</strong> or <strong>Change time</strong>.</li></ol><p>Think of it as a cartoon time bomb timer with no danger at all. The ticking speeds up at the halfway point and again in the last 10 seconds. That final stretch is also when the bomb starts to shake and its face goes from nervous to full panic.</p>"
+   },
+   {
+    "h2": "Which bomb timer length should I use?",
+    "html": "<p>Short timers suit quick answers and games, and longer ones suit work, study and cooking. Each length page below opens with its time already loaded.</p><table><thead><tr><th>Length</th><th>Good for</th></tr></thead><tbody><tr><td><a href=\"/10-second-bomb-timer/\">10 second bomb timer</a></td><td>Flashcard answers, rapid-fire rounds</td></tr><tr><td><a href=\"/1-minute-bomb-timer/\">1 minute bomb timer</a></td><td>Math drills, one-minute talks, party challenges</td></tr><tr><td><a href=\"/5-minute-bomb-timer/\">5 minute bomb timer</a></td><td>Warm-ups, breathing breaks, agenda items</td></tr><tr><td><a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a></td><td>Reading time, short workouts, brainstorms</td></tr><tr><td><a href=\"/1-hour-bomb-timer/\">1 hour bomb timer</a></td><td>Exams, study blocks, screen-time limits</td></tr></tbody></table><p>Preset chips cover 0:10, 0:30, 1:00, 2:00, 3:00, 5:00 and 10:00. The -30 s and +30 s buttons adjust the bomb clock timer before you start and while it runs, so a round that is going well can last a little longer.</p>"
+   },
+   {
+    "h2": "What is hidden fuse mode?",
+    "html": "<p>Hidden fuse mode picks a random time inside a range and hides the clock behind ??:??, so nobody knows when the bomb will blow. It was made for pass-the-bomb and hot potato games.</p><p>You can choose 10 to 30 seconds, 20 to 60 seconds, 30 to 90 seconds, 1 to 3 minutes, or a custom range. The ticking holds one steady speed in this mode, which means listening closely gives nothing away. Press <strong>Run again</strong> and it draws a fresh random time. The <a href=\"/hot-potato-timer/\">hot potato timer</a> page covers the rules and a few twists. For a full phone game with categories and lives, play <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a>.</p>"
+   },
+   {
+    "h2": "Which bombs and backgrounds can I choose?",
+    "html": "<p>You can choose from 8 cartoon bombs and 10 animated worlds, and all of them are free. Any bomb can go in any world.</p><p>The bombs are Classic Bomb, Dynamite (a bundle of TNT sticks), Hot Potato, Pumpkin, Ornament (a Christmas bauble), Cherry Bomb, Robo Bomb and Beach Ball. Each has a face that follows the clock: calm early on, nervous after halfway, and panicking in the final 10 seconds. The worlds are Night, Classroom, Outer Space, Kitchen, Haunted House, Snowy Village, Party, Beach, Desert Canyon and Plain. Every bomb has a home world, but a Pumpkin floating in Outer Space works fine.</p>"
+   },
+   {
+    "h2": "Where can I use a bomb countdown timer?",
+    "html": "<p>A bomb countdown timer works anywhere people need to see time running out: classrooms, parties, kitchens, gyms and meetings. These pages come set up for common jobs.</p><ul><li><strong>Classroom:</strong> put the <a href=\"/classroom-timer/\">classroom timer</a> on the smartboard during independent work, or use the <a href=\"/transition-timer/\">transition timer</a> when the class changes activities.</li><li><strong>Tidy-ups:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns putting toys away into a race against the fuse.</li><li><strong>Quizzes:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives every question a clear answer window.</li><li><strong>Parties:</strong> run one-minute challenges with the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>, or pair it with <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</li><li><strong>Holidays:</strong> the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> load seasonal bombs and backgrounds.</li></ul>"
+   },
+   {
+    "h2": "What settings does the bomb timer with sound have?",
+    "html": "<p>Sound can be loud, soft or off, and switches for motion, lite mode and full screen make the timer fit the room. Your choices are saved on your device.</p><ul><li>The Motion switch calms the animation and stops the shaking. Lite mode trims particles for older devices.</li><li><kbd>Space</kbd> starts and pauses, <kbd>R</kbd> resets, and <kbd>F</kbd> toggles full screen. Full screen can also switch on by itself at Start.</li><li>The screen stays awake while the timer runs, and the countdown stays accurate if you switch tabs. The tab title shows the time left.</li><li>Share links by copying them, on WhatsApp, or through your device's share menu. Links carry the time, bomb and world, for example bomb-timer.github.io/?t=120.</li><li>Add the page to your home screen and it works offline after the first visit.</li></ul><p>Every part of this online bomb timer is free, with everything unlocked. You never need an account, and there are no ads. It runs on phones, tablets, laptops, smartboards, and TVs through a laptop. The <a href=\"/faq/\">bomb timer FAQ</a> answers the details.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How do I start the bomb timer?",
+    "a": "Press Start, tap the bomb, or press the Space bar. Press Space again to pause."
+   },
+   {
+    "q": "What happens when the timer reaches zero?",
+    "a": "The bomb explodes with sound and flying particles, then a BOOM! Time's up screen appears. From there you can run the same time again or pick a new one."
+   },
+   {
+    "q": "What is the longest and shortest time I can set?",
+    "a": "Custom times go from 5 seconds up to 60 minutes. The -30 s and +30 s buttons adjust the time before or during a run."
+   },
+   {
+    "q": "Can I use a different bomb or background?",
+    "a": "Yes. All 8 bombs and all 10 worlds are free, and any bomb can go in any world."
+   },
+   {
+    "q": "Is the bomb timer really free?",
+    "a": "Yes. Everything is unlocked, there are no ads, and you do not need to sign up."
+   }
+  ]
+ },
+ {
+  "slug": "10-second-bomb-timer",
+  "title": "10 Second Bomb Timer for Flashcards and Fast Rounds",
+  "description": "Free 10 second bomb timer for flashcards, rapid-fire rounds and launch countdowns. Fast ticking from the first second. No sign-up, works offline.",
+  "h1": "10 Second Bomb Timer",
+  "lede": "This is a free 10 second bomb timer: a short fuse, fast ticking, and a cartoon explosion after ten seconds.",
+  "sections": [
+   {
+    "h2": "What is a 10 second bomb timer good for?",
+    "html": "<p>A 10 second bomb timer is best for moments that need one quick answer under pressure. Ten seconds is enough to think of a word or a fact, and too short to overthink it.</p><p>This page loads 0:10, and the 0:10 chip brings this 10 second timer back in one tap. Common uses:</p><ul><li><strong>Flashcard answers:</strong> hold up a card, start the timer, and the student answers before the bang.</li><li><strong>Rapid-fire rounds:</strong> one question per player, ten seconds each, no second chances.</li><li><strong>Name three:</strong> \"Name three fruits\" or \"three cities in Texas\" before it blows.</li><li><strong>Quick decisions:</strong> pick a movie or a pizza topping before the fuse runs out.</li><li><strong>Photo prep:</strong> everyone gets ten seconds to fix their hair and find a spot.</li></ul>"
+   },
+   {
+    "h2": "How to run a rapid-fire round with a 10 second timer",
+    "html": "<p>A rapid-fire round works best when the timer is visible to everyone and restarts fast. This setup takes about a minute.</p><ol><li>Put the device where all players can see it, or press <kbd>F</kbd> for full screen on a TV or smartboard.</li><li>Read the question out loud, then press <kbd>Space</kbd> or tap the bomb.</li><li>The player answers before the bang. A right answer earns a point.</li><li>Press <strong>Run again</strong>, or <kbd>R</kbd> then <kbd>Space</kbd>, for the next player.</li><li>Play until everyone has had five turns, then add up the scores.</li></ol><p>Keep questions short so the reading does not eat into the ten seconds. The <a href=\"/quiz-timer/\">quiz timer for trivia rounds</a> has ideas for longer question games.</p>"
+   },
+   {
+    "h2": "Why does a 10 second countdown feel so urgent?",
+    "html": "<p>A 10 second countdown feels urgent because the whole run sits inside the timer's final stretch. On longer runs, the shaking, fastest ticking and panicked face only arrive in the last ten seconds, but here they start right away.</p><p>That makes it a good fit for the last question of a game, a tie-breaker, or a sudden-death round. Kids also like it as a launch countdown. Count down out loud with the display, \"10, 9, 8...\", and shout when it blows. It works for starting a backyard race, opening presents, or kicking off an activity with some noise.</p>"
+   },
+   {
+    "h2": "How do I make ten seconds easier or harder?",
+    "html": "<p>Change the length or hide the clock, and the same game gets easier or harder. Small tweaks keep a group playing longer.</p><ul><li><strong>Easier:</strong> tap +30 s before starting for 40 seconds, or use the <a href=\"/15-second-bomb-timer/\">15 second bomb timer</a> for younger players.</li><li><strong>Harder:</strong> choose Custom and set 5 seconds, the shortest time allowed.</li><li><strong>Surprise:</strong> switch on hidden fuse with the 10 to 30 second range. The clock shows ??:?? and the ticking stays steady, so nobody knows when it will blow. The <a href=\"/hot-potato-timer/\">pass-the-bomb game page</a> explains games built around this.</li><li><strong>Calmer:</strong> turn on the Motion switch if the shaking bomb is too much for some viewers.</li></ul><p>Set sound to loud in a noisy room so the explosion cuts through the chatter. In a quiet room, soft is enough. If ten seconds is too tight for the whole group, move up to the <a href=\"/30-second-bomb-timer/\">30 second bomb timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why does the bomb shake right away on the 10 second timer?",
+    "a": "The shaking, fastest ticking and panicked face are tied to the last 10 seconds of any run. On a 10 second timer that covers the whole countdown."
+   },
+   {
+    "q": "Can I set a timer shorter than 10 seconds?",
+    "a": "Yes. Choose Custom and enter any time down to 5 seconds."
+   },
+   {
+    "q": "What is the quickest way to restart a 10 second countdown?",
+    "a": "Tap Run again on the end screen, or press R and then Space on a keyboard."
+   },
+   {
+    "q": "Can I use the 10 second timer for flashcards on a smartboard?",
+    "a": "Yes. Press F for full screen so the bomb and digits are large enough for the back row to see."
+   }
+  ]
+ },
+ {
+  "slug": "15-second-bomb-timer",
+  "title": "15 Second Bomb Timer for Game Turns and Quick Sketches",
+  "description": "Free 15 second bomb timer for board game turns, think time, quick sketches and tongue twisters. Lit fuse and ticking sound. No sign-up needed.",
+  "h1": "15 Second Bomb Timer",
+  "lede": "This free 15 second bomb timer gives one player one short turn before the cartoon bomb goes off.",
+  "sections": [
+   {
+    "h2": "What can you time with a 15 second bomb timer?",
+    "html": "<p>A 15 second bomb timer suits any single quick action: one move, one sketch, one answer. It sits between a panic round and a relaxed one.</p><p>This page loads 0:15 and is ready to start with a tap on the bomb. Ideas that fit a 15 second timer:</p><ul><li><strong>Speed turns in board games:</strong> a 15 second limit on each move keeps slow players moving. Word games and drawing games work especially well.</li><li><strong>Think time:</strong> after a question, the whole group thinks in silence before anyone answers.</li><li><strong>Lightning sketches:</strong> draw a cat, a castle or a rocket before the bang, then compare.</li><li><strong>Tongue twisters:</strong> how many times can you say \"unique New York\" cleanly in fifteen seconds?</li><li><strong>Short rests:</strong> a quick breather between sets of a workout.</li></ul>"
+   },
+   {
+    "h2": "How to use a 15 second timer for board game turns",
+    "html": "<p>Put one device in the middle of the table and have each player start the bomb at the beginning of their turn. When the fuse runs out, they play what they have or pass.</p><ol><li>Agree on the rule before the game: no move by the bang means you pass.</li><li>Place the phone or tablet where every player can reach it.</li><li>At the start of a turn, the player taps the bomb.</li><li>When it blows, the next player presses <strong>Run again</strong> to start their own turn.</li></ol><p>The face on the bomb helps here. It stays calm for the first half, looks nervous after about seven seconds, and panics in the last ten. Players can read the mood at a glance instead of staring at numbers. If the group wants more breathing room, the <a href=\"/30-second-bomb-timer/\">30 second bomb timer</a> doubles the window.</p>"
+   },
+   {
+    "h2": "How long should think time be after a question?",
+    "html": "<p>Fifteen seconds of silent think time gives every student a fair chance to form an answer before the quickest hands go up. A visible fuse makes the pause feel deliberate instead of awkward.</p><p>Ask the question, start the bomb, and ask for no hands until the bang. Then take answers, or have partners compare ideas first. Set sound to soft so the ticking does not distract. For full lessons on the smartboard, the <a href=\"/classroom-timer/\">classroom timer page</a> covers full screen and sound tips.</p>"
+   },
+   {
+    "h2": "Which bomb suits a 15 second game?",
+    "html": "<p>Any of the 8 bombs works for a 15 second game, and all of them are free. Picking one per game helps players tell games apart at a glance.</p><p>The Cherry Bomb feels right for a fast party round. The Robo Bomb in the Outer Space world suits a science lesson, and the Dynamite bundle in the Desert Canyon world fits a Wild West game night. Your choice is remembered on your device, so the next game opens with the same bomb.</p>"
+   },
+   {
+    "h2": "How do I get back to 15 seconds?",
+    "html": "<p>Reload this page, or choose <strong>Custom</strong> and enter 0:15. The preset chips jump in bigger steps (0:10, 0:30, 1:00 and up), so 0:15 is not one of them.</p><p>Your last time is also remembered on your device, so a game night that ends on fifteen seconds starts there next time. For an even quicker round, the <a href=\"/10-second-bomb-timer/\">10 second bomb timer</a> is the tighter option. For party challenges that need a full minute, see the <a href=\"/1-minute-bomb-timer/\">1 minute bomb timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why is there no 0:15 chip?",
+    "a": "The chips cover the most common lengths. This page loads 15 seconds for you, and Custom lets you set it again any time."
+   },
+   {
+    "q": "Can I use the 15 second timer as a turn timer for chess or word games?",
+    "a": "Yes. Start it at the beginning of each turn and press Run again for the next player after the bang."
+   },
+   {
+    "q": "When does the bomb start to look nervous on a 15 second run?",
+    "a": "After the halfway point, at about 7.5 seconds left. It moves to full panic for the final 10 seconds."
+   }
+  ]
+ },
+ {
+  "slug": "30-second-bomb-timer",
+  "title": "30 Second Bomb Timer for Word Games, Stretches and Hunts",
+  "description": "Free 30 second bomb timer and countdown for describe-the-word games, stretch holds and find-it hunts. Fuse, sound and BOOM. Works offline.",
+  "h1": "30 Second Bomb Timer",
+  "lede": "This free 30 second bomb timer burns a cartoon fuse for half a minute, then ends with a BOOM.",
+  "sections": [
+   {
+    "h2": "What is a 30 second bomb timer used for?",
+    "html": "<p>A 30 second bomb timer is used for game turns, quick physical tasks and short challenges. Half a minute is long enough for a real attempt and short enough to keep things moving.</p><p>This page opens at 0:30, which is also the default on the main timer. Popular uses for a 30 second timer:</p><ul><li><strong>Describe-the-word games:</strong> one player describes words without saying them, and the team guesses before the bang.</li><li><strong>Stretch holds:</strong> hold a hamstring or shoulder stretch for thirty seconds, then switch sides.</li><li><strong>Find-it hunts:</strong> \"Bring me something blue\" or \"find a spoon,\" and the kids race the fuse.</li><li><strong>Jumping jack bursts:</strong> a quick energy break between lessons or long meetings.</li><li><strong>Story chains:</strong> each person adds to a story for thirty seconds, then passes it on.</li></ul>"
+   },
+   {
+    "h2": "How to play a describe-the-word game with a 30 second timer",
+    "html": "<p>Split into two teams, and give each describer thirty seconds to get their team to guess as many words as possible. The team with the most correct guesses after a few rounds wins.</p><ol><li>Write simple words on slips of paper and put them in a bowl.</li><li>The describer draws a slip and presses <kbd>Space</kbd> to start.</li><li>They describe the word without saying it, rhyming it or spelling it.</li><li>Each correct guess earns a point, and they draw the next slip.</li><li>At the bang, pass the bowl to the other team and press <strong>Run again</strong>.</li></ol><p>Keep score on paper and play five rounds per team. If one team has much younger players, tap +30 s before their turn to even things out. Set sound to loud so the describer hears the bang over all the shouting, and press <kbd>F</kbd> for full screen if the game is on a TV.</p>"
+   },
+   {
+    "h2": "What happens during a 30 second countdown?",
+    "html": "<p>A 30 second countdown builds in three stages: calm for the first fifteen seconds, faster ticking after halfway, and a shaking, panicked bomb in the last ten. Players feel the pressure rise without anyone calling out the time.</p><p>The display follows along, starting green, turning amber, and going red near the end. That is why half a minute works so well for team games. The first part is for thinking, the middle is for rushing, and the end is for shouting answers.</p>"
+   },
+   {
+    "h2": "How can I change the 30 second timer for my game?",
+    "html": "<p>Add time, cut time, or hide the clock to fit the group. All of these work from the same page.</p><ul><li>Tap +30 s before starting for a full minute, or jump to the <a href=\"/45-second-bomb-timer/\">45 second bomb timer</a>.</li><li>For a surprise ending, turn on hidden fuse and pick the 20 to 60 second range. The clock shows ??:?? and the ticking stays even, so nobody can count down in their head. The <a href=\"/hot-potato-timer/\">random hot potato timer page</a> explains this style of play.</li><li>For question games, the <a href=\"/quiz-timer/\">quiz countdown timer</a> page has more ideas.</li><li>For a calmer room, set sound to soft and turn on Motion so the bomb stops shaking in the last ten seconds.</li><li>For a themed game night, swap the bomb and world. A Beach Ball in the Beach world suits a summer party.</li></ul><p>Settings like sound level and bomb choice stay the same between rounds, so you only set them once per game night.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is 30 seconds the default time on the main bomb timer?",
+    "a": "Yes. The home page loads 0:30, and this page does the same."
+   },
+   {
+    "q": "Can I hide the clock on a 30 second round?",
+    "a": "Turn on hidden fuse and choose the 20 to 60 second range. The timer picks a random time and shows ??:?? instead of the digits."
+   },
+   {
+    "q": "Does the 30 second countdown keep running if I switch apps?",
+    "a": "It stays accurate in the background. If time ran out while you were away, you will see the end screen when you come back."
+   },
+   {
+    "q": "Can I time stretches on each side?",
+    "a": "Yes. Hold the first side until the bang, then press Run again for the second side."
+   }
+  ]
+ },
+ {
+  "slug": "45-second-bomb-timer",
+  "title": "45 Second Bomb Timer for Planks, Pitches and Intervals",
+  "description": "Free 45 second bomb timer for plank holds, workout sets, elevator pitches and getting-ready races. Lit fuse, loud bang. No sign-up, works offline.",
+  "h1": "45 Second Bomb Timer",
+  "lede": "This is a free 45 second bomb timer for plank holds, workout sets and short pitches, with a fuse and sound.",
+  "sections": [
+   {
+    "h2": "What fits in a 45 second bomb timer?",
+    "html": "<p>A 45 second bomb timer fits one hard effort: a plank, a set of squats, or a short spoken pitch. Most people can hold good effort for that long, and it is a common length for workout intervals.</p><p>This page loads 0:45, so the 45 second timer is ready right away.</p><ul><li><strong>Plank holds:</strong> forty-five seconds is a solid goal for many beginners. Watch the fuse instead of counting.</li><li><strong>Interval work sets:</strong> squats, burpees, mountain climbers or skipping in 45-second blocks.</li><li><strong>Elevator pitches:</strong> explain your idea, product or job in the time a short elevator ride takes.</li><li><strong>Getting-ready races:</strong> shoes on, coat zipped and backpack on before the bomb goes off.</li><li><strong>Answer practice:</strong> rehearse a short interview answer so it stays under a minute.</li></ul>"
+   },
+   {
+    "h2": "How to run 45 second workout sets",
+    "html": "<p>Work while the fuse burns, then rest while the end screen is up. The timer runs one countdown at a time, so you decide when the next set starts.</p><ol><li>Pick your moves and the number of sets before you begin.</li><li>Set sound to loud so you hear the bang over music.</li><li>Press <kbd>Space</kbd> or tap the bomb and work until it blows.</li><li>Rest while the \"BOOM! Time's up\" screen shows.</li><li>Press <strong>Run again</strong> for the next set.</li></ol><p>Your rest becomes as long as you need, which suits beginners and mixed groups. If you want a fixed rest, open the <a href=\"/15-second-bomb-timer/\">15 second bomb timer</a> in a second tab and switch between them. Each tab keeps its own time. Turn on Motion if a shaking bomb is distracting during a hard set.</p>"
+   },
+   {
+    "h2": "How do you practice a 45 second elevator pitch?",
+    "html": "<p>Say your pitch out loud against the timer and notice where you are when the display turns red. That is your cue to wrap up, and anything left unsaid probably needs cutting.</p><p>Start with who you are and the problem you solve. Add one example and one clear ask. Cut any sentence that does not help, then try again. It also helps to record yourself on your phone while the timer runs and listen back, since filler words and rushed endings are easy to miss in the moment. Once you can finish before the bang every time, stretch it on the <a href=\"/1-minute-bomb-timer/\">1 minute bomb timer</a>, or build a fuller talk with the <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a>.</p>"
+   },
+   {
+    "h2": "How do I get back to 45 seconds?",
+    "html": "<p>Reload this page or choose <strong>Custom</strong> and enter 0:45. Forty-five seconds is not one of the preset chips.</p><p>Forty-five seconds also makes a good getting-ready race for kids on school mornings. Start the bomb, and shoes, coat and backpack need to be on before it blows. Most kids can manage it, and the shaking bomb in the last ten seconds adds just enough urgency without making anyone late.</p><p>The timer also remembers your last time, bomb, world and sound on your device, so a workout set to 0:45 today starts at 0:45 tomorrow. If you like a theme while training, the Beach Ball in the Beach world or the Robo Bomb in Outer Space are fun picks, and every bomb is free.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can the 45 second timer repeat automatically for intervals?",
+    "a": "No, each run is one countdown. Press Run again when you are ready for the next set."
+   },
+   {
+    "q": "How do I get back to 45 seconds after choosing another time?",
+    "a": "Reload this page or choose Custom and enter 0:45. Your last time is also remembered on your device."
+   },
+   {
+    "q": "Is the shaking distracting during a workout?",
+    "a": "If it is, turn on the Motion switch. The animation gets calmer and the bomb stops shaking."
+   }
+  ]
+ },
+ {
+  "slug": "1-minute-bomb-timer",
+  "title": "1 Minute Bomb Timer: Free 60 Second Countdown with a Fuse",
+  "description": "Free 1 minute bomb timer for math fact drills, one-minute talks, mug cakes and quick tidy jobs. Watch the fuse burn, then BOOM. No sign-up.",
+  "h1": "1 Minute Bomb Timer",
+  "lede": "This is a free 1 minute bomb timer: sixty seconds of burning fuse and ticking, then a cartoon BOOM.",
+  "sections": [
+   {
+    "h2": "What can you do with a 1 minute bomb timer?",
+    "html": "<p>A 1 minute bomb timer handles short drills, quick talks and small chores. Sixty seconds is easy to understand, easy to repeat, and long enough for a real task.</p><p>This page loads 1:00, which is also a preset chip, so the 1 minute timer is always one tap away.</p><ul><li><strong>Math fact drills:</strong> how many multiplication facts can a student finish in a minute?</li><li><strong>Reading checks:</strong> teachers often count how many words a child reads aloud in one minute.</li><li><strong>One-minute talks:</strong> speak on a random topic for a full minute without stopping or repeating yourself.</li><li><strong>Mug cakes:</strong> many microwave mug cake recipes cook in about a minute. Check your recipe and microwave.</li><li><strong>One-shelf tidy:</strong> clear one shelf, drawer or desk corner before the bang.</li></ul>"
+   },
+   {
+    "h2": "How to run a one-minute math drill",
+    "html": "<p>Give every student the same sheet, start the bomb, and count correct answers at the bang. Repeat the same drill later to see progress.</p><ol><li>Hand out the sheets face down.</li><li>Press <kbd>F</kbd> for full screen on the smartboard.</li><li>Say \"Go,\" then press <kbd>Space</kbd> to start.</li><li>Pencils down at the bang. Students count their correct answers.</li><li>Record the score and try the same drill next week.</li></ol><p>Keep the mood light. The explosion at the end usually gets a laugh, which helps nervous students relax before the next round. If the bang is too much for some students, set sound to soft or turn on Motion for a calmer bomb.</p>"
+   },
+   {
+    "h2": "Which one-minute tasks can you measure?",
+    "html": "<p>Any task you can count works well with a one-minute limit, because the time stays the same each try. That makes it easy to compare today's result with last week's.</p><table><thead><tr><th>Task</th><th>What to count</th></tr></thead><tbody><tr><td>Math facts</td><td>Correct answers</td></tr><tr><td>Reading aloud</td><td>Words read correctly</td></tr><tr><td>Quick writing</td><td>Words written</td></tr><tr><td>Jumping jacks</td><td>Full reps</td></tr></tbody></table><p>Write the result down each time. Use the same sheet or the same passage so the only thing that changes is the person. The +30 s button is handy for practice runs, but leave it alone for the scored attempt so every try gets exactly one minute.</p>"
+   },
+   {
+    "h2": "Why does a bomb timer 1 minute long hold attention?",
+    "html": "<p>A bomb timer 1 minute long shows time running out in several ways at once, so people notice it without reading the digits. A plain clock is much easier to ignore.</p><p>The fuse shrinks, the display moves from green to amber to red, and the ticking speeds up at thirty seconds. In the last ten, the bomb shakes and the face panics. If a student needs a little extra, tap +30 s while the timer runs. Press <kbd>Space</kbd> to pause if someone interrupts. The tab title also shows the time left, so you can check it from another tab while you hand out sheets or read the next question.</p><p>For party challenges built around a single minute, the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a> loads the Party world and lists game ideas. For a shorter burst, try the <a href=\"/30-second-bomb-timer/\">30 second bomb timer</a>. Stringing several one-minute tasks together also makes a good warm-up, or use the <a href=\"/5-minute-bomb-timer/\">5 minute bomb timer</a> for the whole block.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I give one student extra time during a 1 minute drill?",
+    "a": "Yes. Tap +30 s while the timer is running to add half a minute without restarting."
+   },
+   {
+    "q": "Does the tab show the time left?",
+    "a": "Yes. The browser tab title shows the remaining time, so you can glance at it from another tab."
+   },
+   {
+    "q": "Is the 1 minute timer loud enough for a classroom?",
+    "a": "Sound has loud, soft and off settings. Loud carries across a room, and soft works for quieter spaces."
+   },
+   {
+    "q": "Is there a 1 minute timer set up for party games?",
+    "a": "Yes. The minute to win it timer page also loads 1:00, with the Party world and a list of one-minute challenges."
+   }
+  ]
+ },
+ {
+  "slug": "2-minute-bomb-timer",
+  "title": "2 Minute Bomb Timer for Brushing Teeth and Meetings",
+  "description": "Free 2 minute bomb timer for tooth brushing, stand-up updates and short speeches. Visible fuse, ticking sound, no sign-up, works offline.",
+  "h1": "2 Minute Bomb Timer",
+  "lede": "A free 2 minute bomb timer: the fuse burns for two minutes, then the cartoon bomb goes BOOM.",
+  "sections": [
+   {
+    "h2": "What is a 2 minute bomb timer good for?",
+    "html": "<p>A 2 minute bomb timer suits short daily routines like brushing teeth, meeting updates and quick speeches. Two minutes feels short to adults and long to kids, which is why a visible fuse helps.</p><p>This page loads 2:00, and the 2:00 chip brings it back any time. Popular uses:</p><ul><li><strong>Tooth brushing:</strong> dentists usually suggest brushing for two minutes. Kids can brush until the bang instead of stopping after twenty seconds.</li><li><strong>Stand-up updates:</strong> give each person in a team meeting two minutes to share progress and blockers.</li><li><strong>Short speeches:</strong> a toast, a show-and-tell, or a book report summary.</li><li><strong>Warning before leaving:</strong> \"Two more minutes at the park\" lands better when kids can see the fuse.</li><li><strong>Laundry sorting race:</strong> lights, darks and towels in separate piles before it blows.</li></ul>"
+   },
+   {
+    "h2": "How to brush teeth with a bomb timer 2 minutes long",
+    "html": "<p>Start the bomb timer 2 minutes before the brush goes in, and keep brushing until the explosion. Splitting the mouth into four parts helps young brushers use the whole time.</p><ol><li>Prop the phone or tablet on the bathroom counter, away from the sink.</li><li>Let your child pick a bomb. The Beach Ball and Robo Bomb are fun choices, and every character is free.</li><li>Press Start and brush the top left teeth for about thirty seconds.</li><li>Move to the top right. The ticking speeds up at the one-minute mark, which is the cue to switch to the bottom teeth.</li><li>Finish the bottom left and bottom right, then rinse when the bomb blows.</li></ol><p>If the explosion is too exciting right before bed, set sound to soft. The screen stays awake while the fuse burns, so wet hands never need to tap the phone.</p>"
+   },
+   {
+    "h2": "How do you use a 2 minute timer with bomb in meetings?",
+    "html": "<p>Share a 2 minute timer with bomb on screen and let each speaker run until the bang. Nobody has to interrupt, because the fuse does it for them.</p><p>Share the timer window in your video call, or put it on the meeting room TV through a laptop. The next speaker presses <strong>Run again</strong> after each bang. The color shift from green to amber to red gives speakers a quiet cue, and the shaking in the final ten seconds means \"finish your sentence.\" If two minutes is too long for your group, the <a href=\"/1-minute-bomb-timer/\">1 minute bomb timer</a> works for quick rounds. For a single bigger agenda item, try the <a href=\"/5-minute-bomb-timer/\">5 minute bomb timer</a>.</p>"
+   },
+   {
+    "h2": "What else fits in two minutes?",
+    "html": "<p>Plenty of small jobs take two minutes or less, and a fuse makes them easier to start. The idea is simple: if a chore fits before the bang, do it now.</p><ul><li>Wipe the kitchen counter or empty the dish rack.</li><li>Answer one email that has been sitting in your inbox.</li><li>Do a quick sketch of something in the room and compare drawings.</li><li>Run through a set of arm circles and neck rolls between long sits at a desk.</li></ul><p>Teachers who use two minutes to move a class between activities may like the <a href=\"/transition-timer/\">transition timer</a> page. For tea and noodles, step up to the <a href=\"/3-minute-bomb-timer/\">3 minute bomb timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is two minutes the right time for brushing teeth?",
+    "a": "Two minutes is the length dentists commonly recommend. Ask your own dentist if your child needs something different."
+   },
+   {
+    "q": "Can I share the 2 minute timer in a video call?",
+    "a": "Yes. Share your browser window or screen in the call, and everyone sees the fuse and hears the ticking if you share audio."
+   },
+   {
+    "q": "When does the ticking speed up on a 2 minute run?",
+    "a": "At the halfway point, one minute in, and again for the final 10 seconds."
+   },
+   {
+    "q": "Can I give the next speaker the same two minutes with one tap?",
+    "a": "Yes. Press Run again on the end screen and the same two-minute countdown starts over."
+   }
+  ]
+ },
+ {
+  "slug": "3-minute-bomb-timer",
+  "title": "3 Minute Bomb Timer for Noodles, Tea and Game Rounds",
+  "description": "Free 3 minute bomb timer for instant noodles, steeping tea, word-hunt rounds and sparring. Loud BOOM, screen stays awake, no sign-up needed.",
+  "h1": "3 Minute Bomb Timer",
+  "lede": "This page is a free 3 minute bomb timer, with a fuse that burns from first spark to bang in three minutes.",
+  "sections": [
+   {
+    "h2": "What can you time with a 3 minute bomb timer?",
+    "html": "<p>A 3 minute bomb timer covers instant noodles, many teas, word-game rounds and boxing-length practice rounds. A surprising number of foods, drinks and games are built around three minutes.</p><p>This page loads 3:00, which is also one of the preset chips. Common uses:</p><ul><li><strong>Instant noodles:</strong> most cups and packs say about three minutes. Pour the water, start the bomb, and eat when it blows.</li><li><strong>Tea:</strong> many black teas steep in three to five minutes. Start at three and add +30 s if you like it stronger.</li><li><strong>Word-hunt rounds:</strong> letter-grid games often use a three-minute round to find as many words as you can.</li><li><strong>Sparring and pad rounds:</strong> boxing rounds commonly run three minutes, so it suits home practice.</li><li><strong>Pair talk:</strong> two students share ideas about a question until the bang.</li></ul>"
+   },
+   {
+    "h2": "How long do common 3 minute jobs take?",
+    "html": "<p>Three minutes is a starting point for most of these tasks, and the -30 s and +30 s buttons let you fine-tune. Always follow the package or recipe if it says something different.</p><table><thead><tr><th>Task</th><th>Typical time</th><th>How to set it</th></tr></thead><tbody><tr><td>Instant noodles</td><td>About 3 minutes</td><td>3:00 chip</td></tr><tr><td>Green tea</td><td>2 to 3 minutes</td><td>2:00 or 3:00 chip</td></tr><tr><td>Black tea</td><td>3 to 5 minutes</td><td>3:00, then +30 s as needed</td></tr><tr><td>Word-hunt game round</td><td>3 minutes</td><td>3:00 chip</td></tr><tr><td>Boxing practice round</td><td>3 minutes</td><td>3:00 chip, Run again for each round</td></tr></tbody></table>"
+   },
+   {
+    "h2": "How to use a bomb timer 3 minutes long in the kitchen",
+    "html": "<p>Set the bomb timer 3 minutes long, turn the sound to loud, and let the bang tell you when food or tea is ready. The screen stays awake while it runs, so the phone will not lock while your hands are busy.</p><ol><li>Pick the Kitchen world. The Hot Potato bomb calls it home, though any bomb works there.</li><li>Set sound to loud so the explosion carries over a kettle or a fan.</li><li>Pour the hot water, then tap the bomb to start.</li><li>When it blows, stir the noodles or lift out the tea bag.</li><li>If the tea was weak, tap +30 s next time. Your last time is remembered on your device.</li></ol>"
+   },
+   {
+    "h2": "How do you run timed 3 minute game rounds?",
+    "html": "<p>Put the device where every player can see it and start the round together. The bomb's mood tells players how far along they are without anyone reading the digits.</p><p>The face is calm for the first ninety seconds, then gets nervous, and the last ten seconds bring shaking and fast ticking. That rising tension helps players pace themselves in word games, quick drawing contests and building challenges. For a quicker round, drop to the <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a>. For a short writing task, use the <a href=\"/4-minute-bomb-timer/\">4 minute bomb timer</a>, and for party challenges try the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>.</p>"
+   },
+   {
+    "h2": "Can you use a 3 minute timer for sparring practice?",
+    "html": "<p>Yes. Three minutes matches the length of a common boxing round, so each run of the 3 minute timer can stand for one round on the bag or the pads.</p><p>Work until the bang, then rest on the end screen while you catch your breath and drink some water. Press <strong>Run again</strong> when you are ready for the next round. Set sound to loud if you wear headphones or train in a garage, and switch on Lite mode if an older phone stutters while music plays in the background.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Will my phone go to sleep during a 3 minute timer?",
+    "a": "No. The page keeps the screen awake while the timer is running."
+   },
+   {
+    "q": "Can I make it 3 minutes 30 seconds?",
+    "a": "Yes. Tap +30 s once before starting, or set 3:30 with Custom."
+   },
+   {
+    "q": "Is there a kitchen background for the 3 minute timer?",
+    "a": "Yes. Kitchen is one of the 10 free worlds, and it is the Hot Potato's home world."
+   },
+   {
+    "q": "Can I time several boxing rounds in a row?",
+    "a": "Yes. Each run is one three-minute round. Rest on the end screen, then press Run again for the next round."
+   }
+  ]
+ },
+ {
+  "slug": "4-minute-bomb-timer",
+  "title": "4 Minute Bomb Timer for French Press Coffee and Workouts",
+  "description": "Free 4 minute bomb timer for French press coffee, four-minute workout blocks, journaling and toasts. No sign-up, works offline after one visit.",
+  "h1": "4 Minute Bomb Timer",
+  "lede": "A free 4 minute bomb timer: four minutes of steady fuse for one focused task, ending in a cartoon BOOM.",
+  "sections": [
+   {
+    "h2": "Where does a 4 minute bomb timer help?",
+    "html": "<p>A 4 minute bomb timer fits jobs that need a bit more than three minutes but less than five, such as French press coffee, short workout blocks and timed journaling. Four minutes is an odd length, but it shows up often once you look.</p><p>This page loads 4:00 so it is ready when you arrive.</p><ul><li><strong>French press coffee:</strong> four minutes is a common steep time. Pour, start the fuse, and press the plunger at the bang.</li><li><strong>Four-minute workouts:</strong> some popular interval routines last four minutes in total. Use the bomb for the whole block.</li><li><strong>Journaling:</strong> write without stopping for four minutes, then read back what you wrote.</li><li><strong>Short toasts:</strong> a wedding or birthday toast should usually stay under five minutes. Practice with four.</li><li><strong>Poached eggs:</strong> many cooks poach eggs for about three to four minutes, depending on how runny they like the yolk.</li></ul>"
+   },
+   {
+    "h2": "How to make French press coffee with a 4 minute timer",
+    "html": "<p>Add hot water to the grounds, start the 4 minute timer, and press the plunger when the bomb explodes. That simple routine gives you the same cup every morning.</p><ol><li>Add coarse ground coffee to the press and pour in hot water.</li><li>Tap the bomb or press <kbd>Space</kbd> to start the four minutes.</li><li>Give the crust a gentle stir when the bomb's face turns nervous at the two-minute mark.</li><li>Press the plunger slowly at the bang, then pour right away so it does not keep steeping.</li><li>Next time, tap -30 s for a lighter cup or +30 s for a stronger one.</li></ol>"
+   },
+   {
+    "h2": "Can a 4 minute timer frame a workout block?",
+    "html": "<p>Yes. Use the 4 minute timer as the outer frame for your block and follow your own work and rest pattern inside it. When the bomb blows, the block is done.</p><p>The timer runs one countdown at a time, so it will not beep for each interval. Many people count reps instead, or switch moves each time the display changes color. Set sound to loud so you hear the bang over music. If the shaking in the last ten seconds is distracting when you are tired, switch on Motion for a calmer animation. Lite mode helps older phones stay smooth while they also play music.</p>"
+   },
+   {
+    "h2": "How do you get back to exactly 4 minutes?",
+    "html": "<p>Reload this page or use <strong>Custom</strong> to enter 4:00, since four minutes is not one of the preset chips. Your last time is also remembered on your device.</p><p>The -30 s and +30 s buttons let you try 3:30 or 4:30 for coffee or eggs until you find what you like. Nearby lengths are close at hand: the <a href=\"/3-minute-bomb-timer/\">3 minute bomb timer</a> covers noodles and tea, the <a href=\"/5-minute-bomb-timer/\">5 minute bomb timer</a> suits warm-ups and agenda items, and the <a href=\"/6-minute-bomb-timer/\">6 minute bomb timer</a> handles jammy boiled eggs and short presentations.</p>"
+   },
+   {
+    "h2": "How do you journal with a 4 minute timer?",
+    "html": "<p>Start the fuse, write without stopping until the bang, and do not fix spelling along the way. Four minutes is short enough that the blank page never feels heavy.</p><p>Pick one prompt before you begin, such as \"What went well today?\" or \"What am I putting off?\" Set sound to soft or off for a quiet morning. When the bomb blows, read back what you wrote and underline one line worth acting on. A short daily habit like this adds up quickly.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can the 4 minute timer run work and rest intervals by itself?",
+    "a": "No. It runs a single countdown. Use it to time the whole four-minute block and track intervals yourself."
+   },
+   {
+    "q": "How long should I steep French press coffee?",
+    "a": "Four minutes is a common starting point. Adjust by 30 seconds either way to suit your beans and taste."
+   },
+   {
+    "q": "Will music on my phone cover the explosion sound?",
+    "a": "Set the timer sound to loud. You may also need to lower your music volume a little."
+   },
+   {
+    "q": "Can I practice a toast with the 4 minute timer?",
+    "a": "Yes. Start it as you begin speaking and aim to finish when the display turns red."
+   }
+  ]
+ },
+ {
+  "slug": "5-minute-bomb-timer",
+  "title": "5 Minute Bomb Timer: Free Countdown with a Burning Fuse",
+  "description": "Free 5 minute bomb timer for warm-ups, breathing breaks, agenda items and five-more-minutes warnings. Share the link, no sign-up, no ads.",
+  "h1": "5 Minute Bomb Timer",
+  "lede": "This is a free 5 minute bomb timer: a cartoon bomb burns a five-minute fuse for class, work and home.",
+  "sections": [
+   {
+    "h2": "What is a 5 minute bomb timer used for?",
+    "html": "<p>A 5 minute bomb timer is used for warm-ups, short breaks, meeting agenda items and \"five more minutes\" warnings. Five minutes is long enough to finish a small task and short enough that nobody loses focus.</p><p>This page loads 5:00, and the 5:00 chip brings it back in one tap. If you need a bomb timer for 5 minutes on a phone, tablet or big screen, you can start straight away.</p><ul><li><strong>Warm-up activities:</strong> a short puzzle, journal prompt or review question at the start of a lesson.</li><li><strong>Breathing breaks:</strong> five minutes of slow breathing or quiet time with sound set to soft.</li><li><strong>Agenda items:</strong> give each topic in a meeting five minutes, then move on or schedule a follow-up.</li><li><strong>\"Five more minutes\":</strong> before bedtime, screen time or leaving a friend's house, the fuse makes the warning visible.</li><li><strong>Quick prep:</strong> chop the vegetables, lay out tomorrow's clothes, or pack a lunch.</li></ul>"
+   },
+   {
+    "h2": "How does the bomb timer 5 minutes long build up?",
+    "html": "<p>The bomb timer 5 minutes long moves through three clear stages: calm, nervous and panicking. People can feel early, middle and nearly done without reading the clock.</p><p>For the first two and a half minutes the bomb stays calm and the display is green. After halfway, the face turns nervous, the ticking speeds up and the display shifts toward amber. In the final ten seconds the bomb shakes, the display turns red, and the ticking hits top speed. That build-up is why a timer bomb 5 minutes long works well for kids who struggle with the end of an activity. They see it coming.</p>"
+   },
+   {
+    "h2": "How to give a five-more-minutes warning",
+    "html": "<p>Start the 5 minute timer bomb where your child can see it, say what happens at the bang, and stick to it. The fuse turns a vague warning into something kids can watch.</p><ol><li>Tell them the plan first: \"When the bomb goes off, the tablet goes away and we brush teeth.\"</li><li>Let them pick the bomb and world. Choosing gives them a small say in the routine.</li><li>Press Start where they can see the screen.</li><li>At the nervous face, remind them gently that time is halfway gone.</li><li>When it blows, follow through calmly. The same routine each night makes the next warning easier.</li></ol>"
+   },
+   {
+    "h2": "Tips for a 5 minute timer bomb at school and work",
+    "html": "<p>A few settings make the five-minute fuse easier to use with a group. Most of them take one tap or one key.</p><ul><li>Use +30 s when a group is nearly finished, rather than starting a fresh run.</li><li>Press <kbd>F</kbd> for full screen on a projector so the fuse is easy to see from the back.</li><li>Copy the link to send the same setup to another teacher or a meeting group. The link keeps the time, bomb and world.</li><li>Switch tabs freely. The tab title shows the time left, and the countdown stays accurate in the background.</li></ul><p>For tidying games, the <a href=\"/cleanup-timer/\">clean up timer</a> loads five minutes with the Classroom world, and the <a href=\"/classroom-timer/\">classroom timer</a> has more ideas for teachers. Need more time? The <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a> doubles it.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I send a 5 minute bomb timer link to someone else?",
+    "a": "Yes. Use the share button to copy the link, send it on WhatsApp, or open your device's share menu. The link opens with the same time, bomb and world."
+   },
+   {
+    "q": "Can I use the 5 minute timer for a calm-down break?",
+    "a": "Yes. Set sound to soft or off, and turn on Motion for gentler animation."
+   },
+   {
+    "q": "Can I add time if the group needs a little longer?",
+    "a": "Tap +30 s as many times as you need while the timer runs."
+   },
+   {
+    "q": "Which bomb should I use for a 5 minute timer in class?",
+    "a": "Any of the 8 bombs works. Keeping one bomb for work time and another for breaks helps students tell them apart."
+   }
+  ]
+ },
+ {
+  "slug": "6-minute-bomb-timer",
+  "title": "6 Minute Bomb Timer for Jammy Eggs and Short Talks",
+  "description": "Free 6 minute bomb timer for jammy boiled eggs, six-minute presentations and exit reflections. No sign-up, and it works offline too.",
+  "h1": "6 Minute Bomb Timer",
+  "lede": "A free 6 minute bomb timer: six minutes of burning fuse, just right for a jammy egg or a short talk.",
+  "sections": [
+   {
+    "h2": "What can you do in six minutes?",
+    "html": "<p>Six minutes is a good length for a jammy boiled egg, a short presentation or a written reflection. A 6 minute bomb timer handles jobs that need a little more than five minutes.</p><p>This page loads 6:00, so there is no need to fiddle with the buttons.</p><ul><li><strong>Jammy boiled eggs:</strong> six minutes in boiling water often gives a set white and a soft, jammy yolk.</li><li><strong>Short presentations:</strong> student talks and lightning talks often have a six-minute slot.</li><li><strong>Exit reflections:</strong> students write what they learned and one question they still have.</li><li><strong>Room laps:</strong> walk through the house and put away anything that is out of place.</li><li><strong>Plant care:</strong> water and check every plant before the bomb blows.</li></ul>"
+   },
+   {
+    "h2": "How to boil eggs with the 6 minute bomb timer",
+    "html": "<p>Lower the eggs into boiling water, start the 6 minute bomb timer, and move them to cold water at the bang. Egg size, starting temperature and how hard the water boils all change the result, so treat six minutes as a starting point.</p><ol><li>Bring a pot of water to a steady boil.</li><li>Lower the eggs in gently with a spoon.</li><li>Tap the bomb to start the six minutes. The Kitchen world makes a fitting backdrop.</li><li>At the bang, move the eggs to a bowl of cold water to stop the cooking.</li><li>Peel and check the yolk. Tap -30 s next time for runnier or +30 s for firmer.</li></ol><table><thead><tr><th>Boil time</th><th>Yolk you can expect</th><th>Timer page</th></tr></thead><tbody><tr><td>6 minutes</td><td>Soft and jammy</td><td>This page</td></tr><tr><td>8 minutes</td><td>Mostly firm, soft center</td><td>8 minute bomb timer</td></tr><tr><td>10 minutes</td><td>Firm</td><td>10 minute bomb timer</td></tr></tbody></table>"
+   },
+   {
+    "h2": "How do you time a talk with a 6 minute timer?",
+    "html": "<p>Put the 6 minute timer where the speaker can see it and use the color changes as cues. Green means keep going, amber means past halfway, and red means wrap up.</p><p>Place a laptop facing the speaker, or show the timer on the room screen. The bomb starts shaking for the last ten seconds, a clear signal to finish the sentence. Some formats need an exact length. A talk of twenty slides at twenty seconds each runs 6:40. Use <strong>Custom</strong> to set 6:40, or start at 6:00 and tap +30 s for 6:30 if you want a margin.</p>"
+   },
+   {
+    "h2": "Which nearby lengths might suit you better?",
+    "html": "<p>If six minutes is a little off, a neighboring page probably fits. Each one loads its own time.</p><p>For a firmer yolk, see the <a href=\"/8-minute-bomb-timer/\">8 minute bomb timer</a>. For a quicker kitchen job, the <a href=\"/4-minute-bomb-timer/\">4 minute bomb timer</a> suits French press coffee. Teachers timing student talks back to back may find the <a href=\"/classroom-timer/\">classroom timer</a> page useful for smartboard setup tips.</p>"
+   },
+   {
+    "h2": "How do exit reflections work with a 6 minute timer?",
+    "html": "<p>Put the six-minute fuse on the board at the end of a lesson and have students write until the bang. Six minutes gives time for a real answer without eating into the next class.</p><p>Two prompts work well: \"One thing I learned today\" and \"One question I still have.\" Students who finish early can add a drawing or an example. Collect the slips at the bang and use the questions to plan tomorrow's warm-up. Sound set to soft keeps the room calm while they write.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How long should I boil an egg for a jammy yolk?",
+    "a": "About six minutes in boiling water is a common choice for large eggs. Adjust by 30 seconds to suit your eggs and stove."
+   },
+   {
+    "q": "Can I set 6 minutes 40 seconds for a slide talk?",
+    "a": "Yes. Choose Custom and enter 6:40."
+   },
+   {
+    "q": "Why is there no 6:00 chip?",
+    "a": "The chips cover the most common lengths. This page loads 6:00 for you, and Custom sets it again whenever you need it."
+   },
+   {
+    "q": "Will my wet hands need to touch the phone while eggs boil?",
+    "a": "No. The screen stays awake while the timer runs, so you can leave the phone alone until the bang."
+   }
+  ]
+ },
+ {
+  "slug": "8-minute-bomb-timer",
+  "title": "8 Minute Bomb Timer for Station Rotations and Pasta",
+  "description": "Free 8 minute bomb timer for classroom station rotations, pasta, soft-boiled eggs and group tasks. Full screen on a smartboard, no sign-up.",
+  "h1": "8 Minute Bomb Timer",
+  "lede": "This is a free 8 minute bomb timer for station rotations, pasta and eggs, with a fuse that burns for eight minutes.",
+  "sections": [
+   {
+    "h2": "What is an 8 minute bomb timer good for?",
+    "html": "<p>An 8 minute bomb timer works well for classroom station rotations, cooking pasta and soft-boiled eggs with a firmer center. Eight minutes is long enough for a proper activity but short enough to keep a group moving.</p><p>This page loads 8:00 and is ready to start as soon as it opens.</p><ul><li><strong>Soft-boiled eggs with a firmer center:</strong> about eight minutes in boiling water gives a fully set white and a yolk that is mostly firm but still soft in the middle.</li><li><strong>Station rotations:</strong> small groups spend eight minutes at each table, then move on at the bang.</li><li><strong>Pasta:</strong> many dried pasta shapes cook in eight to ten minutes. Check the package and taste.</li><li><strong>Group problem solving:</strong> a team works through one challenge before sharing answers.</li><li><strong>Reading in pairs:</strong> partners take turns reading a short passage aloud.</li></ul>"
+   },
+   {
+    "h2": "How to run station rotations with an 8 minute timer",
+    "html": "<p>Show the 8 minute timer full screen on the smartboard and move groups at every bang. Students check the bomb instead of asking how long is left.</p><ol><li>Open this page on the classroom computer and press <kbd>F</kbd> for full screen.</li><li>Explain the rule: when the bomb blows, tidy your station and move clockwise.</li><li>Press <kbd>Space</kbd> to start the first eight minutes.</li><li>If one group needs a little more, tap +30 s while the timer runs instead of restarting.</li><li>After the bang, give groups a short move, then press <strong>Run again</strong> for the next station.</li></ol><p>For the move itself, try the <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a>. Teachers who want help with those in-between moments can read the <a href=\"/transition-timer/\">transition timer</a> page.</p>"
+   },
+   {
+    "h2": "How do you cook pasta and eggs with an 8 minute timer?",
+    "html": "<p>Start the fuse when the pasta or eggs hit boiling water, and check them just before the bang. Stoves, pots and altitude all change cooking times, so eight minutes is a starting point.</p><p>Taste the pasta a minute before the end. For eggs, move them to cold water as soon as the bomb blows so they stop cooking. The Kitchen world fits the job, sound set to loud cuts through a busy kitchen, and the screen stays awake while the fuse burns. For a runnier yolk, use the <a href=\"/6-minute-bomb-timer/\">6 minute bomb timer</a>. For thicker pasta shapes, the <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a> is a tap away.</p>"
+   },
+   {
+    "h2": "Why use a bomb instead of a plain clock?",
+    "html": "<p>A bomb shows time passing in a way people notice from across a room. The fuse shortens, the face changes mood and the display moves from green to amber to red.</p><p>During rotations that means fewer interruptions. In a busy kitchen it means you notice the last ten seconds, when the bomb shakes and the ticking speeds up. If that shaking is too much for some students, the Motion switch calms the animation.</p>"
+   },
+   {
+    "h2": "How do partners share reading time in eight minutes?",
+    "html": "<p>Give each partner four minutes to read aloud, or let them swap every page until the bang. Eight minutes is enough for a short passage plus a quick talk about it.</p><p>The nervous face at the halfway point is a natural cue to switch readers. Listeners can follow along with a finger and note one new word. When the bomb blows, each pair shares one thing they noticed. For a longer reading block, try the <a href=\"/15-minute-bomb-timer/\">15 minute bomb timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is 8 minutes enough for a hard-boiled egg?",
+    "a": "Eight minutes usually gives a mostly firm yolk with a soft center. For a fully firm yolk, many cooks go to 10 to 12 minutes."
+   },
+   {
+    "q": "How do I use the 8 minute timer for station rotations?",
+    "a": "Run 8 minutes per station, then a short timer for moving. Press Run again to start the next station."
+   },
+   {
+    "q": "Can I set the timer to 8 minutes after picking another time?",
+    "a": "Use Custom and enter 8:00, or reload this page."
+   }
+  ]
+ },
+ {
+  "slug": "10-minute-bomb-timer",
+  "title": "10 Minute Bomb Timer for Reading, Workouts and Meetings",
+  "description": "Free 10 minute bomb timer for reading time, quick workouts, test sections and brainstorms. Big fuse, ticking sound, no sign-up, works offline.",
+  "h1": "10 Minute Bomb Timer",
+  "lede": "This is a free 10 minute bomb timer: a cartoon bomb burns its fuse for ten minutes, then explodes.",
+  "sections": [
+   {
+    "h2": "What can you do with a 10 minute bomb timer?",
+    "html": "<p>A 10 minute bomb timer is a good fit for any task that needs real focus but should not drag on. Ten minutes is long enough to get into a job and short enough that most kids and adults can stay with it.</p><p>This page loads 10:00, and the 10:00 chip brings it back in one tap. Common uses:</p><ul><li><strong>Reading time:</strong> ten minutes of quiet reading after lunch or before bed.</li><li><strong>Ten-minute workouts:</strong> a short circuit of squats, push-ups and lunges at home.</li><li><strong>Agenda items:</strong> give the biggest topic in a meeting ten minutes, then decide or park it.</li><li><strong>Test sections:</strong> a short math or spelling section with a firm stop.</li><li><strong>Brainstorms:</strong> write down every idea for ten minutes before anyone judges them.</li></ul>"
+   },
+   {
+    "h2": "How to set up a 10 minute timer",
+    "html": "<p>Open this page and press Start. The 10 minute timer is already loaded, so there is nothing to type.</p><ol><li>Pick a bomb and a world if you want a change. All 8 bombs and 10 worlds are free.</li><li>Choose a sound level. Soft suits reading time, and loud suits a gym or a busy kitchen.</li><li>Press <kbd>F</kbd> or the full screen button if the timer goes on a projector or TV.</li><li>Press <strong>Start</strong>, tap the bomb, or press <kbd>Space</kbd>.</li><li>At the bang, press <strong>Run again</strong> for another ten minutes or <strong>Change time</strong> for something new.</li></ol>"
+   },
+   {
+    "h2": "How the bomb timer 10 minutes long paces a group",
+    "html": "<p>The bomb timer 10 minutes long splits itself into clear stages. For the first five minutes the bomb is calm, the display is green and the ticking is slow. At the halfway mark the face turns nervous and the ticking speeds up. In the last ten seconds the bomb shakes, the display goes red and the face panics.</p><p>Those stages give people a sense of where they are without reading the clock. During a brainstorm, the nervous face is a good cue to stop adding ideas and start grouping them. During a test section, it reminds students to check their work. If a group needs a moment more, tap +30 s while the 10 minutes timer bomb keeps running.</p>"
+   },
+   {
+    "h2": "How do you share a 10 minute timer with a team?",
+    "html": "<p>Use the share button to send the timer as a link. The link carries the time, bomb and world, so everyone opens the same ten-minute setup.</p><p>You can copy the link, send it on WhatsApp, or use your device's share menu. A link for ten minutes looks like bomb-timer.github.io/?t=600, since the time is counted in seconds. This is handy for a remote meeting where each person times their own agenda item, or for a coach who wants every player to run the same ten-minute workout at home. Each person presses Start on their own device, so the timers run independently.</p>"
+   },
+   {
+    "h2": "Is ten minutes the right length?",
+    "html": "<p>Ten minutes works best for one focused task with a clear end. If the task keeps spilling over, try a different length instead of adding time over and over.</p><ul><li>For a warm-up or a single agenda point, the <a href=\"/5-minute-bomb-timer/\">5 minute bomb timer</a> is often enough.</li><li>For homework or instrument practice, the <a href=\"/15-minute-bomb-timer/\">15 minute bomb timer</a> gives a little more room.</li><li>For independent work in class, see the <a href=\"/classroom-timer/\">classroom timer</a> page for smartboard tips.</li></ul><p>The countdown stays accurate if you switch to another tab, and the tab title shows the time left. That helps when you run a meeting from the same laptop that shows the timer.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I run a 10 minute workout with this timer?",
+    "a": "Yes. Start the timer and work through your moves until the bang. Set sound to loud so you hear it over music."
+   },
+   {
+    "q": "Will the 10 minute timer keep going if I open my slides in another tab?",
+    "a": "Yes. It stays accurate in the background, and the tab title shows the minutes left."
+   },
+   {
+    "q": "How do I get back to 10 minutes after using a different time?",
+    "a": "Tap the 10:00 chip. It is one of the presets, so it is always one tap away."
+   },
+   {
+    "q": "Can students see the 10 minute timer from the back of the room?",
+    "a": "Press F for full screen. The bomb, fuse and digits then fill the projector or smartboard."
+   }
+  ]
+ },
+ {
+  "slug": "15-minute-bomb-timer",
+  "title": "15 Minute Bomb Timer for Homework, Practice and Baking",
+  "description": "A 15 minute bomb timer for homework chunks, music practice, silent reading and baking. Free cartoon countdown with sound, no sign-up and no ads.",
+  "h1": "15 Minute Bomb Timer",
+  "lede": "This page is a free 15 minute bomb timer, a quarter-hour countdown with a burning fuse and a cartoon bang.",
+  "sections": [
+   {
+    "h2": "What is a 15 minute bomb timer good for?",
+    "html": "<p>A 15 minute bomb timer suits tasks that need steady effort for a quarter of an hour. It is a common length for younger kids' homework, music practice and short quizzes. This page loads 15:00 so you can start right away.</p><ul><li><strong>Homework chunks:</strong> younger kids often work better in short blocks with a break after each one.</li><li><strong>Instrument practice:</strong> fifteen minutes of scales and one piece is a realistic daily goal.</li><li><strong>Silent reading:</strong> a quiet stretch at the start of the school day.</li><li><strong>Classroom quizzes:</strong> a short written quiz with a clear finish.</li><li><strong>Dough rest or a short bake:</strong> resting pastry dough, or a tray of thin cookies. Check your recipe for the exact time.</li></ul>"
+   },
+   {
+    "h2": "How to split homework into 15 minute chunks",
+    "html": "<p>Breaking homework into 15 minute blocks makes a big pile feel smaller. The fuse gives kids a finish line they can see.</p><ol><li>List the homework tasks and pick the first one.</li><li>Start the 15 minute timer bomb and work only on that task.</li><li>At the bang, take a short break to stretch or grab a drink.</li><li>Press <strong>Run again</strong> and start the next chunk.</li><li>Stop after two or three chunks, or when the list is done.</li></ol><p>If a task is nearly finished when the bomb goes off, it is fine to keep going for a minute. The point is a steady rhythm, not a hard rule.</p>"
+   },
+   {
+    "h2": "Which settings suit each 15 minute task?",
+    "html": "<p>Most 15 minute tasks need a calm timer, so soft sound and the Motion switch help. Busy kitchens are the exception, where loud sound works better.</p><table><thead><tr><th>Task</th><th>Sound</th><th>Tip</th></tr></thead><tbody><tr><td>Homework</td><td>Soft</td><td>Place the screen to the side so the fuse is visible but not distracting.</td></tr><tr><td>Music practice</td><td>Loud</td><td>The bang needs to carry over the instrument.</td></tr><tr><td>Silent reading</td><td>Soft or off</td><td>Turn on Motion for a calmer animation.</td></tr><tr><td>Baking</td><td>Loud</td><td>Use the Kitchen world and keep the phone away from the stove.</td></tr></tbody></table>"
+   },
+   {
+    "h2": "How do you plan 15 minutes of instrument practice?",
+    "html": "<p>Split the fifteen minutes into a warm-up, a hard spot and a play-through. The fuse keeps you honest about each part.</p><p>Spend the first few minutes on scales or long tones while the bomb is calm and the display is green. Once the face turns nervous at the halfway point, switch to the tricky bars of your piece and repeat them slowly. Use the last few minutes to play the whole piece once from start to finish. When the bomb explodes, write one line about what to fix tomorrow. Short daily sessions like this tend to stick better than one long weekend session.</p>"
+   },
+   {
+    "h2": "Getting the bomb timer 15 minutes long back",
+    "html": "<p>There is no 15:00 chip, so use Custom or reload this page to set a bomb timer 15 minutes long again. Your last time is also remembered on your device.</p><p>The +30 s and -30 s buttons fine-tune it. Bake times often vary by a minute or two, so add 30 seconds at a time while the cookies finish. For a shorter session, the <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a> is one tap away, and the <a href=\"/20-minute-bomb-timer/\">20 minute bomb timer</a> covers longer reading. Teachers running a quick test can also look at the <a href=\"/quiz-timer/\">quiz timer</a> page for question-by-question timing.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How long should a young child do homework in one sitting?",
+    "a": "Many families find 10 to 20 minutes per block works well for younger kids, with a short break between blocks. Adjust to what your child can manage."
+   },
+   {
+    "q": "Can I use the 15 minute timer for piano or guitar practice?",
+    "a": "Yes. Set sound to loud so you hear the explosion over the instrument, then press Run again for a second session if you want one."
+   },
+   {
+    "q": "Is there a timer for 15 minutes bomb style with no shaking?",
+    "a": "Yes. Turn on the Motion switch and the bomb stops shaking, with calmer animation overall."
+   }
+  ]
+ },
+ {
+  "slug": "20-minute-bomb-timer",
+  "title": "20 Minute Bomb Timer for Naps, Reading and Focus Work",
+  "description": "Free 20 minute bomb timer for power naps, nightly reading, independent work and muffins. Visible fuse, loud or soft sound, and it works offline.",
+  "h1": "20 Minute Bomb Timer",
+  "lede": "This is a free 20 minute bomb timer: a cartoon fuse burns for twenty minutes and ends with an explosion sound.",
+  "sections": [
+   {
+    "h2": "When should you use a 20 minute bomb timer?",
+    "html": "<p>Use a 20 minute bomb timer for tasks that need a solid block of attention but should stop on time. Twenty minutes is a popular length for reading logs, short naps and independent work. This page loads 20:00, ready to start.</p><ul><li><strong>Power naps:</strong> a short rest that ends before you fall into deep sleep.</li><li><strong>Nightly reading logs:</strong> many schools ask kids to read for about twenty minutes each night.</li><li><strong>Independent work blocks:</strong> students work on their own while the teacher meets with small groups.</li><li><strong>Muffins:</strong> many muffin recipes bake for around 18 to 22 minutes. Check your recipe and oven.</li></ul>"
+   },
+   {
+    "h2": "How to take a power nap with a 20 minute timer",
+    "html": "<p>A 20 minute timer with bomb sound makes a simple nap alarm. Set it up before you lie down so you are not fiddling with settings while sleepy.</p><ol><li>Open this page and set sound to loud.</li><li>Turn the screen brightness down. The page keeps the screen awake while the timer runs.</li><li>Press Start and place the phone face down nearby.</li><li>Wake to the explosion and get up before you are tempted to restart it.</li></ol><p>Check that your phone's own volume is up and that silent mode is off. The timer can only be as loud as your device allows.</p>"
+   },
+   {
+    "h2": "Reading logs and independent work with a 20 minute timer bomb",
+    "html": "<p>A 20 minute timer bomb gives kids a clear target for nightly reading. They read until the bang, write the date and minutes in their log, and they are done.</p><p>The bomb's face tells them how far along they are. It stays calm for the first ten minutes, turns nervous after halfway, and panics in the last ten seconds. Younger readers who ask \"How much longer?\" every few minutes can check the face and the fuse instead.</p><p>In class, the same setup works for independent work while the teacher runs small groups. Put the timer on the smartboard in full screen and set sound to soft so it does not interrupt. The <a href=\"/classroom-timer/\">classroom timer</a> page has more tips for smartboards, and the <a href=\"/transition-timer/\">transition timer</a> helps with the move back to whole-class work.</p>"
+   },
+   {
+    "h2": "How do you bake muffins with a 20 minute timer?",
+    "html": "<p>Start the timer as soon as the tray goes into the oven, and check the muffins a minute or two before the bang. Ovens vary, so the recipe time is a guide.</p><p>Pick the Kitchen world and set sound to loud so you hear it from the next room. The screen stays awake while the fuse burns, so you will not need to unlock the phone with floury hands. When the bomb explodes, push a toothpick into the middle of one muffin. If it comes out clean, they are done. If not, start the timer again with Custom set to two or three minutes, or tap +30 s a few times before you press Start.</p>"
+   },
+   {
+    "h2": "Changing the bomb timer 20 minutes long",
+    "html": "<p>The bomb timer 20 minutes long is not a preset chip, so reload this page or use Custom to set it again. Use +30 s to stretch a bake by half a minute while you check the muffins.</p><p>For a shorter block, try the <a href=\"/15-minute-bomb-timer/\">15 minute bomb timer</a>. For a longer focus session, the <a href=\"/30-minute-bomb-timer/\">30 minute bomb timer</a> adds ten more minutes.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is 20 minutes a good length for a power nap?",
+    "a": "Twenty minutes is a length many people use for a short nap. Some prefer a little shorter or longer, so adjust with the -30 s and +30 s buttons."
+   },
+   {
+    "q": "Will the screen stay on during a 20 minute nap?",
+    "a": "Yes. The page keeps the screen awake while the timer runs, so turn the brightness down or place the phone face down."
+   },
+   {
+    "q": "Can my child use the 20 minute timer for a reading log on a tablet?",
+    "a": "Yes. Open this page on the tablet, press Start, and the bomb explodes when the twenty minutes are up."
+   }
+  ]
+ },
+ {
+  "slug": "30-minute-bomb-timer",
+  "title": "30 Minute Bomb Timer for Focus, Workouts and Baking",
+  "description": "A 30 minute bomb timer for focus blocks, workouts, cakes, lesson segments and board game time caps. Free, no sign-up, and the fuse is easy to see.",
+  "h1": "30 Minute Bomb Timer",
+  "lede": "This page is a free 30 minute bomb timer, a half-hour countdown with a burning fuse and a cartoon explosion.",
+  "sections": [
+   {
+    "h2": "What can a 30 minute bomb timer help with?",
+    "html": "<p>A 30 minute bomb timer covers a half-hour block of work, exercise or cooking. Thirty minutes is long enough to finish something real, which makes it a popular length for focus sessions. This page loads 30:00, ready to start.</p><ul><li><strong>Focus blocks:</strong> one task, phone face down, until the bang.</li><li><strong>Workouts:</strong> a half-hour session of cardio, weights or a yoga routine.</li><li><strong>Cake baking:</strong> many simple cakes bake for around 25 to 35 minutes. Check your recipe and test with a toothpick.</li><li><strong>Lesson segments:</strong> one part of a longer lesson, such as group work or a lab.</li><li><strong>Board game time caps:</strong> end a long game after half an hour and count points.</li></ul>"
+   },
+   {
+    "h2": "How to run a 30 minute focus block",
+    "html": "<p>A focus block works best when you decide the task before the fuse is lit. The 30 minute timer bomb then holds you to it.</p><ol><li>Write down the one task for this block.</li><li>Close other tabs or leave the timer in one tab. The tab title shows the time left.</li><li>Press Start and work until the bang.</li><li>Take a short break. The <a href=\"/5-minute-bomb-timer/\">5 minute bomb timer</a> works well for that.</li><li>Press Run again for the next block, or stop for the day.</li></ol><p>The countdown stays accurate if you switch tabs. If time runs out while you are in another tab, the end screen is waiting when you come back.</p>"
+   },
+   {
+    "h2": "Using a bomb timer 30 minutes long for board games",
+    "html": "<p>A bomb timer 30 minutes long is a simple way to cap a game that tends to run late. Agree on the rule before you start: when the bomb goes off, finish the current round and count points.</p><p>Put the phone or tablet at the side of the table. The face on the bomb gives everyone a sense of progress. It stays calm for the first fifteen minutes, gets nervous after halfway, and panics in the last ten seconds. Players can speed up their turns as the display shifts from green toward red.</p><p>For a single player's turn rather than the whole game, use the <a href=\"/15-second-bomb-timer/\">15 second bomb timer</a>. For party challenges, the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a> has game ideas.</p>"
+   },
+   {
+    "h2": "Can a 30 minute timer run one part of a lesson?",
+    "html": "<p>Yes. A 30 minute timer works well for one segment of a longer lesson, such as group work, a lab or a writing task. The fuse shows the class how much of the segment is left.</p><p>Explain the task first, then start the timer on the smartboard in full screen. Students can see the display move from green to amber to red as the half hour passes. When the bomb explodes, bring everyone back together for sharing. The Classroom world fits a school setting, and the <a href=\"/transition-timer/\">transition timer</a> helps with the move to the next activity.</p>"
+   },
+   {
+    "h2": "Tips for longer 30 minute timers",
+    "html": "<p>Over thirty minutes, small settings matter. Choose them before you start so the timer runs without interruptions.</p><ul><li>Pick soft sound for focus work and loud sound for a workout or a kitchen.</li><li>Use Lite mode on older laptops if the animation slows other programs.</li><li>The screen stays awake while the timer runs, so plug in a phone that is low on battery.</li><li>The 30:00 time is not a chip. Reload this page or use Custom to set it again.</li></ul><p>Need more time? The <a href=\"/1-hour-bomb-timer/\">1 hour bomb timer</a> doubles it.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I use the 30 minute timer to end a board game on time?",
+    "a": "Yes. Start it when the game begins, and when the bomb explodes, finish the round and count points."
+   },
+   {
+    "q": "Does a 30 minute timer drain my phone battery?",
+    "a": "The screen stays awake while it runs, which uses more battery than a locked phone. Plug in if your battery is low, and turn on Lite mode on older devices."
+   },
+   {
+    "q": "How do I check a cake before the 30 minutes are up?",
+    "a": "Pause with Space or the pause button, check the cake, then resume. Add +30 s if it needs a little longer."
+   }
+  ]
+ },
+ {
+  "slug": "1-hour-bomb-timer",
+  "title": "1 Hour Bomb Timer: 60 Minute Countdown for Exams and Study",
+  "description": "Free 1 hour bomb timer for exams, study blocks and screen-time limits. A 60 minute countdown that keeps the screen awake and shows time in the tab.",
+  "h1": "1 Hour Bomb Timer",
+  "lede": "This is a free 1 hour bomb timer: a 60 minute countdown with a burning fuse that ends in a cartoon explosion.",
+  "sections": [
+   {
+    "h2": "What is a 1 hour bomb timer used for?",
+    "html": "<p>A 1 hour bomb timer is used for long, fixed blocks of time such as exams, study sessions and screen-time limits. Sixty minutes is also the longest time the timer can count, so this page loads the maximum.</p><ul><li><strong>Exams and mock tests:</strong> a full hour with a clear, visible finish.</li><li><strong>Study blocks:</strong> one subject for an hour, then a proper break.</li><li><strong>Screen-time limits:</strong> an hour of games or shows, with an ending everyone can see coming.</li><li><strong>Long cooking steps:</strong> slow roasting or letting bread dough rise.</li></ul>"
+   },
+   {
+    "h2": "How to run an exam with a 60 minute bomb timer",
+    "html": "<p>For an exam, set up the 60 minute bomb timer before students arrive so the start is clean. A projector or smartboard in full screen works best.</p><ol><li>Open this page on the computer connected to the projector.</li><li>Pick the Plain world and set sound to soft or off so the ticking does not disturb anyone.</li><li>Turn on Motion for a calmer animation.</li><li>Press <kbd>F</kbd> for full screen.</li><li>Press <kbd>Space</kbd> when you say \"Begin.\"</li></ol><p>The screen stays awake while the timer runs, so the projector will not go to sleep halfway through. If you need to stop the clock for an interruption, press <kbd>Space</kbd> to pause and again to resume.</p>"
+   },
+   {
+    "h2": "How should you split an hour?",
+    "html": "<p>An hour can be one long block or two shorter ones. Pick the setup that matches the task.</p><table><thead><tr><th>Plan</th><th>Good for</th><th>Timer</th></tr></thead><tbody><tr><td>One 60 minute block</td><td>Exams, screen-time limits</td><td>This page</td></tr><tr><td>Two 30 minute blocks</td><td>Study with a break in the middle</td><td><a href=\"/30-minute-bomb-timer/\">30 minute bomb timer</a></td></tr><tr><td>Three 20 minute blocks</td><td>Younger students, mixed subjects</td><td><a href=\"/20-minute-bomb-timer/\">20 minute bomb timer</a></td></tr></tbody></table>"
+   },
+   {
+    "h2": "Does the 1 hour timer work without internet?",
+    "html": "<p>Yes, after your first visit. The timer works offline, so it keeps running even if the school or office Wi-Fi drops during an exam.</p><p>To be safe, open the page once on the exam computer the day before. You can also add the timer to your home screen on a phone or tablet so it opens like an app. Your last time, bomb, world and sound setting are saved on the device, so the setup you tested is the setup you get on exam day. For practice tests that time one section at a time, the <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a> is a better fit.</p>"
+   },
+   {
+    "h2": "Keeping track of a 1 hour timer",
+    "html": "<p>You do not need to watch a 1 hour timer the whole time. The browser tab title shows the time left, and the countdown stays accurate if you switch to other tabs.</p><p>That makes it useful on a work laptop. Start the timer for a study block, open your notes in another tab, and glance at the tab title when you want to check. If time ran out while you were away, the end screen is waiting when you return.</p><p>For screen-time limits at home, set the timer on a device the kids can see. The bomb stays calm for the first half hour, turns nervous after halfway, and panics in the last ten seconds, which gives a fair warning before games end. Teachers using the hour for class work may also like the <a href=\"/classroom-timer/\">classroom timer</a> page.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I set the bomb timer for more than one hour?",
+    "a": "No. Sixty minutes is the maximum. For a longer session, press Run again after the first hour."
+   },
+   {
+    "q": "Will a projector go to sleep during a 1 hour exam timer?",
+    "a": "The page keeps the screen awake while the timer runs. Check your projector's own power settings too."
+   },
+   {
+    "q": "Can I use the 1 hour timer to limit screen time for kids?",
+    "a": "Yes. Start the hour when the games or shows begin, and the explosion marks the end."
+   },
+   {
+    "q": "How can I check the time left without leaving my work?",
+    "a": "Look at the browser tab title. It shows the remaining time while you work in other tabs."
+   }
+  ]
+ },
+ {
+  "slug": "hot-potato-timer",
+  "title": "Hot Potato Timer Online: Random Pass the Bomb Game",
+  "description": "Free hot potato timer with a hidden random fuse. Pass the phone, answer fast and hope it does not blow on you. Rules and variations inside.",
+  "h1": "Hot Potato Timer",
+  "lede": "This is a free hot potato timer: a hidden random fuse for pass-the-bomb games on one phone or tablet.",
+  "sections": [
+   {
+    "h2": "What is a hot potato timer?",
+    "html": "<p>A hot potato timer is a countdown that ends at a random moment nobody can see. Whoever is holding the device when it blows loses the round.</p><p>This page opens in hidden fuse mode with the Hot Potato character in the Kitchen world. The timer picks a random time inside the range you choose and shows ??:?? instead of the digits. In this mode the ticking stays at one steady speed, so players cannot listen for the end. Press <strong>Run again</strong> after each bang and the random timer picks a new time, so no two rounds feel the same.</p>"
+   },
+   {
+    "h2": "How to play pass the bomb",
+    "html": "<p>Pass the bomb is simple: sit in a circle, answer a prompt, and pass the device before the fuse runs out. You need one phone or tablet and three or more players.</p><ol><li>Sit in a circle and choose a range, such as 20 to 60 seconds.</li><li>Pick a prompt for the round, like \"animals\" or \"words that start with S.\"</li><li>Press Start and hand the phone to the first player.</li><li>That player says one answer that fits, then passes the phone to the left.</li><li>Repeats and long pauses do not count. Keep answering and passing.</li><li>Whoever holds the phone at the BOOM loses a life. Three lives each is a good start.</li><li>Press Run again, pick a new prompt, and play the next round.</li></ol>"
+   },
+   {
+    "h2": "Which hidden fuse range should you pick?",
+    "html": "<p>Shorter ranges suit small groups and fast answers, while longer ranges suit big circles and games where people move around. Use this as a starting guide:</p><table><thead><tr><th>Range</th><th>Good for</th></tr></thead><tbody><tr><td>10 to 30 seconds</td><td>3 or 4 players, quick word rounds</td></tr><tr><td>20 to 60 seconds</td><td>Most family and party groups</td></tr><tr><td>30 to 90 seconds</td><td>Big circles, the ball version</td></tr><tr><td>1 to 3 minutes</td><td>Musical-chairs style games</td></tr><tr><td>Custom</td><td>Any minimum and maximum you set</td></tr></tbody></table>"
+   },
+   {
+    "h2": "Pass the bomb variations to try",
+    "html": "<p>Once the basic hot potato game works, change the prompt or the way the bomb moves. Each twist keeps the same random bomb timer at its center.</p><ul><li><strong>Categories:</strong> name things in a group, such as pizza toppings, cartoon characters or US states.</li><li><strong>Word chain:</strong> each word must start with the last letter of the previous one.</li><li><strong>Rhymes:</strong> say a word that rhymes with the starting word, like \"cat.\"</li><li><strong>Ball version:</strong> put the timer on a laptop or TV and pass a soft ball instead of the phone. Whoever holds the ball at the bang is out.</li><li><strong>Musical-chairs style:</strong> players walk around the room passing an object. At the BOOM, the holder sits out the next round.</li></ul><p>For classroom review, mix in questions from the <a href=\"/quiz-timer/\">quiz timer</a> page. Seasonal parties can switch to the Pumpkin with the <a href=\"/halloween-timer/\">Halloween timer</a>, and a fixed-length round works with the <a href=\"/30-second-bomb-timer/\">30 second bomb timer</a>.</p>"
+   },
+   {
+    "h2": "Where can you play the full hot potato game?",
+    "html": "<p>For a ready-made version with built-in categories and lives, play <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato phone game from Pass and Play Games</a>. It handles prompts and scoring, so nobody needs to keep track on paper.</p><p>This page stays useful when you want your own rules, a ball game, or a big screen. Looking for more group ideas? Browse <a href=\"https://passandplaygames.com/party-games\">pass-and-play party games</a>, or try the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a> for one-minute challenges.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can players hear when the hidden fuse is about to blow?",
+    "a": "No. In hidden fuse mode the ticking stays at one steady speed for the whole run, so the sound gives nothing away."
+   },
+   {
+    "q": "How do I get a new random time for the next round?",
+    "a": "Press Run again on the end screen. The timer picks a fresh random time inside the same range."
+   },
+   {
+    "q": "Can I set my own random range?",
+    "a": "Yes. Choose the custom range option and enter the shortest and longest time you want."
+   },
+   {
+    "q": "How many people do I need to play pass the bomb?",
+    "a": "Three is the minimum for a fun round. Larger groups work well with the 30 to 90 second range."
+   }
+  ]
+ },
+ {
+  "slug": "dynamite-timer",
+  "title": "Dynamite Timer: TNT Countdown with a Lit Fuse | Bomb Timer",
+  "description": "A free dynamite timer with a bundle of TNT sticks, a sparking fuse and a desert canyon backdrop. Starts at one minute, works offline, no sign-up.",
+  "h1": "Dynamite Timer",
+  "lede": "This dynamite timer is a free TNT countdown: a bundle of dynamite sticks, a burning fuse and a one-minute start.",
+  "sections": [
+   {
+    "h2": "What is the dynamite timer?",
+    "html": "<p>The dynamite timer is the bomb timer with the Dynamite character, a bundle of TNT sticks, set in the Desert Canyon world. It loads one minute, and you can change the time before you press Start.</p><p>The fuse sparks and shortens as the seconds drop. The display moves from green to amber to red, and the face on the dynamite stays calm, gets nervous after halfway, then panics in the last ten seconds. At zero the TNT goes off with a cartoon explosion, flying particles and a \"BOOM! Time's up\" screen. All of it is drawn in a cartoon style, so it suits kids' games as well as adult game nights.</p>"
+   },
+   {
+    "h2": "When to use a TNT countdown timer",
+    "html": "<p>A TNT countdown timer fits any game where the clock is part of the story. The dynamite look adds a sense of danger without anything real at stake.</p><ul><li><strong>Defuse the dynamite:</strong> players solve riddles or puzzles to \"defuse\" the TNT before it blows.</li><li><strong>Western parties:</strong> a cowboy or gold rush theme pairs well with the Desert Canyon world.</li><li><strong>Tower challenges:</strong> build the tallest cup or block tower before the dynamite countdown ends.</li><li><strong>Card game speed rounds:</strong> play out your hand before the bang.</li><li><strong>History or science lessons:</strong> a fun opener for a unit on mining, the railroad or chemistry.</li></ul><p>For one-minute party challenges, see the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>. For a surprise ending, the <a href=\"/hot-potato-timer/\">random hot potato timer</a> hides the clock.</p><p>For a party, set the device on a table where guests gather and keep sound on loud so the bang carries over talk and music. Share the link with a co-host by copying it or sending it on WhatsApp. The link opens with the same time, character and world, so both of you run the same dynamite countdown on your own screens.</p>"
+   },
+   {
+    "h2": "How to run a defuse-the-dynamite challenge",
+    "html": "<p>A defuse challenge works best when the pause button acts as the \"defuse\" switch. Players race to solve puzzles, and the game master pauses the timer the moment they finish.</p><ol><li>Write three to five riddles, codes or puzzles. Each answer unlocks the next clue.</li><li>Choose a time. One minute suits a single riddle. For a home escape room, use Custom for up to 60 minutes.</li><li>Put the device where the whole team can see the dynamite.</li><li>Press Start and hand over the first clue.</li><li>When the team solves the last puzzle, press <kbd>Space</kbd> to pause. The TNT is defused.</li><li>If the fuse runs out first, the dynamite blows and the game master wins.</li></ol><p>Longer escape games fit the <a href=\"/30-minute-bomb-timer/\">30 minute bomb timer</a> or the <a href=\"/1-hour-bomb-timer/\">1 hour bomb timer</a>, and you can still switch the character to Dynamite.</p>"
+   },
+   {
+    "h2": "Can you change the time or the background?",
+    "html": "<p>Yes. The preset chips, Custom times from 5 seconds to 60 minutes, and the -30 s and +30 s buttons all work with the Dynamite character. You can also move it to any of the 10 worlds.</p><p>Dynamite in the Haunted House makes a good spooky mix for the <a href=\"/halloween-timer/\">Halloween timer</a>. If the shaking is too much for some viewers, turn on the Motion switch. Lite mode keeps older devices running smoothly, and sound can be loud, soft or off.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is the dynamite timer the same as the main bomb timer?",
+    "a": "Yes. It is the same timer, loaded with the Dynamite character, the Desert Canyon world and a one-minute time."
+   },
+   {
+    "q": "Can I pause the dynamite countdown to defuse it?",
+    "a": "Yes. Press Space or the pause control, and press it again to resume if the game continues."
+   },
+   {
+    "q": "Is the dynamite explosion too scary for young kids?",
+    "a": "It is a cartoon explosion. For sensitive kids, set sound to soft or off and turn on the Motion switch."
+   },
+   {
+    "q": "How do I set a long TNT countdown for an escape room game?",
+    "a": "Choose Custom and enter any time up to 60 minutes. The Dynamite character stays selected."
+   }
+  ]
+ },
+ {
+  "slug": "classroom-timer",
+  "title": "Classroom Timer: Visual Bomb Countdown for Smartboards",
+  "description": "Free visual timer for the classroom. Put a cartoon bomb countdown on your smartboard, set any time up to 60 minutes and keep the sound soft.",
+  "h1": "Classroom Timer with a Visual Fuse",
+  "lede": "This classroom timer is a free visual countdown for smartboards, starting at 5 minutes with the Classroom background.",
+  "sections": [
+   {
+    "h2": "What makes a good visual timer for classroom use?",
+    "html": "<p>A good visual timer for classroom use can be read from the back row without anyone reading digits. This one shows time three ways: a fuse that shortens, a display that moves from green to amber to red, and a face that changes from calm to nervous to panicked.</p><p>The page loads the Classic Bomb in the Classroom world with 5:00 on the clock. Students who are still learning to read a clock can follow the fuse and the colors. Older students get the exact digits. The browser tab title also shows the time left, which helps when you switch to slides in another tab.</p>"
+   },
+   {
+    "h2": "How to set up the timer on a smartboard",
+    "html": "<p>Setup takes under a minute: open the page on the computer connected to your board, choose a time, and go full screen.</p><ol><li>Open this page on the classroom computer or laptop linked to the smartboard or projector.</li><li>Tap a preset chip or choose Custom for any time from 5 seconds to 60 minutes.</li><li>Set sound to soft for work time, or loud for games.</li><li>Press <kbd>F</kbd> for full screen, or turn on auto full screen so it happens when you press Start.</li><li>Press Start, tap the bomb on the board, or press <kbd>Space</kbd>.</li></ol><p>The screen stays awake while the timer runs, so the board will not dim halfway through. Your last time, bomb, world and sound are saved on that computer for the next lesson.</p>"
+   },
+   {
+    "h2": "Ways to use a class timer during the day",
+    "html": "<p>A class timer helps any time students need to know how long an activity lasts. Here are common spots in a school day:</p><ul><li><strong>Bell ringers:</strong> five minutes for a warm-up question while you take attendance.</li><li><strong>Partner talk:</strong> two or three minutes per question, then share with the class.</li><li><strong>Independent work:</strong> a <a href=\"/20-minute-bomb-timer/\">20 minute bomb timer</a> for a focused block.</li><li><strong>Moving between activities:</strong> the <a href=\"/transition-timer/\">transition timer</a> gives a short, clear window.</li><li><strong>End-of-day reset:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns tidying into a race.</li><li><strong>Review games:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives each question 30 seconds.</li></ul>"
+   },
+   {
+    "h2": "Is a bomb timer for kids too exciting?",
+    "html": "<p>For most classes it adds energy, and the settings let you tone it down when you need calm. The explosion is a cartoon, and you control how loud and how busy it is.</p><p>Set sound to soft or off during tests. The Motion switch calms the animation and stops the shaking for students who are sensitive to movement. Lite mode reduces particles on older classroom computers. Many teachers save the louder settings and the hidden fuse for games and keep work time quiet.</p><p>If you only need a plain countdown, try the <a href=\"https://passandplaygames.com/tools/timer\">simple online timer from Pass and Play Games</a>.</p>"
+   },
+   {
+    "h2": "How do you share the timer with other teachers?",
+    "html": "<p>Copy the link and send it. Each link carries the time, bomb and world, so a colleague opens the exact same setup.</p><p>The share button can copy the link, send it on WhatsApp, or open your device's share menu. A link such as bomb-timer.github.io/?t=300 opens five minutes. Teachers who use tablets can add the page to the home screen so it opens like an app. Nothing needs installing, and there is no account to create, so a substitute teacher can use the same timer on day one.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can students at the back of the room see the timer?",
+    "a": "Press F for full screen. The fuse, the color of the display and the bomb's face are all easy to read from a distance."
+   },
+   {
+    "q": "Will the smartboard dim during a long activity?",
+    "a": "No. The page keeps the screen awake while the timer is running."
+   },
+   {
+    "q": "Can I keep the same settings for every lesson?",
+    "a": "Yes. Your last time, bomb, world and sound are remembered on that device. You can also bookmark a link that carries the time, bomb and world."
+   },
+   {
+    "q": "Does the classroom timer work if the school internet drops?",
+    "a": "Yes, after the first visit. You can also add it to the home screen, and it keeps working offline."
+   }
+  ]
+ },
+ {
+  "slug": "cleanup-timer",
+  "title": "Clean Up Timer for Kids: 5 Minute Tidy Up Countdown",
+  "description": "Turn tidying into a race with this free clean up timer. A 5 minute bomb countdown kids can watch, plus tidy-up games and routines.",
+  "h1": "Clean Up Timer",
+  "lede": "This clean up timer is a free 5 minute tidy-up countdown that kids can race, set in the Classroom world.",
+  "sections": [
+   {
+    "h2": "How does a clean up timer help kids tidy?",
+    "html": "<p>A clean up timer gives tidying a clear end, and it turns a chore into a race. Kids work faster when they can see the fuse burning and know the job stops at the bang.</p><p>This page loads 5:00 in the Classroom world. The fuse shortens, the display moves from green to amber to red, and the bomb looks nervous once half the time is gone. In the last ten seconds it shakes and the ticking speeds up, which usually sparks a final rush to grab the last few toys. A loud, silly ending also gives kids something to look forward to, which makes the routine easier to repeat the next day.</p>"
+   },
+   {
+    "h2": "How to run a beat-the-bomb tidy up",
+    "html": "<p>Beat the bomb works because the goal is simple: everything put away before the explosion. Keep the rules short so kids can start right away.</p><ol><li>Point out what \"clean\" means, such as books on the shelf, blocks in the bin and paper in the recycling.</li><li>Give each child a zone or a type of item to collect.</li><li>Let a child press Start or tap the bomb.</li><li>Everyone tidies until the bang.</li><li>If the room is done before the BOOM, the group wins. Celebrate, then check the corners.</li></ol><p>Letting kids choose the bomb gives them a stake in the game, and all 8 characters are free. The tidy up timer remembers the last choice on your device.</p>"
+   },
+   {
+    "h2": "How long should a tidy up timer be?",
+    "html": "<p>Five minutes suits most rooms for young kids. Shorter times work for one spot, and longer ones for a big reset.</p><table><thead><tr><th>Mess</th><th>Time to try</th></tr></thead><tbody><tr><td>One table or play mat</td><td>2 minutes</td></tr><tr><td>A playroom or classroom corner</td><td>5 minutes</td></tr><tr><td>A whole bedroom</td><td>10 minutes</td></tr><tr><td>Weekend room reset</td><td>15 minutes</td></tr></tbody></table><p>Use the <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a> for small jobs, the <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a> for a bedroom, or the <a href=\"/15-minute-bomb-timer/\">15 minute bomb timer</a> for a bigger reset.</p>"
+   },
+   {
+    "h2": "Cleanup timer routines for home and class",
+    "html": "<p>A cleanup timer works best when it shows up at the same time every day. Kids learn the routine and start moving when they see the bomb.</p><ul><li><strong>End of the school day:</strong> five minutes to clear desks and stack chairs before the bell.</li><li><strong>After art:</strong> brushes washed, scraps binned and glue sticks capped.</li><li><strong>Before dinner:</strong> toys off the floor while the food finishes.</li><li><strong>Bedtime:</strong> clothes in the hamper and tomorrow's bag packed.</li><li><strong>Car clean-out:</strong> wrappers and cups out after a road trip.</li></ul><p>Teachers can pair this with the <a href=\"/transition-timer/\">transition timer</a> for the next activity, or keep the <a href=\"/classroom-timer/\">classroom timer</a> page open for work time.</p>"
+   },
+   {
+    "h2": "Tips to keep tidy-up time fun",
+    "html": "<p>Keep the rounds short and let kids win often. A tidy up that always beats the bomb feels like a game, while one that never finishes feels like a punishment.</p><ul><li>Start with a time kids can beat, then shorten it as they get faster.</li><li>Let a different child pick the bomb and world each day.</li><li>Tap +30 s when the room is almost done rather than calling it a loss.</li><li>Use soft sound in a classroom next door to others, and loud at home over music.</li><li>Turn on the Motion switch if the shaking bomb makes a child anxious.</li><li>Count how many items each child puts away, and try to beat the total tomorrow.</li></ul>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What should kids do when the clean up timer goes off?",
+    "a": "Stop and look around together. If anything is left, decide whether to tap Run again for a short extra round."
+   },
+   {
+    "q": "Can I add time if the room is nearly clean?",
+    "a": "Yes. Tap +30 s while the timer runs to add half a minute without restarting."
+   },
+   {
+    "q": "Can I play music while the tidy up timer runs?",
+    "a": "Yes. Play music from another app or tab and set the timer sound to loud so kids hear the bang."
+   },
+   {
+    "q": "Which background works best for a tidy up timer?",
+    "a": "The page loads the Classroom world, but any of the 10 worlds works. Kids often like picking their own."
+   }
+  ]
+ },
+ {
+  "slug": "quiz-timer",
+  "title": "Quiz Timer: 30 Second Trivia and Question Countdown",
+  "description": "A free quiz timer for trivia nights and class review games. Each question gets a 30 second countdown with a burning fuse and a cartoon BOOM.",
+  "h1": "Quiz Timer for Trivia and Class Reviews",
+  "lede": "This quiz timer gives each trivia or review question a 30 second answer window with a burning fuse.",
+  "sections": [
+   {
+    "h2": "What is a quiz timer for?",
+    "html": "<p>A quiz timer limits how long players have to answer, which keeps rounds fair and moving. Everyone gets the same window, and nobody has to watch a stopwatch.</p><p>This page loads 0:30, a common length for a written trivia answer. Use it for trivia nights, class review games, family quizzes at the dinner table, or a question game on a long car ride. The fuse, the color of the display and the bomb's face all show how much time is left, so teams can keep their eyes on the answer sheet. The bang also ends each round clearly, so nobody can argue about whether time was up.</p>"
+   },
+   {
+    "h2": "How to run a quiz round with the timer",
+    "html": "<p>Read the question first, then start the clock, so every team hears the whole question before time begins. After that, the timer does the policing for you.</p><ol><li>Read the question aloud, twice if needed.</li><li>Press <kbd>Space</kbd> or tap the bomb to start the 30 seconds.</li><li>Teams talk quietly and write one answer.</li><li>At the BOOM, pens go down.</li><li>Reveal the answer and award points.</li><li>Press Run again for the next question.</li></ol><p>If a team challenges an answer mid-round, press <kbd>Space</kbd> to pause, sort it out, then press it again to resume.</p>"
+   },
+   {
+    "h2": "How long should a question timer be?",
+    "html": "<p>Match the time to the work the question needs. Quick recall needs seconds, while math or picture rounds need a minute or more.</p><table><thead><tr><th>Question type</th><th>Time to try</th></tr></thead><tbody><tr><td>Quick-fire recall</td><td>10 seconds</td></tr><tr><td>Standard trivia</td><td>30 seconds</td></tr><tr><td>Math or multi-step</td><td>1 minute</td></tr><tr><td>Picture or music round</td><td>2 to 3 minutes</td></tr></tbody></table><p>The <a href=\"/10-second-bomb-timer/\">10 second bomb timer</a> handles speed rounds, and the <a href=\"/1-minute-bomb-timer/\">1 minute bomb timer</a> covers longer questions. Every time between 5 seconds and 60 minutes is available through Custom.</p>"
+   },
+   {
+    "h2": "Quiz countdown timer ideas for game night",
+    "html": "<p>A quiz countdown timer can do more than limit answers. A few small changes turn a plain quiz into a party game.</p><ul><li><strong>Hot seat:</strong> one player answers questions on a theme until a hidden fuse blows. The <a href=\"/hot-potato-timer/\">random pass-the-bomb timer</a> explains how hidden fuse works.</li><li><strong>Buzzer-free rounds:</strong> every team writes an answer, so the fastest hand does not win.</li><li><strong>Tiebreaker:</strong> closest number to the real answer before the bang wins.</li><li><strong>Themed nights:</strong> use the Haunted House world for a spooky quiz or the Party world for a birthday.</li></ul><p>Need more ideas for the same evening? Browse <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</p>"
+   },
+   {
+    "h2": "How do you show a quiz timer on a big screen?",
+    "html": "<p>Open the page on a laptop connected to a TV, projector or smartboard, then press <kbd>F</kbd> for full screen. The bomb, fuse and digits fill the screen so every table can see them.</p><p>You can turn on auto full screen so the timer switches to full screen each time you press Start. Keep the question slides in another tab. The tab title shows the time left, and the countdown stays accurate while you switch back and forth. If your venue has spotty internet, open the page once before the event. After the first visit it works offline. Teachers running review games in class can find setup tips on the <a href=\"/classroom-timer/\">classroom timer</a> page.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Should I pause the quiz timer when a team challenges an answer?",
+    "a": "Yes. Press Space to pause, settle the question, then press Space again to resume."
+   },
+   {
+    "q": "Can teams tell how much time is left without reading the numbers?",
+    "a": "Yes. The fuse gets shorter, the display moves from green to amber to red, and the bomb's face shows more panic as time runs out."
+   },
+   {
+    "q": "What is a good time limit for trivia questions?",
+    "a": "Thirty seconds suits most written answers. Use 10 to 15 seconds for quick-fire recall and a minute or more for math or picture rounds."
+   },
+   {
+    "q": "How do I run a hot seat round with the quiz timer?",
+    "a": "Turn on hidden fuse and pick a range. One player answers questions until the bomb blows, and the group counts the correct answers."
+   }
+  ]
+ },
+ {
+  "slug": "transition-timer",
+  "title": "Transition Timer: Visual Countdown for Class and Home",
+  "description": "Free visual transition timer with a burning fuse for moving between activities at school or home. Loads 2 minutes, works offline, no sign-up.",
+  "h1": "Transition Timer for Class and Home",
+  "lede": "A free 2 minute transition timer that shows kids, with a burning fuse, how long is left before the next activity.",
+  "sections": [
+   {
+    "h2": "What is a transition timer?",
+    "html": "<p>A transition timer counts down the short gap between one activity and the next, so everyone knows exactly when the change happens. This one loads 2:00 and shows the time as a cartoon bomb with a fuse that burns shorter every second.</p><p>Transitions are the moments when a class or a family is most likely to drift. Books are half packed, someone is still drawing, and nobody is sure how long they have. A visible countdown answers that question for everyone at once. Common classroom transition timer uses include:</p><ul><li>Moving from the carpet back to desks</li><li>Packing up before lunch, recess or home time</li><li>Switching between learning stations</li><li>Putting away one set of materials and getting out the next</li></ul>"
+   },
+   {
+    "h2": "How to run a classroom transition timer",
+    "html": "<p>Give a clear heads-up, start the timer, and let the fuse do the reminding. The steps below take about ten seconds once you are used to them.</p><ol><li>Tell the class what is changing: \"In two minutes we start math. Put your reading books away and get out a pencil.\"</li><li>Press <kbd>F</kbd> so the bomb fills the smartboard, or turn on auto full screen so it happens when you start.</li><li>Press <kbd>Space</kbd> or tap the bomb to start the countdown.</li><li>Repeat the jobs once while the fuse burns, then stay quiet and let students work.</li><li>When the bomb blows, the next activity begins. Press <strong>Run again</strong> for the next transition later in the day.</li></ol><p>For longer work periods, the <a href=\"/classroom-timer/\">classroom timer for smartboards</a> page covers independent work and group tasks.</p>"
+   },
+   {
+    "h2": "How long should a transition be?",
+    "html": "<p>Most classroom transitions fit in one to three minutes, and two minutes is a sensible default. Shorter moves need less time, and anything involving cleanup needs more. Treat these as starting points and adjust for your group.</p><table><thead><tr><th>Transition</th><th>Starting time</th></tr></thead><tbody><tr><td>Lining up at the door</td><td>1:00</td></tr><tr><td>Carpet to desks</td><td>1:00</td></tr><tr><td>Swapping books or materials</td><td>2:00</td></tr><tr><td>Changing stations</td><td>2:00</td></tr><tr><td>Packing up at the end of the day</td><td>3:00 to 5:00</td></tr></tbody></table><p>Use the chips for 1:00, 2:00, 3:00 and 5:00, or tap +30 s during the run if the class needs a moment more. For bigger messes, the <a href=\"/cleanup-timer/\">tidy up timer for kids</a> loads five minutes, and the <a href=\"/8-minute-bomb-timer/\">8 minute timer for station rotations</a> pairs well with two-minute switches.</p>"
+   },
+   {
+    "h2": "Why a visual transition timer helps",
+    "html": "<p>A visual transition timer lets children see time passing instead of relying on repeated verbal reminders. The shrinking fuse turns \"two more minutes\" into something they can watch.</p><p>The display moves from green to amber to red, and the bomb's face goes from calm to nervous after halfway, then panics in the last ten seconds. Students can read that mood from across the room without needing to read digits. In a quiet room, set sound to soft or off. If the shaking is too much for some students, the Motion switch calms the animation and stops the shake.</p>"
+   },
+   {
+    "h2": "Using a transition timer at home",
+    "html": "<p>The same two-minute countdown works for the tricky handovers in a family day. Start it before the change, not at the moment you want the change to happen.</p><p>Good moments to try it: turning off a screen before dinner, getting out of the bath, moving from play to homework, and getting shoes on before school. For tooth brushing, the <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a> has a simple plan for kids. For a longer wind-down, try the <a href=\"/5-minute-bomb-timer/\">5 minute bomb timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Why does the transition timer start at 2 minutes?",
+    "a": "Two minutes is enough for most classroom moves without leaving time to wander. Pick another chip or use Custom if your transition needs more or less."
+   },
+   {
+    "q": "Can I turn the explosion sound off for transitions?",
+    "a": "Yes. Set sound to off and the countdown and explosion still play visually, which suits quiet rooms."
+   },
+   {
+    "q": "Should I use the same bomb every time for transitions?",
+    "a": "Using one bomb and world for transitions and a different one for work time can make the signal easy for students to recognize. All bombs and worlds are free to mix."
+   },
+   {
+    "q": "Does the transition timer work on an interactive whiteboard?",
+    "a": "Yes. Open the page in the board's browser and press F for full screen. The screen stays awake while the timer runs."
+   }
+  ]
+ },
+ {
+  "slug": "minute-to-win-it-timer",
+  "title": "Minute to Win It Timer: 60 Second Party Game Countdown",
+  "description": "Free minute to win it timer with a Party background and a 60 second fuse for cup stacking and cookie races. No sign-up, works offline.",
+  "h1": "Minute to Win It Timer for Party Games",
+  "lede": "A free 60 second countdown set up for minute to win it party games, with a Party background and a loud BOOM.",
+  "sections": [
+   {
+    "h2": "What is a minute to win it timer?",
+    "html": "<p>A minute to win it timer gives each player exactly 60 seconds to finish a silly challenge using everyday household items. This page loads 1:00 in the Party world, so you can press Start the moment a player is ready.</p><p>The burning fuse works well for an audience. Everyone watching can see the time slip away, and the ticking speeds up at thirty seconds and again in the last ten. When the bomb blows, the round is over, and the BOOM settles any argument about whether the cup tower was finished in time.</p>"
+   },
+   {
+    "h2": "Minute to win it game ideas",
+    "html": "<p>The best one-minute challenges are simple to explain, cheap to set up and slightly harder than they look. Here are some to start with:</p><ul><li><strong>Cup pyramid:</strong> stack plastic cups into a pyramid, then unstack them into a single pile.</li><li><strong>Cookie face:</strong> start with a cookie on your forehead and move it to your mouth without using your hands.</li><li><strong>Bounce shot:</strong> bounce ping-pong balls off the table into a row of cups.</li><li><strong>Spoon carry:</strong> move cotton balls from one bowl to another with a spoon held in your mouth.</li><li><strong>Balloon keep-up:</strong> keep two balloons in the air at once without letting either touch the floor.</li><li><strong>Card house:</strong> build a tower of playing cards at least three levels tall.</li></ul>"
+   },
+   {
+    "h2": "How to host a minute to win it party",
+    "html": "<p>Set up every challenge before guests arrive, test each one yourself, and put the timer on the biggest screen you have. Then the party runs itself.</p><ol><li>Gather supplies for six to ten challenges and lay them out on a table.</li><li>Try each game once so you know it is possible in a minute.</li><li>Put the minute to win it countdown on a TV through a laptop, press <kbd>F</kbd> for full screen and set sound to loud.</li><li>Explain the challenge, count the player in, and press <kbd>Space</kbd> to start.</li><li>Stop the moment the bomb blows and write down the result.</li><li>Press <strong>Run again</strong> for the next player.</li></ol>"
+   },
+   {
+    "h2": "How do you keep a 60 second timer fair?",
+    "html": "<p>Use the same 60 second timer for every player and start it on the same signal, such as \"3, 2, 1, go.\" That keeps every round the same length, whoever is holding the remote.</p><p>For mixed ages, give younger players a head start by tapping +30 s before their turn. You can send the setup to another device with the share button, since links carry the time, bomb and world. If you want shorter, faster rounds for little kids, the <a href=\"/30-second-bomb-timer/\">30 second bomb timer</a> halves the pressure. For everyday one-minute tasks like math drills, see the <a href=\"/1-minute-bomb-timer/\">1 minute bomb timer</a> page.</p>"
+   },
+   {
+    "h2": "What to play between rounds",
+    "html": "<p>A quick group game between challenges keeps everyone involved while the next table is set up. Pass-the-bomb games work well because the whole room plays at once.</p><p>Switch on hidden fuse and pass a phone around the circle, as described on the <a href=\"/hot-potato-timer/\">pass the bomb game rules</a> page. For a full phone version with categories and lives, try <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a>, and browse more <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a> for the rest of the night.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How many challenges should a minute to win it party have?",
+    "a": "Six to ten challenges is a good range for a party of an hour or two. Each round only takes a minute, but setup and cheering take longer."
+   },
+   {
+    "q": "Can younger kids get extra time in minute to win it?",
+    "a": "Yes. Tap +30 s before their turn to give them 90 seconds instead of 60."
+   },
+   {
+    "q": "Which background does the minute to win it timer use?",
+    "a": "It loads the Party world. You can switch to any of the 10 worlds and any of the 8 bombs at no cost."
+   },
+   {
+    "q": "Can I show the 60 second countdown on a TV?",
+    "a": "Yes. Connect a laptop to the TV, open this page, and press F for full screen."
+   }
+  ]
+ },
+ {
+  "slug": "halloween-timer",
+  "title": "Halloween Timer: Spooky Pumpkin Countdown | Bomb Timer",
+  "description": "Free Halloween timer with a pumpkin bomb in a haunted house. Time costume parades, party games and class activities. No sign-up, works offline.",
+  "h1": "Halloween Timer with a Pumpkin Bomb",
+  "lede": "A free Halloween countdown timer with a pumpkin bomb, a haunted house background and a 5 minute fuse.",
+  "sections": [
+   {
+    "h2": "What is the Halloween timer?",
+    "html": "<p>The Halloween timer is the regular bomb timer dressed for October, with the Pumpkin bomb in the Haunted House world and five minutes on the fuse. Everything else works the same, including custom times, hidden fuse and sound settings.</p><p>The pumpkin has a face that reacts as time runs down. It stays calm at first, gets nervous after halfway and panics in the last ten seconds. The display goes from green to amber to red, and the explosion comes with sound and flying particles. That makes it a fun spooky timer for parties, classrooms and haunted-house games at home.</p>"
+   },
+   {
+    "h2": "Halloween party games to play with a timer",
+    "html": "<p>Most Halloween party games are better with a time limit, and a pumpkin bomb adds to the mood. Try these:</p><ul><li><strong>Mummy wrap race:</strong> one player wraps a teammate in toilet paper before the bang. Two minutes is plenty.</li><li><strong>Pumpkin decorating round:</strong> markers, stickers and ten minutes to design the best face.</li><li><strong>Spooky story circle:</strong> each person adds one creepy sentence in thirty seconds, then passes it on.</li><li><strong>Monster freeze:</strong> everyone dances like a monster and freezes at the explosion. Use hidden fuse so nobody knows when it comes.</li><li><strong>Candy sorting race:</strong> sort a bag of mixed candy by color in one minute.</li><li><strong>Costume parade:</strong> each guest gets thirty seconds on the runway.</li></ul>"
+   },
+   {
+    "h2": "How to run a Halloween bomb timer at a class party",
+    "html": "<p>Use one timer for the whole room, on the biggest screen, and keep each activity short. The steps below work for most class parties.</p><ol><li>Open this page on the smartboard. The Pumpkin and Haunted House load on their own.</li><li>Press <kbd>F</kbd> for full screen and set sound to soft for younger classes.</li><li>Explain the first activity and press <kbd>Space</kbd> to start.</li><li>When the pumpkin blows, groups move to the next station.</li><li>Press <strong>Run again</strong> to start the next round with the same time.</li></ol><p>For station ideas and smartboard tips, see the <a href=\"/classroom-timer/\">classroom timer for teachers</a>. For a guessing game where the bang comes at a random moment, read the <a href=\"/hot-potato-timer/\">hidden fuse hot potato rules</a>.</p>"
+   },
+   {
+    "h2": "Is the Halloween timer too scary for little kids?",
+    "html": "<p>The pumpkin is a cartoon character, so the spooky feel mostly comes from the background. For very young children, a few settings make it gentler.</p><p>Set sound to soft or off to quiet the explosion. Turn on the Motion switch to calm the animation and stop the shaking. You can also keep the Pumpkin and switch the world to Night or Plain, or put the Classic Bomb in the Haunted House for older kids who want it spookier.</p>"
+   },
+   {
+    "h2": "Halloween countdown timer for trick-or-treat night",
+    "html": "<p>Short countdowns help the evening run on time. Start a five minute warning before you head out the door, and everyone can watch the pumpkin while they find their shoes and buckets.</p><p>A two-minute costume check before photos works well too. After trick-or-treating, give the kids a set time to sort and trade candy with the <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a>, then put the rest away for another day. Planning ahead for the next holiday? The <a href=\"/christmas-timer/\">Christmas timer with an ornament bomb</a> works the same way.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I use the pumpkin bomb outside of October?",
+    "a": "Yes. The Pumpkin and the Haunted House are available all year, along with every other bomb and world."
+   },
+   {
+    "q": "Can the Halloween timer count down the days until Halloween?",
+    "a": "No. It counts minutes and seconds, from 5 seconds up to 60 minutes."
+   },
+   {
+    "q": "Can I put a different bomb in the Haunted House?",
+    "a": "Yes. Any of the 8 bombs can go in any of the 10 worlds."
+   },
+   {
+    "q": "How do I play a Halloween game where nobody knows when the pumpkin will blow?",
+    "a": "Turn on hidden fuse and pick a range. The clock shows ??:?? and the ticking stays at one speed, so the explosion is a surprise."
+   }
+  ]
+ },
+ {
+  "slug": "christmas-timer",
+  "title": "Christmas Timer: Ornament Bomb Countdown | Bomb Timer",
+  "description": "Free Christmas timer with an ornament bomb in a snowy village for gift wrapping races, gift swaps and class parties. No sign-up, works offline.",
+  "h1": "Christmas Timer with an Ornament Bomb",
+  "lede": "A free Christmas countdown timer for holiday games, with an ornament bomb, a snowy village and a 5 minute fuse.",
+  "sections": [
+   {
+    "h2": "What does the Christmas timer count down?",
+    "html": "<p>The Christmas timer counts down minutes and seconds, from 5 seconds up to 60 minutes. It does not count the days until December 25. It loads five minutes with the Ornament bomb, a round Christmas bauble, in the Snowy Village world.</p><p>Think of it as a holiday timer for the games and jobs that fill the season. The ornament's face starts calm, turns nervous after halfway and panics in the last ten seconds. The fuse burns down, the ticking speeds up, and the bauble finishes with a festive bang.</p>"
+   },
+   {
+    "h2": "Holiday timer ideas for family and friends",
+    "html": "<p>A countdown adds a little pressure to holiday games and keeps chores from dragging. Here are some ways to use it:</p><ul><li><strong>Gift wrapping race:</strong> wrap an oddly shaped item before the bang, then judge the neatest.</li><li><strong>Gift swap rounds:</strong> trade or steal gifts until the ornament blows.</li><li><strong>Cookie decorating:</strong> ten minutes to frost and sprinkle a plate of cookies.</li><li><strong>Name that carol:</strong> hum a tune and let the room guess within thirty seconds.</li><li><strong>Sweater show:</strong> each guest gets thirty seconds to show off their holiday sweater.</li><li><strong>Paper sweep:</strong> after presents, everyone clears wrapping paper in two minutes.</li></ul>"
+   },
+   {
+    "h2": "How to run a gift swap with a Christmas countdown timer",
+    "html": "<p>A hidden fuse turns a regular gift swap into a guessing game, because nobody knows when trading will stop. Here is one simple way to run it.</p><ol><li>Everyone brings one wrapped gift, and players sit in a circle holding one each.</li><li>Turn on hidden fuse and choose the 1 to 3 minute range. The clock shows ??:??.</li><li>Start the timer and read out instructions, such as \"pass left if you have a sibling.\"</li><li>Players swap gifts each time an instruction applies to them.</li><li>When the ornament blows, passing stops, and everyone opens what they are holding.</li></ol><p>The ticking stays at one steady speed in hidden fuse mode, so nobody can hear the end coming. Learn more pass-the-bomb rules on the <a href=\"/hot-potato-timer/\">hot potato game page</a>.</p>"
+   },
+   {
+    "h2": "Christmas timer for classroom parties",
+    "html": "<p>For a class holiday party, put the Christmas timer on the smartboard and use it to move groups between activities. Five minutes per craft or game station keeps things moving.</p><p>Press <kbd>F</kbd> for full screen and set sound to soft if the room is already loud with excitement. When the party ends, the <a href=\"/cleanup-timer/\">clean up timer for kids</a> turns the tidy-up into a race. Teachers can find more smartboard tips on the <a href=\"/classroom-timer/\">classroom timer</a> page. For a quick group game between stations, <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a> runs on a single phone.</p>"
+   },
+   {
+    "h2": "Other seasonal setups",
+    "html": "<p>Every bomb and world is free all year, so you can build your own holiday look. The Snowy Village works with any bomb, and the Ornament works in any world. A Beach Ball in the snow makes a fun choice for a warm-weather Christmas, and the Classic Bomb in the Snowy Village suits a winter game night.</p><p>Earlier in the fall, the <a href=\"/halloween-timer/\">Halloween timer with a pumpkin bomb</a> uses the Haunted House. Share your setup with family by copying the link or sending it on WhatsApp. Links keep the time, bomb and world.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can the Christmas timer count down the days until December 25?",
+    "a": "No. It counts minutes and seconds up to 60 minutes, for games and activities rather than the calendar."
+   },
+   {
+    "q": "Is the ornament bomb available all year?",
+    "a": "Yes. The Ornament and the Snowy Village are free all year, like every other bomb and world."
+   },
+   {
+    "q": "Can I share the Christmas timer with family on WhatsApp?",
+    "a": "Yes. Use the share button and pick WhatsApp. The link opens with the same time, bomb and world."
+   },
+   {
+    "q": "What is a good time limit for a gift wrapping race?",
+    "a": "Three to five minutes works well for most gifts. Use the chips or tap +30 s to adjust."
+   }
+  ]
+ },
+ {
+  "slug": "faq",
+  "title": "Bomb Timer FAQ: Settings, Sounds, Sharing and Privacy",
+  "description": "Answers about the free bomb timer: custom times, hidden fuse, sound, bombs, worlds, offline use, sharing links and privacy. No sign-up needed.",
+  "h1": "Bomb Timer FAQ",
+  "lede": "This page answers common questions about setting up and using the free bomb timer.",
+  "sections": [
+   {
+    "h2": "Where to start",
+    "html": "<p>Most questions come down to a setting on the main timer. Open the <a href=\"/\">free online bomb timer</a> to try any of the answers below as you read. For pass-the-bomb games, see the <a href=\"/hot-potato-timer/\">hidden fuse hot potato rules</a>. Teachers can find smartboard tips on the <a href=\"/classroom-timer/\">classroom timer</a> page, and the <a href=\"/privacy/\">privacy policy</a> explains what stays on your device.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How do I set a custom time on the bomb timer?",
+    "a": "Tap Custom and enter any time from 5 seconds to 60 minutes. The preset chips cover 0:10, 0:30, 1:00, 2:00, 3:00, 5:00 and 10:00."
+   },
+   {
+    "q": "Can I change the time while the countdown is running?",
+    "a": "Yes. The -30 s and +30 s buttons work before and during a run."
+   },
+   {
+    "q": "What is hidden fuse mode?",
+    "a": "Hidden fuse, also called random fuse, picks a random time inside a range you choose and shows ??:?? instead of the clock. Ranges are 10 to 30 seconds, 20 to 60 seconds, 30 to 90 seconds, 1 to 3 minutes, or a custom range."
+   },
+   {
+    "q": "Does the ticking give away the hidden fuse time?",
+    "a": "No. In hidden fuse mode the ticking stays at one steady speed until the explosion. Press Run again to draw a new random time."
+   },
+   {
+    "q": "How do I change or turn off the sound?",
+    "a": "Choose loud, soft or off in the sound setting. With sound off, the fuse, display and explosion still play on screen."
+   },
+   {
+    "q": "Which bomb characters can I choose?",
+    "a": "There are 8, all free: Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb and Beach Ball. Each face reacts as time runs down."
+   },
+   {
+    "q": "What are the worlds?",
+    "a": "Worlds are the 10 animated backgrounds: Night, Classroom, Outer Space, Kitchen, Haunted House, Snowy Village, Party, Beach, Desert Canyon and Plain. Any bomb can go in any world."
+   },
+   {
+    "q": "Does the bomb timer work offline?",
+    "a": "Yes, after your first visit. The pages are saved on your device so the timer opens without a connection."
+   },
+   {
+    "q": "How do I add the bomb timer to my home screen?",
+    "a": "Open your browser menu and choose Add to Home Screen or Install. The timer then opens like an app."
+   },
+   {
+    "q": "How do I share a timer with someone?",
+    "a": "Use the share button to copy the link, send it on WhatsApp or open your device's share menu. The link carries the time, bomb and world, for example bomb-timer.github.io/?t=120."
+   },
+   {
+    "q": "Will the timer stay accurate if I switch tabs?",
+    "a": "Yes. The countdown keeps correct time in the background, and the tab title shows the time left. If time ran out while you were away, you will see the end screen."
+   },
+   {
+    "q": "What do the Motion and Lite settings do?",
+    "a": "The Motion switch calms the animation and stops the shaking for motion-sensitive viewers. Lite mode shows fewer particles so older devices run smoothly."
+   },
+   {
+    "q": "Can I use the bomb timer on a classroom smartboard or TV?",
+    "a": "Yes. Open it in the smartboard's browser, or on a laptop connected to a TV, and press F for full screen. The screen stays awake while it runs."
+   },
+   {
+    "q": "What keyboard shortcuts does the timer support?",
+    "a": "Space starts and pauses, R resets, and F toggles full screen."
+   },
+   {
+    "q": "Does it cost anything to use the bomb timer?",
+    "a": "No. Every bomb, world and setting is free, with no ads and no account needed."
+   },
+   {
+    "q": "Is any of my data uploaded?",
+    "a": "No. Nothing is uploaded. Your last time, bomb, world and sound setting are stored only in your browser on your device."
+   }
+  ]
+ },
+ {
+  "slug": "about",
+  "title": "About Bomb Timer: Who Makes This Free Countdown and Why",
+  "description": "Bomb Timer is made by Dhaval Patel at Pass and Play Games in Adelaide, Australia. Learn why it is free, how it is built, and who to contact.",
+  "h1": "About Bomb Timer",
+  "lede": "Bomb Timer is a free cartoon countdown made by Pass and Play Games in Adelaide, Australia.",
+  "sections": [
+   {
+    "h2": "Who makes Bomb Timer?",
+    "html": "<p>Bomb Timer is made by Dhaval Patel at Pass and Play Games in Adelaide, Australia. Pass and Play Games builds free games that a group can play on one shared phone or tablet.</p><p>You can find the full collection at <a href=\"https://passandplaygames.com/\">Pass and Play Games</a>. One of those games is <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato party game</a>, which adds categories and lives to the classic pass-the-bomb idea.</p>"
+   },
+   {
+    "h2": "Why a free bomb timer?",
+    "html": "<p>A burning fuse shows time running out more clearly than plain numbers, so a cartoon bomb makes a handy timer for games, classrooms and home routines. We wanted one that anyone could open and use straight away.</p><p>That is why everything on this site is free. There are no ads, there is no account to create, and every bomb, world and setting is unlocked from the first visit. You can start with the <a href=\"/\">online bomb timer</a>, set up a pass-the-bomb game with the <a href=\"/hot-potato-timer/\">hot potato timer</a>, or put the <a href=\"/classroom-timer/\">classroom timer</a> on a smartboard.</p>"
+   },
+   {
+    "h2": "How is Bomb Timer built and tested?",
+    "html": "<p>Bomb Timer is a small website that runs entirely in your browser. It is hosted on GitHub Pages and works offline after your first visit.</p><ul><li>Your settings, such as the last time, bomb, world and sound level, are saved only on your device.</li><li>The timer keeps the screen awake while it runs and stays accurate if you switch tabs.</li><li>A Motion switch and a Lite mode make it comfortable for motion-sensitive viewers and older devices.</li></ul><p>Changes are checked at phone and desktop screen sizes before they go live. If something does not work on your device, please tell us through the <a href=\"/contact/\">contact page</a> and include your device and browser.</p>"
+   },
+   {
+    "h2": "Where can I learn more?",
+    "html": "<p>The <a href=\"/faq/\">bomb timer FAQ</a> covers settings, sound, sharing and offline use. The <a href=\"/privacy/\">privacy page</a> explains what stays on your device, and the <a href=\"/terms/\">terms of use</a> set out how the site may be used.</p>"
+   }
+  ],
+  "faqs": []
+ },
+ {
+  "slug": "contact",
+  "title": "Contact Bomb Timer: Report a Bug or Suggest a New Bomb",
+  "description": "Contact the Bomb Timer team at Pass and Play Games. Report a bug, suggest a new bomb or world, or share classroom feedback. Replies in 2 working days.",
+  "h1": "Contact Bomb Timer",
+  "lede": "You can reach the Bomb Timer team by email at contact@passandplaygames.com.",
+  "sections": [
+   {
+    "h2": "How do I contact Bomb Timer?",
+    "html": "<p>Email <a href=\"mailto:contact@passandplaygames.com\">contact@passandplaygames.com</a>. We usually reply within 2 working days. Please write in English, since the site is English only for now.</p>"
+   },
+   {
+    "h2": "What can I write about?",
+    "html": "<ul><li><strong>Bugs:</strong> tell us your device, your browser, the time you set, and which bomb and world you used. Say whether hidden fuse mode was on.</li><li><strong>Ideas:</strong> suggest a new bomb character or a new world you would like to see.</li><li><strong>Classroom feedback:</strong> let us know what works on your smartboard and what could be easier for students.</li></ul><p>Before you write, the <a href=\"/faq/\">bomb timer FAQ</a> may already have the answer. You can read more <a href=\"/about/\">about who makes Bomb Timer</a>, or see how your settings are handled on the <a href=\"/privacy/\">privacy page</a>. We read every message, though we cannot promise to add every idea.</p>"
+   }
+  ],
+  "faqs": []
+ },
+ {
+  "slug": "privacy",
+  "title": "Bomb Timer Privacy Policy: What Stays on Your Device",
+  "description": "How Bomb Timer handles your data: no account, no analytics or ad cookies, settings kept only in your browser, and offline caching. Read the details.",
+  "h1": "Bomb Timer Privacy Policy",
+  "lede": "This page explains what Bomb Timer stores, where it is kept, and what our host may log.",
+  "sections": [
+   {
+    "h2": "What information does Bomb Timer collect?",
+    "html": "<p>Bomb Timer does not ask for an account, and at present it uses no analytics cookies and no advertising cookies. We do not collect your name, email address or location through the timer.</p><p>Everything you do with the <a href=\"/\">bomb timer</a> happens in your browser. Nothing you set is uploaded to us. There are no forms, logins or comment boxes on the site.</p>"
+   },
+   {
+    "h2": "What is stored on my device?",
+    "html": "<p>The timer remembers a few settings so it opens the way you left it: your last time, bomb, world and sound level. These are saved in your browser's localStorage on your device and are never sent anywhere.</p><p>To remove them, clear the site data for bomb-timer.github.io in your browser settings. The timer will then open with its default settings.</p>"
+   },
+   {
+    "h2": "How does offline mode work?",
+    "html": "<p>A service worker saves copies of the site's pages and files in your browser after your first visit. That is what lets the timer load without an internet connection. The cached files contain the site itself, not information about you. If you add the timer to your home screen, it uses the same cached files.</p>"
+   },
+   {
+    "h2": "What does our hosting provider log?",
+    "html": "<p>The site is hosted on GitHub Pages. GitHub may log visitor IP addresses for security purposes when pages are requested. We do not receive or control those logs. You can read the <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub General Privacy Statement</a> for details.</p>"
+   },
+   {
+    "h2": "Questions and changes",
+    "html": "<p>If this policy changes, we will update this page and the date below. Questions are welcome through the <a href=\"/contact/\">contact page</a>. You may also want to read the <a href=\"/terms/\">terms of use</a> and the <a href=\"/faq/\">bomb timer FAQ</a>.</p><p>Last updated: 2 December 2026</p>"
+   }
+  ],
+  "faqs": []
+ },
+ {
+  "slug": "terms",
+  "title": "Bomb Timer Terms of Use: A Free Cartoon Timer, As Is",
+  "description": "Terms of use for Bomb Timer by Pass and Play Games. Free to use as is, a cartoon timer for games and classrooms, and not for safety-critical timing.",
+  "h1": "Bomb Timer Terms of Use",
+  "lede": "These terms explain how you may use Bomb Timer and what to expect from it.",
+  "sections": [
+   {
+    "h2": "Who runs this site?",
+    "html": "<p>Bomb Timer is run by Pass and Play Games. You can learn more <a href=\"/about/\">about Bomb Timer and its maker</a>, or reach us through the <a href=\"/contact/\">contact page</a>.</p>"
+   },
+   {
+    "h2": "Free to use, as is",
+    "html": "<p>The timer is free to use. It is provided as is, without any warranty. We work to keep it accurate and available, but we cannot promise it will always run without errors or interruptions.</p>"
+   },
+   {
+    "h2": "Do not rely on it where timing is critical",
+    "html": "<p>Bomb Timer is a cartoon timer for games, classrooms and everyday routines. Do not rely on it where exact timing is critical or where safety matters, such as medical doses, lab work, official competitions or anything that could cause harm if the timer stopped or ran late. Use a dedicated tool for those jobs.</p>"
+   },
+   {
+    "h2": "Acceptable use",
+    "html": "<p>You may use the timer at home, in class, at events and at work, and you may show it on shared screens and send links to others.</p><ul><li>Do not use the timer or its images to threaten anyone or to suggest a real explosive device.</li><li>Do not try to disrupt the site or interfere with other people's use of it.</li><li>Do not copy the site and present it as your own.</li></ul>"
+   },
+   {
+    "h2": "A cartoon theme only",
+    "html": "<p>The word \"bomb\" and the explosions on this site are a cartoon theme, in the same spirit as a game of hot potato. Nothing here depicts or promotes real weapons.</p>"
+   },
+   {
+    "h2": "Ownership and changes",
+    "html": "<p>The bomb characters, worlds and artwork belong to Pass and Play Games. The site and these terms may change over time, and the date below shows the latest update. How your settings are stored is covered on the <a href=\"/privacy/\">privacy page</a>.</p><p>Last updated: 2 December 2026</p>"
+   }
+  ],
+  "faqs": []
+ }
+]

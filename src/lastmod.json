@@ -1,0 +1,126 @@
+{
+ "": {
+  "hash": "a1a8d4ef82bae8dffcb4802fc82c7eafdfe6088d",
+  "date": "2026-12-02"
+ },
+ "10-second-bomb-timer": {
+  "hash": "e27ce7bc18dc2a69a3b8674e1f3806287243a613",
+  "date": "2026-12-02"
+ },
+ "15-second-bomb-timer": {
+  "hash": "e8c2caee26ec8d09fac9e2aae526f773514f2d9a",
+  "date": "2026-12-02"
+ },
+ "30-second-bomb-timer": {
+  "hash": "8b95dfda9bf6c084fd95246a720b1eee6c025b28",
+  "date": "2026-12-02"
+ },
+ "45-second-bomb-timer": {
+  "hash": "0f7078dbd41261f526e27df239cc55fb12a31220",
+  "date": "2026-12-02"
+ },
+ "1-minute-bomb-timer": {
+  "hash": "d729e413e44ffe58c897de64dbfd8bc0e5b64256",
+  "date": "2026-12-02"
+ },
+ "2-minute-bomb-timer": {
+  "hash": "bdba606c69bf627ce684ea8d800be85b244665da",
+  "date": "2026-12-02"
+ },
+ "3-minute-bomb-timer": {
+  "hash": "2ee34be8681e450172fa837933cd77cb07f6d9db",
+  "date": "2026-12-02"
+ },
+ "4-minute-bomb-timer": {
+  "hash": "fdd3ccf2c3a86adef217c77909fc0ab23f7ea3aa",
+  "date": "2026-12-02"
+ },
+ "5-minute-bomb-timer": {
+  "hash": "1b94a2d21e0f6706f75e38268e97f990ffa6a741",
+  "date": "2026-12-02"
+ },
+ "6-minute-bomb-timer": {
+  "hash": "5daf8a2ba576a9382f146d2ef4c0183c58364cee",
+  "date": "2026-12-02"
+ },
+ "8-minute-bomb-timer": {
+  "hash": "df8d65d4e8bb045eb8fd3b6841f5aa11c5f04b27",
+  "date": "2026-12-02"
+ },
+ "10-minute-bomb-timer": {
+  "hash": "11c991c5b85180b5c27aa069b0649e1203c0e026",
+  "date": "2026-12-02"
+ },
+ "15-minute-bomb-timer": {
+  "hash": "86a4c291ae0c138067e563caca64c3ed651560f0",
+  "date": "2026-12-02"
+ },
+ "20-minute-bomb-timer": {
+  "hash": "bcf95881f99f31af0b81f1936e3c0371463fef0c",
+  "date": "2026-12-02"
+ },
+ "30-minute-bomb-timer": {
+  "hash": "a350da63a6207d99cc6a6758cc8c8da16501d111",
+  "date": "2026-12-02"
+ },
+ "1-hour-bomb-timer": {
+  "hash": "8fd7a0e9a060a1bc570891b78ea542e9ea1512a8",
+  "date": "2026-12-02"
+ },
+ "hot-potato-timer": {
+  "hash": "fb8160e6ddcaa34c16ed015145b312e5d1506fff",
+  "date": "2026-12-02"
+ },
+ "dynamite-timer": {
+  "hash": "933181d28d81ebef915212f6c99a73e8c98a1a4d",
+  "date": "2026-12-02"
+ },
+ "classroom-timer": {
+  "hash": "b437d3dc0f3bc9bb53d15984ecc1c686c0f9faac",
+  "date": "2026-12-02"
+ },
+ "cleanup-timer": {
+  "hash": "22ac93aab497f805b5ecf4b9f563a7c6c275701c",
+  "date": "2026-12-02"
+ },
+ "quiz-timer": {
+  "hash": "5cfab191eb8b9efd899a5c9f434a1586f959f7d7",
+  "date": "2026-12-02"
+ },
+ "transition-timer": {
+  "hash": "2ae43edb9bc0ff9acac278089d5b97033480dc7b",
+  "date": "2026-12-02"
+ },
+ "minute-to-win-it-timer": {
+  "hash": "85c8f7e9f2c547e2a33dadfd0e77f293e44f3b5a",
+  "date": "2026-12-02"
+ },
+ "halloween-timer": {
+  "hash": "7b54eaff87a055174931f2d142fa75676fbc03b2",
+  "date": "2026-12-02"
+ },
+ "christmas-timer": {
+  "hash": "5de71d4615f8d6b26aeed2119612a66a0e3ca5c7",
+  "date": "2026-12-02"
+ },
+ "faq": {
+  "hash": "2207cf2d4d88e3c57d54080504593b4bca98d43b",
+  "date": "2026-12-02"
+ },
+ "about": {
+  "hash": "999aaf438fa91204253d02c7531cb39b027ead46",
+  "date": "2026-12-02"
+ },
+ "contact": {
+  "hash": "59de63a0943854bddd4e187deb87d8c1ca7151d5",
+  "date": "2026-12-02"
+ },
+ "privacy": {
+  "hash": "58483d928dfab222120f572b31a2e97c57b543ea",
+  "date": "2026-12-02"
+ },
+ "terms": {
+  "hash": "6836c72ae67a38de8fe3c6271bf34fee50a384a6",
+  "date": "2026-12-02"
+ }
+}

@@ -1,0 +1,47 @@
+# Bomb Timer
+
+> A free online bomb timer at https://bomb-timer.github.io/ by Pass and Play Games. A cartoon bomb with a burning fuse counts down any time from 5 seconds to 60 minutes and explodes with sound at zero. Hidden fuse mode picks a random secret time for pass-the-bomb and hot potato games.
+
+Key facts:
+- Free, no sign-up, no ads, everything unlocked. English only.
+- 8 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball) and 10 animated backgrounds.
+- Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.
+- Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.
+- Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed, other languages.
+
+## Timer lengths
+- [10 Second Bomb Timer](https://bomb-timer.github.io/10-second-bomb-timer/)
+- [15 Second Bomb Timer](https://bomb-timer.github.io/15-second-bomb-timer/)
+- [30 Second Bomb Timer](https://bomb-timer.github.io/30-second-bomb-timer/)
+- [45 Second Bomb Timer](https://bomb-timer.github.io/45-second-bomb-timer/)
+- [1 Minute Bomb Timer](https://bomb-timer.github.io/1-minute-bomb-timer/)
+- [2 Minute Bomb Timer](https://bomb-timer.github.io/2-minute-bomb-timer/)
+- [3 Minute Bomb Timer](https://bomb-timer.github.io/3-minute-bomb-timer/)
+- [4 Minute Bomb Timer](https://bomb-timer.github.io/4-minute-bomb-timer/)
+- [5 Minute Bomb Timer](https://bomb-timer.github.io/5-minute-bomb-timer/)
+- [6 Minute Bomb Timer](https://bomb-timer.github.io/6-minute-bomb-timer/)
+- [8 Minute Bomb Timer](https://bomb-timer.github.io/8-minute-bomb-timer/)
+- [10 Minute Bomb Timer](https://bomb-timer.github.io/10-minute-bomb-timer/)
+- [15 Minute Bomb Timer](https://bomb-timer.github.io/15-minute-bomb-timer/)
+- [20 Minute Bomb Timer](https://bomb-timer.github.io/20-minute-bomb-timer/)
+- [30 Minute Bomb Timer](https://bomb-timer.github.io/30-minute-bomb-timer/)
+- [1 Hour Bomb Timer](https://bomb-timer.github.io/1-hour-bomb-timer/)
+
+## Activity timers
+- [Hot Potato Timer](https://bomb-timer.github.io/hot-potato-timer/)
+- [Dynamite Timer](https://bomb-timer.github.io/dynamite-timer/)
+- [Classroom Timer with a Visual Fuse](https://bomb-timer.github.io/classroom-timer/)
+- [Clean Up Timer](https://bomb-timer.github.io/cleanup-timer/)
+- [Quiz Timer for Trivia and Class Reviews](https://bomb-timer.github.io/quiz-timer/)
+- [Transition Timer for Class and Home](https://bomb-timer.github.io/transition-timer/)
+- [Minute to Win It Timer for Party Games](https://bomb-timer.github.io/minute-to-win-it-timer/)
+- [Halloween Timer with a Pumpkin Bomb](https://bomb-timer.github.io/halloween-timer/)
+- [Christmas Timer with an Ornament Bomb](https://bomb-timer.github.io/christmas-timer/)
+
+## Help
+- [FAQ](https://bomb-timer.github.io/faq/)
+- [About](https://bomb-timer.github.io/about/)
+
+## Related
+- [Pass and Play Games](https://passandplaygames.com/): free board and party games for one shared phone
+- [Hot Potato word game](https://passandplaygames.com/hot-potato)
