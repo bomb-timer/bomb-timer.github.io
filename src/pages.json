@@ -16,7 +16,7 @@
    },
    {
     "h2": "What is hidden fuse mode?",
-    "html": "<p>Hidden fuse mode picks a random time inside a range and hides the clock behind ??:??, so nobody knows when the bomb will blow. It was made for pass-the-bomb and hot potato games.</p><p>You can choose 10 to 30 seconds, 20 to 60 seconds, 30 to 90 seconds, 1 to 3 minutes, or a custom range. The ticking holds one steady speed in this mode, which means listening closely gives nothing away. Press <strong>Run again</strong> and it draws a fresh random time. The <a href=\"/hot-potato-timer/\">hot potato timer</a> page covers the rules and a few twists. For a full phone game with categories and lives, play <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a>.</p>"
+    "html": "<p>Hidden fuse mode picks a random time inside a range and shows ??:?? instead of the time, so nobody knows when the bomb will blow. It was made for pass-the-bomb and hot potato games.</p><p>You can choose 10 to 30 seconds, 20 to 60 seconds, 30 to 90 seconds, 1 to 3 minutes, or a custom range. The ticking holds one steady speed in this mode, which means listening closely gives nothing away. Press <strong>Run again</strong> and it draws a fresh random time. The <a href=\"/hot-potato-timer/\">hot potato timer</a> page covers the rules and a few twists. For a full phone game with categories and lives, play <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a>.</p>"
    },
    {
     "h2": "Which bombs and backgrounds can I choose?",
@@ -329,7 +329,7 @@
    },
    {
     "h2": "How do you run timed 3 minute game rounds?",
-    "html": "<p>Put the device where every player can see it and start the round together. The bomb's mood tells players how far along they are without anyone reading the digits.</p><p>The face is calm for the first ninety seconds, then gets nervous, and the last ten seconds bring shaking and fast ticking. That rising tension helps players pace themselves in word games, quick drawing contests and building challenges. For a quicker round, drop to the <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a>. For a short writing task, use the <a href=\"/4-minute-bomb-timer/\">4 minute bomb timer</a>, and for party challenges try the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>.</p>"
+    "html": "<p>Put the device where every player can see it and start the round together. The bomb's mood tells players how far along they are without anyone reading the digits.</p><p>The face is calm for the first ninety seconds, then gets nervous, and the last ten seconds bring shaking and fast ticking. That rising tension helps players pace themselves in word games, quick drawing contests and building challenges. For a quicker round, switch to the <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a>. For a short writing task, use the <a href=\"/4-minute-bomb-timer/\">4 minute bomb timer</a>, and for party challenges try the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>.</p>"
    },
    {
     "h2": "Can you use a 3 minute timer for sparring practice?",
@@ -818,7 +818,7 @@
    },
    {
     "h2": "When to use a TNT countdown timer",
-    "html": "<p>A TNT countdown timer fits any game where the clock is part of the story. The dynamite look adds a sense of danger without anything real at stake.</p><ul><li><strong>Defuse the dynamite:</strong> players solve riddles or puzzles to \"defuse\" the TNT before it blows.</li><li><strong>Western parties:</strong> a cowboy or gold rush theme pairs well with the Desert Canyon world.</li><li><strong>Tower challenges:</strong> build the tallest cup or block tower before the dynamite countdown ends.</li><li><strong>Card game speed rounds:</strong> play out your hand before the bang.</li><li><strong>History or science lessons:</strong> a fun opener for a unit on mining, the railroad or chemistry.</li></ul><p>For one-minute party challenges, see the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>. For a surprise ending, the <a href=\"/hot-potato-timer/\">random hot potato timer</a> hides the clock.</p><p>For a party, set the device on a table where guests gather and keep sound on loud so the bang carries over talk and music. Share the link with a co-host by copying it or sending it on WhatsApp. The link opens with the same time, character and world, so both of you run the same dynamite countdown on your own screens.</p>"
+    "html": "<p>A TNT countdown timer fits any game where the clock is part of the story. The dynamite look adds a sense of danger without anything real at stake.</p><ul><li><strong>Defuse the dynamite:</strong> players solve riddles or puzzles to \"defuse\" the TNT before it blows.</li><li><strong>Western parties:</strong> a cowboy or gold rush theme pairs well with the Desert Canyon world.</li><li><strong>Tower challenges:</strong> build the tallest cup or block tower before the dynamite countdown ends.</li><li><strong>Card game speed rounds:</strong> play out your hand before the bang.</li><li><strong>History or science lessons:</strong> a fun opener for a unit on mining, the railroad or chemistry.</li></ul><p>For one-minute party challenges, see the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>. For a surprise ending, the <a href=\"/hot-potato-timer/\">random hot potato timer</a> keeps the time a secret.</p><p>For a party, set the device on a table where guests gather and keep sound on loud so the bang carries over talk and music. Share the link with a co-host by copying it or sending it on WhatsApp. The link opens with the same time, character and world, so both of you run the same dynamite countdown on your own screens.</p>"
    },
    {
     "h2": "How to run a defuse-the-dynamite challenge",
@@ -865,7 +865,7 @@
    },
    {
     "h2": "Ways to use a class timer during the day",
-    "html": "<p>A class timer helps any time students need to know how long an activity lasts. Here are common spots in a school day:</p><ul><li><strong>Bell ringers:</strong> five minutes for a warm-up question while you take attendance.</li><li><strong>Partner talk:</strong> two or three minutes per question, then share with the class.</li><li><strong>Independent work:</strong> a <a href=\"/20-minute-bomb-timer/\">20 minute bomb timer</a> for a focused block.</li><li><strong>Moving between activities:</strong> the <a href=\"/transition-timer/\">transition timer</a> gives a short, clear window.</li><li><strong>End-of-day reset:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns tidying into a race.</li><li><strong>Review games:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives each question 30 seconds.</li></ul>"
+    "html": "<p>A class timer helps any time students need to know how long an activity lasts. Here are common spots in a school day:</p><ul><li><strong>Bell ringers:</strong> five minutes for a warm-up question while you take attendance.</li><li><strong>Partner talk:</strong> two or three minutes per question, then share with the class.</li><li><strong>Independent work:</strong> a <a href=\"/20-minute-bomb-timer/\">20 minute bomb timer</a> for a focused block.</li><li><strong>Moving between activities:</strong> the <a href=\"/transition-timer/\">transition timer</a> marks a short, clear changeover.</li><li><strong>End-of-day reset:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns tidying into a race.</li><li><strong>Review games:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives each question 30 seconds.</li></ul>"
    },
    {
     "h2": "Is a bomb timer for kids too exciting?",
@@ -994,7 +994,7 @@
   "title": "Transition Timer: Visual Countdown for Class and Home",
   "description": "Free visual transition timer with a burning fuse for moving between activities at school or home. Loads 2 minutes, works offline, no sign-up.",
   "h1": "Transition Timer for Class and Home",
-  "lede": "A free 2 minute transition timer that shows kids, with a burning fuse, how long is left before the next activity.",
+  "lede": "This free 2 minute transition timer shows kids, with a burning fuse, how long is left before the next activity.",
   "sections": [
    {
     "h2": "What is a transition timer?",
@@ -1002,7 +1002,7 @@
    },
    {
     "h2": "How to run a classroom transition timer",
-    "html": "<p>Give a clear heads-up, start the timer, and let the fuse do the reminding. The steps below take about ten seconds once you are used to them.</p><ol><li>Tell the class what is changing: \"In two minutes we start math. Put your reading books away and get out a pencil.\"</li><li>Press <kbd>F</kbd> so the bomb fills the smartboard, or turn on auto full screen so it happens when you start.</li><li>Press <kbd>Space</kbd> or tap the bomb to start the countdown.</li><li>Repeat the jobs once while the fuse burns, then stay quiet and let students work.</li><li>When the bomb blows, the next activity begins. Press <strong>Run again</strong> for the next transition later in the day.</li></ol><p>For longer work periods, the <a href=\"/classroom-timer/\">classroom timer for smartboards</a> page covers independent work and group tasks.</p>"
+    "html": "<p>Give a clear heads-up, start the timer, and point at the fuse instead of repeating yourself. The steps below take about ten seconds once you are used to them.</p><ol><li>Tell the class what is changing: \"In two minutes we start math. Put your reading books away and get out a pencil.\"</li><li>Press <kbd>F</kbd> so the bomb fills the smartboard, or turn on auto full screen so it happens when you start.</li><li>Press <kbd>Space</kbd> or tap the bomb to start the countdown.</li><li>Repeat the jobs once while the fuse burns, then stay quiet and let students work.</li><li>When the bomb blows, the next activity begins. Press <strong>Run again</strong> for the next transition later in the day.</li></ol><p>For longer work periods, the <a href=\"/classroom-timer/\">classroom timer for smartboards</a> page covers independent work and group tasks.</p>"
    },
    {
     "h2": "How long should a transition be?",
@@ -1041,7 +1041,7 @@
   "title": "Minute to Win It Timer: 60 Second Party Game Countdown",
   "description": "Free minute to win it timer with a Party background and a 60 second fuse for cup stacking and cookie races. No sign-up, works offline.",
   "h1": "Minute to Win It Timer for Party Games",
-  "lede": "A free 60 second countdown set up for minute to win it party games, with a Party background and a loud BOOM.",
+  "lede": "This free 60 second countdown is set up for minute to win it party games, with a Party background and a loud BOOM.",
   "sections": [
    {
     "h2": "What is a minute to win it timer?",
@@ -1135,7 +1135,7 @@
   "title": "Christmas Timer: Ornament Bomb Countdown | Bomb Timer",
   "description": "Free Christmas timer with an ornament bomb in a snowy village for gift wrapping races, gift swaps and class parties. No sign-up, works offline.",
   "h1": "Christmas Timer with an Ornament Bomb",
-  "lede": "A free Christmas countdown timer for holiday games, with an ornament bomb, a snowy village and a 5 minute fuse.",
+  "lede": "Count down holiday games with this free Christmas timer, with an ornament bomb, a snowy village and a 5 minute fuse.",
   "sections": [
    {
     "h2": "What does the Christmas timer count down?",
@@ -1309,7 +1309,7 @@
   "sections": [
    {
     "h2": "What information does Bomb Timer collect?",
-    "html": "<p>Bomb Timer does not ask for an account, and at present it uses no analytics cookies and no advertising cookies. We do not collect your name, email address or location through the timer.</p><p>Everything you do with the <a href=\"/\">bomb timer</a> happens in your browser. Nothing you set is uploaded to us. There are no forms, logins or comment boxes on the site.</p>"
+    "html": "<p>Bomb Timer does not ask for an account, and at present it uses no analytics cookies and no advertising cookies. The timer never asks for your name, email address or location.</p><p>Everything you do with the <a href=\"/\">bomb timer</a> happens in your browser. Nothing you set is uploaded to us. There are no forms, logins or comment boxes on the site.</p>"
    },
    {
     "h2": "What is stored on my device?",
