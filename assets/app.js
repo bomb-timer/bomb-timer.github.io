@@ -299,7 +299,7 @@
     stage.classList.toggle('done', ph === 'done');
     $('goTx').textContent = ph === 'running' ? 'Pause' : ph === 'paused' ? 'Resume' : ph === 'done' ? 'Run again' : (hid ? 'Light the fuse' : 'Start');
     $('goIc').innerHTML = ph === 'running' ? '<path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>' : '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>';
-    go.classList.toggle('pause', ph === 'running'); go.disabled = S.booming;
+    go.classList.toggle('pause', ph === 'running'); go.classList.toggle('pulse', ph === 'idle'); go.disabled = S.booming;
     $('minus').hidden = hid; $('plus').hidden = hid; $('dock').classList.toggle('solo', hid);
     $('minus').disabled = $('plus').disabled = ph === 'done';
     $('reset').disabled = ph === 'idle';

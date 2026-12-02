@@ -140,8 +140,8 @@ def app_html(h1, world, bomb):
     <canvas class="fx" id="fx" aria-hidden="true"></canvas>
     <div class="boomword" id="boomWord" aria-hidden="true">{starburst()}<b>BOOM!</b></div>
     <div class="side r">
-      <button type="button" class="rbtn" id="pickBomb" aria-label="Choose a bomb">{svg("bomb")}</button>
-      <button type="button" class="rbtn" id="pickWorld" aria-label="Choose a world">{svg("world")}</button>
+      <button type="button" class="rbtn" id="pickBomb" aria-label="Choose a bomb">{svg("bomb")}<span aria-hidden="true">Bomb</span></button>
+      <button type="button" class="rbtn" id="pickWorld" aria-label="Choose a world">{svg("world")}<span aria-hidden="true">World</span></button>
     </div>
     <div class="end" id="end" hidden>
       <p class="end-t">BOOM! Time&#39;s up</p>
