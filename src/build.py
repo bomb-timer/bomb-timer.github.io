@@ -176,7 +176,7 @@ def head(p, cfg, css, extra_ld):
 <meta name="description" content="{e(p["description"])}">
 {"" if p.get("noindex") else f'<link rel="canonical" href="{url}">'}
 <meta name="robots" content="{robots}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.clarity.ms https://c.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.clarity.ms https://c.bing.com; connect-src 'self' https://*.clarity.ms https://c.bing.com; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0d0e12">
 <meta name="author" content="{AUTHOR}">
@@ -195,6 +195,7 @@ def head(p, cfg, css, extra_ld):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
+<script src="/assets/clarity.js" async></script>
 {lds}<style>{css}</style>
 </head>"""
 

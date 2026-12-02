@@ -1252,7 +1252,7 @@
    },
    {
     "q": "Is any of my data uploaded?",
-    "a": "No. Nothing is uploaded. Your last time, bomb, world and sound setting are stored only in your browser on your device."
+    "a": "Your timer settings, such as your last time, bomb, world and sound level, stay in your browser and are never uploaded by the timer. The site uses Microsoft Clarity to see how pages are used, such as clicks and scrolling. The privacy page explains what Clarity collects."
    }
   ]
  },
@@ -1303,17 +1303,21 @@
  {
   "slug": "privacy",
   "title": "Bomb Timer Privacy Policy: What Stays on Your Device",
-  "description": "How Bomb Timer handles your data: no account, no analytics or ad cookies, settings kept only in your browser, and offline caching. Read the details.",
+  "description": "How Bomb Timer handles your data: no account, Microsoft Clarity usage analytics, settings kept in your browser, and offline caching.",
   "h1": "Bomb Timer Privacy Policy",
-  "lede": "This page explains what Bomb Timer stores, where it is kept, and what our host may log.",
+  "lede": "This page explains what Bomb Timer stores, which analytics it uses, and what our host may log.",
   "sections": [
    {
     "h2": "What information does Bomb Timer collect?",
-    "html": "<p>Bomb Timer does not ask for an account, and at present it uses no analytics cookies and no advertising cookies. We do not collect your name, email address or location through the timer.</p><p>Everything you do with the <a href=\"/\">bomb timer</a> happens in your browser. Nothing you set is uploaded to us. There are no forms, logins or comment boxes on the site.</p>"
+    "html": "<p>Bomb Timer does not ask for an account and shows no ads. The timer never asks for your name, email address or location.</p><p>To see how people use the site and what to improve, Bomb Timer uses <a href=\"https://clarity.microsoft.com/\">Microsoft Clarity</a>. Clarity records how visitors use the pages, such as clicks, taps, scrolling and mouse movement, and turns this into heatmaps and session replays. It also collects technical details such as your browser, device type, screen size and approximate location based on your IP address. By default, Clarity hides what is typed into form fields. Microsoft processes this data under the <a href=\"https://privacy.microsoft.com/privacystatement\">Microsoft Privacy Statement</a>.</p>"
+   },
+   {
+    "h2": "What cookies does Bomb Timer use?",
+    "html": "<p>Microsoft Clarity sets cookies so it can tell visits and sessions apart, including first-party cookies named _clck and _clsk. Microsoft lists every Clarity cookie and what it does on its <a href=\"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list\">Clarity cookie list</a>.</p><p>You can block or delete these cookies in your browser settings, and the timer keeps working if you do. Bomb Timer sets no advertising cookies.</p>"
    },
    {
     "h2": "What is stored on my device?",
-    "html": "<p>The timer remembers a few settings so it opens the way you left it: your last time, bomb, world and sound level. These are saved in your browser's localStorage on your device and are never sent anywhere.</p><p>To remove them, clear the site data for bomb-timer.github.io in your browser settings. The timer will then open with its default settings.</p>"
+    "html": "<p>The timer remembers a few settings so it opens the way you left it: your last time, bomb, world and sound level. These are saved in your browser's localStorage on your device, and the timer itself never sends them anywhere.</p><p>To remove them, clear the site data for bomb-timer.github.io in your browser settings. The timer will then open with its default settings.</p>"
    },
    {
     "h2": "How does offline mode work?",
