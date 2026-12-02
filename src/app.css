@@ -172,3 +172,7 @@ footer nav a{color:var(--muted);padding:6px 0}
 }
 @media (max-width:380px){.topnav a.opt{display:none}}
 @media (prefers-reduced-motion:reduce){.stage .eyes,.stage .sweat,.stage .spark,.stage .bomb svg{animation:none!important}}
+
+.brand .bt{display:flex;flex-direction:column;gap:3px}
+.brand small{font:800 12px/1 "Nunito",system-ui,sans-serif;letter-spacing:.02em;text-shadow:0 1px 0 #1D1A39,1px 0 0 #1D1A39,-1px 0 0 #1D1A39,0 -1px 0 #1D1A39}
+footer .navlbl{font-weight:800;opacity:.85}

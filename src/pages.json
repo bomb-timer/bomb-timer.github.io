@@ -1259,13 +1259,13 @@
  {
   "slug": "about",
   "title": "About Bomb Timer: Who Makes This Free Countdown and Why",
-  "description": "Bomb Timer is made by Dhaval Patel at Pass and Play Games in Adelaide, Australia. Learn why it is free, how it is built, and who to contact.",
+  "description": "Bomb Timer is made by Dhaval Patel. Learn why the timer is free, how it is built and tested, and where to find his other free games.",
   "h1": "About Bomb Timer",
-  "lede": "Bomb Timer is a free cartoon countdown made by Pass and Play Games in Adelaide, Australia.",
+  "lede": "Bomb Timer is a free cartoon countdown made by Dhaval Patel.",
   "sections": [
    {
     "h2": "Who makes Bomb Timer?",
-    "html": "<p>Bomb Timer is made by Dhaval Patel at Pass and Play Games in Adelaide, Australia. Pass and Play Games builds free games that a group can play on one shared phone or tablet.</p><p>You can find the full collection at <a href=\"https://passandplaygames.com/\">Pass and Play Games</a>. One of those games is <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato party game</a>, which adds categories and lives to the classic pass-the-bomb idea.</p>"
+    "html": "<p>Bomb Timer is made by Dhaval Patel, who also builds free games that a group can play on one shared phone or tablet.</p><p>The full collection lives at <a href=\"https://passandplaygames.com/\">Pass and Play Games</a>, including <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato party game</a>, which adds categories and lives to the classic pass-the-bomb idea. Two board games also have their own sites: <a href=\"https://chess.passandplaygames.com/\">Chess Pass and Play</a> for a full chess board on one device, and <a href=\"https://checkers-pass-and-play.netlify.app/\">Checkers Pass &amp; Play</a> for a free two-player checkers game.</p>"
    },
    {
     "h2": "Why a free bomb timer?",
