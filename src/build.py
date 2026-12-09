@@ -14,7 +14,7 @@ PNP = "https://passandplaygames.com"
 TODAY = datetime.date.today().isoformat()
 AUTHOR = "Dhaval Patel"
 ORG_ID = PNP + "/#organization"
-SCRIPTS = ["vendor/gsap.min.js", "art-legacy.js", "art.js", "fx.js", "app.js"]
+SCRIPTS = ["vendor/gsap.min.js", "vendor/confetti.browser.js", "art-legacy.js", "worlds.js", "art.js", "fx.js", "app.js"]
 CHAR_NAMES = [("classic", "Classic Bomb"), ("dynamite", "Dynamite"), ("potato", "Hot Potato"), ("pumpkin", "Pumpkin"), ("ornament", "Ornament"), ("cherry", "Cherry Bomb"), ("robo", "Robo Bomb"), ("beach", "Beach Ball")]
 WORLD_NAMES = [("night", "Night"), ("classroom", "Classroom"), ("space", "Outer Space"), ("kitchen", "Kitchen"), ("haunted", "Haunted House"), ("snowy", "Snowy Village"), ("party", "Party"), ("beach", "Beach"), ("canyon", "Desert Canyon"), ("plain", "Plain")]
 INDEXNOW_KEY = "6f1c2b9e8d4a47f3b5e0c7a9d2f81e64"
@@ -76,24 +76,24 @@ def strip_tags(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
 
-ICON = {
-    "reset": '<path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v4.5H9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',
-    "bomb": '<circle cx="10" cy="14" r="6.5" fill="currentColor"/><path d="M13.5 8.5l2-2M17 3.5l.8 1.8M20.5 6.5l-1.8.6M19 2.5l-.5 1.5" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
-    "world": '<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.25"/><path d="M3.5 16l5-5 4 4 3-3 5 5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round"/><circle cx="16" cy="9" r="1.6" fill="currentColor"/>',
-    "more": '<circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2.25"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
-    "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
-    "chat": '<path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round"/>',
-    "share": '<path d="M12 3v12M7 8l5-5 5 5M5 14v5h14v-5" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>',
-    "close": '<path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.75" stroke-linecap="round"/>',
-    "menu": '<path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
-    "fs": '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',
-    "down": '<path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>',
+ICON = {  # Tabler Icons 3.53.0 (MIT), outline
+    "reset": "<path d=\"M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4\" /> <path d=\"M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4\" />",
+    "bomb": "<path d=\"M15.349 5.349l3.301 3.301a1.2 1.2 0 0 1 0 1.698l-.972 .972a7.5 7.5 0 1 1 -5 -5l.972 -.972a1.2 1.2 0 0 1 1.698 0l.001 .001\" /> <path d=\"M17 7l1.293 -1.293a2.414 2.414 0 0 0 .707 -1.707a1 1 0 0 1 1 -1h1\" /> <path d=\"M7 13a3 3 0 0 1 3 -3\" />",
+    "world": "<path d=\"M15 8h.01\" /> <path d=\"M11.5 21h-5.5a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v5\" /> <path d=\"M3 16l5 -5c.928 -.893 2.072 -.893 3 0l1.5 1.5\" /> <path d=\"M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296\" />",
+    "more": "<path d=\"M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065\" /> <path d=\"M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0\" />",
+    "link": "<path d=\"M9 15l6 -6\" /> <path d=\"M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464\" /> <path d=\"M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463\" />",
+    "chat": "<path d=\"M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9\" /> <path d=\"M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1\" />",
+    "share": "<path d=\"M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0\" /> <path d=\"M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0\" /> <path d=\"M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0\" /> <path d=\"M8.7 10.7l6.6 -3.4\" /> <path d=\"M8.7 13.3l6.6 3.4\" />",
+    "close": "<path d=\"M18 6l-12 12\" /> <path d=\"M6 6l12 12\" />",
+    "menu": "<path d=\"M4 6l16 0\" /> <path d=\"M4 12l16 0\" /> <path d=\"M4 18l16 0\" />",
+    "fs": "<path d=\"M4 8v-2a2 2 0 0 1 2 -2h2\" /> <path d=\"M4 16v2a2 2 0 0 0 2 2h2\" /> <path d=\"M16 4h2a2 2 0 0 1 2 2v2\" /> <path d=\"M16 20h2a2 2 0 0 0 2 -2v-2\" />",
+    "down": "<path d=\"M6 9l6 6l6 -6\" />",
 }
 CHAR_HOME = {"classic": "night", "dynamite": "canyon", "potato": "kitchen", "pumpkin": "haunted", "ornament": "snowy", "cherry": "party", "robo": "space", "beach": "beach"}
 
 
 def svg(name, cls="ic"):
-    return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{ICON[name]}</svg>'
+    return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{ICON[name]}</svg>'
 
 
 def starburst():
@@ -121,11 +121,12 @@ def close_btn():
 def app_html(h1, world, bomb):
     return f"""<section class="scene" id="app" aria-label="Bomb timer" data-world="{world}">
   <div class="world" id="world" aria-hidden="true"></div>
+  <div class="wall" id="wall" aria-hidden="true"></div>
   <div class="tint" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div>
   <div class="topbar">
     <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer</span></a>
     <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
-    <button type="button" class="ibtn" id="sound" aria-label="Sound: loud"><svg class="ic" id="sndIc" viewBox="0 0 24 24" aria-hidden="true" focusable="false"></svg><span class="sr" id="sndTx">Loud</span></button>
+    <button type="button" class="ibtn" id="sound" aria-label="Sound: loud"><svg class="ic" id="sndIc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"></svg><span class="sr" id="sndTx">Loud</span></button>
     <button type="button" class="ibtn" id="fsBtn" aria-label="Full screen" aria-pressed="false">{svg("fs")}</button>
     <button type="button" class="ibtn" id="menuBtn" aria-label="Menu">{svg("menu")}</button>
   </div>
@@ -167,7 +168,7 @@ def app_html(h1, world, bomb):
     <div class="dock" id="dock">
       <button type="button" class="key" id="reset" aria-label="Reset">{svg("reset")}<span class="lbl">Reset</span></button>
       <button type="button" class="key" id="minus" aria-label="Minus 30 seconds"><b>−30</b><span class="lbl">s</span></button>
-      <button type="button" class="key go" id="go"><svg class="ic" id="goIc" viewBox="0 0 24 24" aria-hidden="true" focusable="false"></svg><span id="goTx">Start</span></button>
+      <button type="button" class="key go" id="go"><svg class="ic" id="goIc" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"></svg><span id="goTx">Start</span></button>
       <button type="button" class="key" id="plus" aria-label="Plus 30 seconds"><b>+30</b><span class="lbl">s</span></button>
       <button type="button" class="key" id="more" aria-label="Settings">{svg("more")}<span class="lbl">Settings</span></button>
     </div>

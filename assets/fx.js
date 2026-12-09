@@ -162,6 +162,7 @@
     g.to(E.scorch, { autoAlpha: 0, duration: 0.3 });
     g.set([E.worldEl, E.stage], { x: 0, y: 0 });
     Array.prototype.forEach.call(E.stage.querySelectorAll('.puff'), function (p) { p.remove(); });
+    if (shoot && shoot.reset) shoot.reset();
     if (E.ctx) E.ctx.clearRect(0, 0, E.canvas.width, E.canvas.height);
   }
   FX.onReset = function () {
@@ -220,6 +221,22 @@
       g.fromTo(p, { scale: 0.4, autoAlpha: 0.95 }, { scale: 1.5, y: -120 - Math.random() * 120, x: (Math.random() - 0.5) * 140, autoAlpha: 0, duration: 1.3 + Math.random() * 0.5, ease: 'power2.out', delay: Math.random() * 0.15, onComplete: function () { this.targets()[0].remove(); } });
     }
   }
+  /* canvas-confetti 1.9.4 (ISC, catdad/canvas-confetti): one burst from the bomb, then two side cannons.
+     Falls back to the hand-drawn debris if the library is missing. */
+  var shoot = null;
+  function blast(colors, shapes, cx, cy, w, h) {
+    if (!window.confetti || !E.canvas) { debris(colors, shapes, cx, cy, w, h); return; }
+    if (!shoot) shoot = window.confetti.create(E.canvas, { resize: true, useWorker: false, disableForReducedMotion: true });
+    var kinds = []; (shapes || []).forEach(function (s) { var k = s === 'star' ? 'star' : s === 'circle' || s === 'seed' || s === 'drop' ? 'circle' : 'square'; if (kinds.indexOf(k) < 0) kinds.push(k); });
+    if (!kinds.length) kinds = ['square', 'circle'];
+    var n = lite ? 70 : 180, ox = cx / w, oy = cy / h;
+    shoot({ particleCount: n, spread: 360, startVelocity: 48, ticks: 240, gravity: 0.9, scalar: 1.3, origin: { x: ox, y: oy }, colors: colors, shapes: kinds });
+    shoot({ particleCount: Math.round(n / 3), spread: 70, startVelocity: 62, ticks: 260, scalar: 1.1, angle: 90, origin: { x: ox, y: oy }, colors: colors, shapes: kinds });
+    g.delayedCall(0.3, function () {
+      shoot({ particleCount: Math.round(n / 3), angle: 60, spread: 55, startVelocity: 58, origin: { x: 0, y: 0.95 }, colors: colors, shapes: kinds });
+      shoot({ particleCount: Math.round(n / 3), angle: 120, spread: 55, startVelocity: 58, origin: { x: 1, y: 0.95 }, colors: colors, shapes: kinds });
+    });
+  }
   FX.boom = function (o) {
     killList(heatT); stopIdle();
     if (boomTl) boomTl.kill();
@@ -227,7 +244,7 @@
     if (o.late) { g.set([E.charEl, E.tint, E.vignette], { autoAlpha: 0 }); return; }
     var sr = E.stage.getBoundingClientRect(), br = E.charEl.getBoundingClientRect();
     var cx = br.left - sr.left + br.width / 2, cy = br.top - sr.top + br.height * 0.58;
-    if (E.canvas) {
+    if (E.canvas && !window.confetti) {
       var dpr = Math.min(2, window.devicePixelRatio || 1);
       E.canvas.width = sr.width * dpr; E.canvas.height = sr.height * dpr;
       E.ctx = E.canvas.getContext('2d'); E.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -253,7 +270,7 @@
       .addLabel('burst', 0.12)
       .set(E.charEl, { autoAlpha: 0 }, 'burst')
       .set(P.root, { scale: 1 }, 'burst')
-      .call(function () { debris(o.colors, o.debris, cx, cy, sr.width, sr.height); }, null, 0.1)
+      .call(function () { blast(o.colors, o.debris, cx, cy, sr.width, sr.height); }, null, 0.1)
       .addLabel('word', 0.15)
       .fromTo(E.boomWord, { autoAlpha: 1, scale: 0, rotation: -24 }, { scale: 1.15, rotation: -6, duration: 0.22, ease: 'back.out(2.2)' }, 'word')
       .to(E.boomWord, { scale: 1, duration: 0.2, ease: 'power2.out' }, 'word+=0.22')

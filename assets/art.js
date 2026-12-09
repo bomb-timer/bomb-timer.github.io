@@ -165,6 +165,7 @@
       ];
     }
   };
+  if (root.BombWorlds) Object.keys(root.BombWorlds).forEach(function (id) { WORLDS[id] = root.BombWorlds[id]; });
   var WORLD_ORDER = ['night', 'classroom', 'space', 'kitchen', 'haunted', 'snowy', 'party', 'beach', 'canyon', 'plain'];
 
   root.BombArt = { CHARS: CHARS, CHAR_ORDER: CHAR_ORDER, WORLDS: WORLDS, WORLD_ORDER: WORLD_ORDER, INK: INK };

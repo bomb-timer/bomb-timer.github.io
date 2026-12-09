@@ -20,11 +20,14 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 
 /* ---------- scene ---------- */
 .scene{position:relative;height:100vh;height:100svh;min-height:560px;max-height:1000px;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;overflow:hidden;isolation:isolate;background:linear-gradient(var(--sky1,#2A0F14) 55%,var(--sky2,#0E0A12) 55%)}
-.scene[data-world=night]{--sky1:#2A0F14;--sky2:#0E0A12}.scene[data-world=classroom]{--sky1:#CFEFEA;--sky2:#E9A96B}.scene[data-world=space]{--sky1:#1B2150;--sky2:#05060F}
-.scene[data-world=kitchen]{--sky1:#E3F6F2;--sky2:#B07A4F}.scene[data-world=haunted]{--sky1:#140B26;--sky2:#3B1F5C}.scene[data-world=snowy]{--sky1:#0F2445;--sky2:#EEF4FC}
-.scene[data-world=party]{--sky1:#1A1030;--sky2:#2B1D4D}.scene[data-world=beach]{--sky1:#74C0FC;--sky2:#F2D49B}.scene[data-world=canyon]{--sky1:#FF9F43;--sky2:#E0A15A}.scene[data-world=plain]{--sky1:#2B2F3A;--sky2:#1E2129}
+.scene[data-world=night]{--sky1:#160F3A;--sky2:#2A2152}.scene[data-world=classroom]{--sky1:#CFEFEA;--sky2:#E9A96B}.scene[data-world=space]{--sky1:#08081F;--sky2:#4D4A86}
+.scene[data-world=kitchen]{--sky1:#FFF4E6;--sky2:#E9C99A}.scene[data-world=haunted]{--sky1:#120A26;--sky2:#22132F}.scene[data-world=snowy]{--sky1:#0D2552;--sky2:#DCE8F8}
+.scene[data-world=party]{--sky1:#1E0B3E;--sky2:#3D1A66}.scene[data-world=beach]{--sky1:#4FB6F5;--sky2:#F5C978}.scene[data-world=canyon]{--sky1:#FF7A3D;--sky2:#D98D45}.scene[data-world=plain]{--sky1:#2D3142;--sky2:#1D2030}
 .world{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0}
 .world .layer{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wall{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.fl{position:absolute;display:block;will-change:transform;filter:drop-shadow(0 3px 4px rgba(0,0,0,.18))}
+.fl-fall{animation:flFall linear infinite}.fl-rise{animation:flRise linear infinite}.fl-fly{animation:flFly linear infinite}.fl-tw{animation:tw ease-in-out infinite}
 .tint{position:absolute;inset:0;z-index:1;background:#FF7A3D;mix-blend-mode:multiply;pointer-events:none;opacity:0;visibility:hidden}
 .vignette{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,transparent 45%,rgba(230,30,30,.6) 100%);opacity:0;visibility:hidden}
 .flash{position:absolute;inset:0;z-index:20;pointer-events:none;background:#fff;opacity:0;visibility:hidden}
@@ -197,6 +200,10 @@ footer nav a{padding:6px 0;font-weight:800}
 
 /* world ambient loops (v3 worlds) */
 .drift-w{animation:driftw 9s ease-in-out infinite alternate}
+.bob-slow{animation:bobY 6s ease-in-out infinite alternate}
+.spin-slow{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.world .swing{transform-origin:800px 40px}
+.world .roll{animation:rollW 16s linear infinite}
 .tick60{animation:spin 60s steps(60) infinite}
 /* legacy world loops */
 .tw{animation:tw 3s ease-in-out infinite}
@@ -208,12 +215,12 @@ footer nav a{padding:6px 0;font-weight:800}
 .swing{transform-origin:400px 50px;animation:swing 4s ease-in-out infinite alternate}
 .fall{animation:fall 9s linear infinite}
 .steam{animation:steam 2.6s ease-out infinite}
-.bob{animation:bob 3s ease-in-out infinite alternate}
+.bob{animation:bobY 3s ease-in-out infinite alternate}
 .sway{transform-box:fill-box;transform-origin:bottom center;animation:sway 3.5s ease-in-out infinite alternate}
 .roll{animation:roll 12s linear infinite}
 .flap{transform-box:fill-box;transform-origin:center;animation:flap .4s ease-in-out infinite alternate}
 .d2{animation-delay:-1.3s}.d3{animation-delay:-2.6s}
-.scene.still .world *{animation:none!important}
+.scene.still .world *,.scene.still .wall *{animation:none!important}
 
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 @keyframes drip{0%{transform:translateY(-2px);opacity:0}30%{opacity:1}100%{transform:translateY(14px);opacity:0}}
@@ -229,6 +236,11 @@ footer nav a{padding:6px 0;font-weight:800}
 @keyframes fall{0%{transform:translateY(0)}100%{transform:translateY(470px)}}
 @keyframes steam{0%{transform:translateY(0);opacity:0}30%{opacity:.8}100%{transform:translateY(-26px);opacity:0}}
 @keyframes bob{0%{transform:translate(0,0)}100%{transform:translate(-20px,5px)}}
+@keyframes bobY{0%{transform:translateY(0)}100%{transform:translateY(-14px)}}
+@keyframes rollW{0%{transform:translateX(-80px) rotate(0)}100%{transform:translateX(1700px) rotate(1440deg)}}
+@keyframes flFall{0%{transform:translate(0,-12vh) rotate(0)}100%{transform:translate(40px,115vh) rotate(360deg)}}
+@keyframes flRise{0%{transform:translateY(10vh)}100%{transform:translateY(-120vh)}}
+@keyframes flFly{0%{transform:translateX(-30vw) translateY(0)}50%{transform:translateX(40vw) translateY(-30px)}100%{transform:translateX(110vw) translateY(10px)}}
 @keyframes sway{0%{transform:rotate(-4deg)}100%{transform:rotate(4deg)}}
 @keyframes roll{0%{transform:translateX(-40px) rotate(0)}100%{transform:translateX(860px) rotate(1080deg)}}
 @keyframes flap{0%{transform:scaleY(1)}100%{transform:scaleY(.4)}}
@@ -249,13 +261,13 @@ footer nav a{padding:6px 0;font-weight:800}
   .controls{width:min(800px,calc(100% - 48px));justify-self:center;border-radius:28px;margin-bottom:14px;box-shadow:0 0 0 4px #fff,0 18px 40px rgba(29,26,57,.4)}
   .below{display:inline-flex;align-items:center;gap:6px;color:#D9D5F2;font-weight:900;font-size:14px;text-decoration:none;margin-top:-2px}
   .below:hover{color:#fff}
-  .side{top:50%;transform:translateY(-50%);right:max(24px,calc(50% - 480px))}
-  .bubble{left:max(24px,calc(50% - 480px));top:16px}
+  .side{top:50%;transform:translateY(-50%);right:28px}
+  .bubble{left:auto;right:calc(50% + 150px);top:7%}
 }
 @media (max-height:640px) and (min-width:641px){.scene-h1{font-size:26px}}
 @media (prefers-reduced-motion:reduce){
   .key.go.pulse{animation:none}
-  .scene .world *,.sweat,.spark,.char.legacy svg,.char.legacy .eyes{animation:none!important}
+  .scene .world *,.scene .wall *,.sweat,.spark,.char.legacy svg,.char.legacy .eyes{animation:none!important}
   dialog[open],.end:not([hidden]){animation-duration:.01s}
 }
 

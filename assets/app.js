@@ -82,10 +82,26 @@
       html += '<svg class="layer" data-depth="' + (l.depth || 0) + '" viewBox="' + (w.vb || '0 0 1600 900') + '" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">' + uniq(l.svg, 'w' + i + '-') + '</svg>';
     });
     worldEl.innerHTML = html;
+    drawWall(w);
     scene.dataset.world = S.world;
     fitWorld();
     scene.classList.toggle('w-dark', !!w.dark);
     fx('onWorldChange', !!first);
+  }
+  /* Floating wallpaper over the whole scene: snowflakes, balloons, bats, stars. Deterministic positions. */
+  function drawWall(w) {
+    var el = $('wall'); if (!el) return;
+    var out = '', seed = 7;
+    var rnd = function () { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+    (w.wall || []).forEach(function (f) {
+      for (var i = 0; i < f.n; i++) {
+        var size = Math.round(f.size[0] + rnd() * (f.size[1] - f.size[0]));
+        var left = (4 + (i + rnd() * 0.8) / f.n * 92).toFixed(1), top = (f.top[0] + rnd() * (f.top[1] - f.top[0])).toFixed(1);
+        var dur = (f.a === 'fall' ? 9 + rnd() * 7 : f.a === 'rise' ? 12 + rnd() * 8 : f.a === 'fly' ? 14 + rnd() * 8 : 2.5 + rnd() * 2).toFixed(1);
+        out += '<img class="fl fl-' + f.a + '" src="/assets/props/' + f.p + '.svg" alt="" width="' + size + '" height="' + size + '" style="left:' + left + '%;top:' + top + '%;animation-duration:' + dur + 's;animation-delay:-' + (rnd() * 12).toFixed(1) + 's">';
+      }
+    });
+    el.innerHTML = out;
   }
   /* Place the world so its stand line sits under the character's feet at any screen shape. */
   function fitWorld() {
@@ -282,11 +298,13 @@
       });
     });
   }
+  /* Tabler Icons 3.53.0 (MIT) */
   var ICON_SOUND = {
-    loud: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
-    soft: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>',
-    off: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M16 9.5l5 5M21 9.5l-5 5" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/>'
+    loud: "<path d=\"M15 8a5 5 0 0 1 0 8\" /> <path d=\"M17.7 5a9 9 0 0 1 0 14\" /> <path d=\"M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5\" />",
+    soft: "<path d=\"M15 8a5 5 0 0 1 0 8\" /> <path d=\"M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5\" />",
+    off: "<path d=\"M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5\" /> <path d=\"M16 10l4 4m0 -4l-4 4\" />"
   };
+  var ICON_PLAY = "<path d=\"M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z\" />", ICON_PAUSE = "<path d=\"M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z\" /> <path d=\"M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z\" />";
   function render() {
     var hid = S.mode === 'hidden', ph = S.phase;
     $('mTimer').setAttribute('aria-pressed', hid ? 'false' : 'true');
@@ -298,7 +316,7 @@
     stage.classList.toggle('paused', ph === 'paused');
     stage.classList.toggle('done', ph === 'done');
     $('goTx').textContent = ph === 'running' ? 'Pause' : ph === 'paused' ? 'Resume' : ph === 'done' ? 'Run again' : (hid ? 'Light the fuse' : 'Start');
-    $('goIc').innerHTML = ph === 'running' ? '<path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>' : '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>';
+    $('goIc').innerHTML = ph === 'running' ? ICON_PAUSE : ICON_PLAY;
     go.classList.toggle('pause', ph === 'running'); go.classList.toggle('pulse', ph === 'idle'); go.disabled = S.booming;
     $('minus').hidden = hid; $('plus').hidden = hid; $('dock').classList.toggle('solo', hid);
     $('minus').disabled = $('plus').disabled = ph === 'done';
