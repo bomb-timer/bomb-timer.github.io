@@ -14,7 +14,7 @@ PNP = "https://passandplaygames.com"
 TODAY = datetime.date.today().isoformat()
 AUTHOR = "Dhaval Patel"
 ORG_ID = PNP + "/#organization"
-SCRIPTS = ["vendor/gsap.min.js", "vendor/confetti.browser.js", "art-legacy.js", "worlds.js", "art.js", "fx.js", "app.js"]
+SCRIPTS = ["vendor/gsap.min.js", "vendor/confetti.browser.js", "art-legacy.js", "worlds.js", "art.js", "fx.js", "ads.js", "app.js"]
 CHAR_NAMES = [("classic", "Classic Bomb"), ("dynamite", "Dynamite"), ("potato", "Hot Potato"), ("pumpkin", "Pumpkin"), ("ornament", "Ornament"), ("cherry", "Cherry Bomb"), ("robo", "Robo Bomb"), ("beach", "Beach Ball")]
 WORLD_NAMES = [("night", "Night"), ("classroom", "Classroom"), ("space", "Outer Space"), ("kitchen", "Kitchen"), ("haunted", "Haunted House"), ("snowy", "Snowy Village"), ("party", "Party"), ("beach", "Beach"), ("canyon", "Desert Canyon"), ("plain", "Plain")]
 INDEXNOW_KEY = "6f1c2b9e8d4a47f3b5e0c7a9d2f81e64"
@@ -92,6 +92,12 @@ ICON = {  # Tabler Icons 3.53.0 (MIT), outline
 CHAR_HOME = {"classic": "night", "dynamite": "canyon", "potato": "kitchen", "pumpkin": "haunted", "ornament": "snowy", "cherry": "party", "robo": "space", "beach": "beach"}
 
 
+ICON["lock"] = "<path d=\"M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6\" /> <path d=\"M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\" /> <path d=\"M8 11v-4a4 4 0 1 1 8 0v4\" />"
+ICON["unlock"] = "<path d=\"M3 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6\" /> <path d=\"M9 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\" /> <path d=\"M13 11v-4a4 4 0 1 1 8 0v4\" />"
+SMARTLINK = "https://araplhn.org/4/08a29fde141c26a74437dd331bf32e92"  # Adsterra Smartlink 32751278
+ADS_OFF = {"privacy", "terms", "contact", "404"}  # pages without ad slots
+
+
 def svg(name, cls="ic"):
     return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{ICON[name]}</svg>'
 
@@ -155,6 +161,7 @@ def app_html(h1, world, bomb):
         <button type="button" class="btn" data-share="copy">{svg("link")}Copy link</button>
         <button type="button" class="btn" data-share="wa">{svg("chat")}WhatsApp</button>
       </div>
+      <div class="ad" id="adEnd" data-ad="mob" data-manual></div>
     </div>
     <noscript><p class="bubble">Turn on JavaScript to run the timer.</p></noscript>
   </div>
@@ -179,9 +186,17 @@ def app_html(h1, world, bomb):
   <p class="toast" id="toast" role="status" hidden></p>
   <div class="flash" aria-hidden="true"></div>
   <dialog id="dlgBomb" aria-labelledby="dlgBombH"><div class="dlg-h"><h2 id="dlgBombH">Choose a bomb</h2>{close_btn()}</div>
-    <div class="dlg-b"><div class="grid" id="charGrid"></div></div></dialog>
+    <div class="dlg-b"><div class="grid" id="charGrid"></div><div class="ad" id="adBomb" data-ad="mob" data-manual></div></div></dialog>
   <dialog id="dlgWorld" aria-labelledby="dlgWorldH"><div class="dlg-h"><h2 id="dlgWorldH">Choose a world</h2>{close_btn()}</div>
-    <div class="dlg-b"><div class="grid" id="worldGrid"></div></div></dialog>
+    <div class="dlg-b"><div class="grid" id="worldGrid"></div><div class="ad" id="adWorld" data-ad="mob" data-manual></div></div></dialog>
+  <dialog id="dlgUnlock" aria-labelledby="dlgUnlockH"><div class="dlg-h"><h2 id="dlgUnlockH">Unlock</h2>{close_btn()}</div>
+    <div class="dlg-b unl"><div class="unl-prev" id="unlPrev" aria-hidden="true"></div>
+      <p class="unl-s" id="unlSub"></p>
+      <a class="btn primary unl-go" id="unlGo" href="{SMARTLINK}" target="_blank" rel="sponsored noopener">{svg("unlock")}Watch ad to unlock</a>
+      <p class="unl-wait" id="unlWait" role="status" hidden>Unlocking in 5…</p>
+      <p class="unl-note">Classic Bomb is always free. Unlocks are saved on this device for 24 hours.</p>
+      <div class="ad" id="adUnlock" data-ad="rect" data-manual></div>
+    </div></dialog>
   <dialog id="dlgCustom" aria-labelledby="dlgCustomH"><div class="dlg-h"><h2 id="dlgCustomH">Set your own time</h2>{close_btn()}</div>
     <div class="dlg-b"><form class="form" id="customT" novalidate>
       <label>Minutes <input type="number" id="cMin" inputmode="numeric" min="0" max="60" value="0"></label>
@@ -229,7 +244,7 @@ def head(p, cfg, css, extra_ld):
 <meta name="description" content="{e(p["description"])}">
 {"" if p.get("noindex") else f'<link rel="canonical" href="{url}">'}
 <meta name="robots" content="{robots}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.clarity.ms https://c.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.clarity.ms https://c.bing.com; connect-src 'self' https://*.clarity.ms https://c.bing.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; connect-src 'self' https:; frame-src https:; font-src 'self' https:; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1D1A39">
 <link rel="preload" href="/assets/fonts/lilita-one-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -283,7 +298,7 @@ def site_header():
 
 def footer():
     return f"""<footer><div class="in">
-  <p>Bomb Timer is a free countdown tool made by {AUTHOR}. Free, with no ads and no sign-up.</p>
+  <p>Bomb Timer is a free countdown tool made by {AUTHOR}. Free to use, with no sign-up.</p>
   <nav aria-label="Site"><a href="/">Bomb timer</a><a href="/faq/">FAQ</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
   <nav aria-label="More free games"><span class="navlbl">More free games:</span><a href="{PNP}/">Pass and Play Games</a><a href="https://chess.passandplaygames.com/">Chess Pass and Play</a><a href="https://checkers-pass-and-play.netlify.app/">Checkers Pass &amp; Play</a></nav>
 </div></footer>"""
@@ -327,7 +342,11 @@ def page_html(p, css, vers):
         if cfg.get("keep"):
             data += ' data-keep-time="1"'
 
-    sections = "".join(f'<h2>{e(s["h2"])}</h2>\n{s["html"]}\n' for s in p.get("sections", []))
+    ads_on = (slug or "home") not in ADS_OFF
+    sec_list = [f'<h2>{e(s["h2"])}</h2>\n{s["html"]}\n' for s in p.get("sections", [])]
+    if ads_on and len(sec_list) >= 2:
+        sec_list.insert(1, '<div class="ad" data-ad="rect"></div>\n')
+    sections = "".join(sec_list)
     faq_title = "Frequently asked questions" if slug == "faq" else f"{p['crumb'] if slug else 'Bomb timer'} questions"
     faqs = ""
     if p.get("faqs"):
@@ -348,6 +367,7 @@ def page_html(p, css, vers):
 {lengths if not slug else ""}
 {faqs}
 {acts}
+{'<div class="ad" data-ad="native"></div>' if ads_on else ""}
 </article>"""
     if is_tool:
         bomb = cfg.get("bomb", "classic")
@@ -356,6 +376,7 @@ def page_html(p, css, vers):
         body = f"""<a class="skip" href="#about-timer">Skip to content</a>
 <main id="main">
 {app_html(p["h1"], world, bomb)}
+<div class="ad ad-lead" data-ad="lead"></div>
 <div class="content" id="about-timer">
 {crumbs_html(p)}
 {article}
@@ -370,7 +391,8 @@ def page_html(p, css, vers):
 {crumbs_html(p)}
 {article}
 </div></main>
-{footer()}"""
+{footer()}
+{f'<script src="/assets/ads.js?v={vers["ads.js"]}" defer></script>' if ads_on else ""}"""
     return head(p, cfg, css, ld) + f"""
 <body {data}>
 {body}
@@ -469,7 +491,7 @@ def main():
 
     by = {p["slug"]: p for p in pages}
     llms = [f"# Bomb Timer\n\n> A free online bomb timer at {SITE}/ by Pass and Play Games. A cartoon bomb with a burning fuse counts down any time from 5 seconds to 60 minutes and explodes with sound at zero. Hidden fuse mode picks a random secret time for pass-the-bomb and hot potato games.\n",
-            "Key facts:\n- Free, no sign-up, no ads, everything unlocked. English only.\n- 8 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball) and 10 animated backgrounds.\n- Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.\n- Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.\n- Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed, other languages.\n",
+            "Key facts:\n- Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad. Ads appear below the timer. English only.\n- 8 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball) and 10 animated backgrounds.\n- Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.\n- Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.\n- Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed, other languages.\n",
             "## Timer lengths"] + [f"- [{by[length_slug(s)]['h1']}]({url_of(length_slug(s))})" for s, _ in LENGTHS if length_slug(s) in by] + \
            ["", "## Activity timers"] + [f"- [{by[s]['h1']}]({url_of(s)})" for s, _, _ in ACTIVITIES if s in by] + \
            ["", "## Help", f"- [FAQ]({SITE}/faq/)", f"- [About]({SITE}/about/)", "", "## Related",

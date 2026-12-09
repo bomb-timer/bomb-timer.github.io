@@ -293,3 +293,30 @@ footer .navlbl{font-weight:800;opacity:.85}
 @keyframes dockIn{from{transform:translateY(14px);opacity:.4}}
 .scene.calm-motion{--ui-t:.15s}
 @media (prefers-reduced-motion:reduce){.scene{--ui-t:.01s}.scene.running .dock{animation:none}}
+
+/* ---------- locks ---------- */
+.pick,.gallery button{position:relative}
+.pick.locked .cth,.pick.locked .th,.gallery button.locked img{filter:grayscale(.6) brightness(.9)}
+.lockb{position:absolute;top:6px;right:6px;display:inline-flex;align-items:center;gap:4px;padding:5px 9px 5px 7px;border-radius:999px;background:var(--ink);color:#fff;font:900 12px/1 var(--text);box-shadow:0 0 0 2px #fff,0 3px 0 2px var(--ink3);pointer-events:none}
+.lockb .ic{width:14px;height:14px}
+.unl{display:grid;justify-items:center;gap:12px;text-align:center}
+.unl-prev .cth{width:120px;height:132px;overflow:visible;display:block}
+.unl-prev .th{display:block;width:min(280px,70vw);aspect-ratio:16/10;border-radius:14px;overflow:hidden;position:relative;border:3px solid var(--ink)}
+.unl-prev .th svg{position:absolute;inset:0;width:100%;height:100%}
+.unl-prev .x-n,.unl-prev .x-p,.unl-prev .x-np,.unl-prev .sparkpos{display:none}
+.unl-s{margin:0;font-weight:800;max-width:40ch}
+.unl-go{width:min(100%,340px)}
+.unl-go .ic{width:24px;height:24px}
+.unl-wait{margin:0;font:400 22px/1 var(--disp);color:var(--grape)}
+.unl-note{margin:0;font-size:14px;font-weight:700;color:#4A4672}
+
+/* ---------- ad slots (never inside the timer scene) ---------- */
+.ad{display:block;margin:26px auto;text-align:center;max-width:100%;overflow:hidden}
+.ad:not(.ad-on){min-height:1px;margin:0 auto}
+.ad:not(.ad-on)::before{content:none}
+.ad::before{content:"Advertisement";display:block;font:800 11px/1 var(--text);letter-spacing:.08em;text-transform:uppercase;color:#7A769C;margin-bottom:6px}
+.ad iframe{display:block;margin:0 auto;border:0;max-width:100%}
+.ad-lead{margin:18px auto 0;padding:0 12px}
+.dlg-b .ad{margin:16px auto 0;width:100%;justify-self:stretch}
+.end .ad{margin:14px 0 0}
+.end .ad::before{color:#4A4672}

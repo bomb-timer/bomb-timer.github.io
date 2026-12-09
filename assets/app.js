@@ -19,6 +19,16 @@
   };
   if (cfg.min && cfg.max) { S.min = +cfg.min; S.max = +cfg.max; }
 
+  /* ---------- locks: Classic Bomb (and the page's own bomb and world) are free; one short ad unlocks one more for 24 hours ---------- */
+  var UL = 'bombTimer.unlocks', UNLOCK_MS = 24 * 3600 * 1000;
+  var freeB = { classic: 1 }, freeW = { night: 1, plain: 1 };
+  if (A.CHARS[cfg.bomb]) { freeB[cfg.bomb] = 1; freeW[A.CHARS[cfg.bomb].home] = 1; }
+  if (cfg.world && A.WORLDS[cfg.world]) freeW[cfg.world] = 1;
+  var unlocks = {}; try { unlocks = JSON.parse(localStorage.getItem(UL) || '{}') || {}; } catch (e) { }
+  function isOpen(kind, id) { return !!(kind === 'b' ? freeB : freeW)[id] || (unlocks[kind + ':' + id] || 0) > Date.now(); }
+  function grant(kind, id) { unlocks[kind + ':' + id] = Date.now() + UNLOCK_MS; try { localStorage.setItem(UL, JSON.stringify(unlocks)); } catch (e) { } }
+  var ICON_LOCK = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" /> <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /> <path d="M8 11v-4a4 4 0 1 1 8 0v4" /></svg>';
+
   function clampInt(v, d) { return (isFinite(v) && v >= MIN && v <= MAX) ? Math.round(v) : d; }
   function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
   function okInt(n) { return typeof n === 'number' && isFinite(n) && Math.floor(n) === n; }
@@ -49,10 +59,13 @@
       var t = parseInt(q.get('t'), 10), mn = parseInt(q.get('min'), 10), mx = parseInt(q.get('max'), 10);
       if (t >= MIN && t <= MAX) { S.mode = 'timer'; S.chosen = t; }
       else if (mn >= MIN && mx <= MAX && mn <= mx) { S.mode = 'hidden'; S.min = mn; S.max = mx; }
-      if (A.CHARS[q.get('bomb')]) S.bomb = q.get('bomb');
-      if (A.WORLDS[q.get('world')]) S.world = q.get('world');
+      if (A.CHARS[q.get('bomb')]) { S.bomb = q.get('bomb'); freeB[S.bomb] = 1; }
+      if (A.WORLDS[q.get('world')]) { S.world = q.get('world'); freeW[S.world] = 1; }
     } catch (e) { }
     if (!S.world) S.world = (cfg.world && A.WORLDS[cfg.world] && cfg.bomb === S.bomb) ? cfg.world : A.CHARS[S.bomb].home;
+    /* an unlock that ran out falls back to a free bomb and world */
+    if (!isOpen('b', S.bomb)) { S.bomb = A.CHARS[cfg.bomb] ? cfg.bomb : 'classic'; S.world = null; }
+    if (!S.world || !isOpen('w', S.world)) S.world = isOpen('w', A.CHARS[S.bomb].home) ? A.CHARS[S.bomb].home : 'night';
   })();
   function save() {
     try { localStorage.setItem(LS, JSON.stringify({ mode: S.mode, t: S.chosen, min: S.min, max: S.max, sound: S.sound, motion: S.motion, lite: S.lite, autoFs: S.autoFs, autoHide: S.autoHide, bomb: S.bomb, world: S.world })); } catch (e) { }
@@ -213,12 +226,12 @@
     $('endSub').textContent = (S.mode === 'hidden' ? 'The fuse was ' : 'That was ') + fmt(S.total / 1000) + '.';
     say("Time's up");
     var c = A.CHARS[S.bomb];
-    if (late) { S.booming = false; render(); fx('boom', { late: true }); $('end').hidden = false; return; }
+    if (late) { S.booming = false; render(); fx('boom', { late: true }); $('end').hidden = false; adSlot('adEnd'); return; }
     S.booming = true; stage.classList.add('booming'); boomSound();
     if (navigator.vibrate) { try { navigator.vibrate([200, 80, 300]); } catch (e) { } }
     render();
     fx('boom', { late: false, colors: c.colors, debris: c.debris || ['rect', 'circle'] });
-    boomTimer = setTimeout(function () { S.booming = false; stage.classList.remove('booming'); $('end').hidden = false; render(); $('again').focus({ preventScroll: true }); }, 2200);
+    boomTimer = setTimeout(function () { S.booming = false; stage.classList.remove('booming'); $('end').hidden = false; render(); adSlot('adEnd'); $('again').focus({ preventScroll: true }); }, 2200);
   }
   function adjust(delta) {
     if (S.mode === 'hidden' || S.phase === 'done') return;
@@ -346,22 +359,67 @@
   function fillPickers() {
     var cg = $('charGrid'), wg = $('worldGrid'); cg.textContent = ''; wg.textContent = '';
     A.CHAR_ORDER.forEach(function (id, i) {
-      var c = A.CHARS[id], b = document.createElement('button'); b.type = 'button'; b.className = 'pick'; b.setAttribute('aria-pressed', id === S.bomb ? 'true' : 'false');
-      b.innerHTML = '<svg class="cth" viewBox="' + (c.vb || '0 0 400 440') + '" aria-hidden="true">' + uniq(c.svg(), 'c' + i + '-') + '</svg><span>' + c.name + '</span>';
+      var c = A.CHARS[id], lk = !isOpen('b', id), b = document.createElement('button'); b.type = 'button'; b.className = 'pick' + (lk ? ' locked' : ''); b.setAttribute('aria-pressed', id === S.bomb ? 'true' : 'false');
+      if (lk) b.setAttribute('aria-label', c.name + ', locked. Watch a short ad to unlock it for 24 hours');
+      b.innerHTML = '<svg class="cth" viewBox="' + (c.vb || '0 0 400 440') + '" aria-hidden="true">' + uniq(c.svg(), 'c' + i + '-') + '</svg><span>' + c.name + '</span>' + (lk ? '<span class="lockb">' + ICON_LOCK + 'Unlock</span>' : '');
       var r = b.querySelector('.readout'); if (r) r.textContent = fmt(S.chosen);
-      b.addEventListener('click', function () { S.bomb = id; S.world = c.home; save(); drawWorld(); drawChar(); render(); closeDialogs(); say(c.name + ' selected'); });
+      b.addEventListener('click', function () { if (!isOpen('b', id)) { askUnlock('b', id); return; } useBomb(id); closeDialogs(); say(c.name + ' selected'); });
       cg.appendChild(b);
     });
     A.WORLD_ORDER.forEach(function (id, i) {
-      var w = A.WORLDS[id], b = document.createElement('button'); b.type = 'button'; b.className = 'pick'; b.setAttribute('aria-pressed', id === S.world ? 'true' : 'false');
+      var w = A.WORLDS[id], lk = !isOpen('w', id), b = document.createElement('button'); b.type = 'button'; b.className = 'pick' + (lk ? ' locked' : ''); b.setAttribute('aria-pressed', id === S.world ? 'true' : 'false');
+      if (lk) b.setAttribute('aria-label', w.name + ', locked. Watch a short ad to unlock it for 24 hours');
       var inner = w.layers().map(function (l, j) { return '<g>' + uniq(l.svg, 'v' + i + '_' + j + '-') + '</g>'; }).join('');
-      b.innerHTML = '<span class="th"><svg viewBox="' + (w.vb || '0 0 1600 900') + '" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' + inner + '</svg></span><span>' + w.name + '</span>';
-      b.addEventListener('click', function () { S.world = id; save(); drawWorld(); closeDialogs(); say(w.name + ' background'); });
+      b.innerHTML = '<span class="th"><svg viewBox="' + (w.vb || '0 0 1600 900') + '" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' + inner + '</svg></span><span>' + w.name + '</span>' + (lk ? '<span class="lockb">' + ICON_LOCK + 'Unlock</span>' : '');
+      b.addEventListener('click', function () { if (!isOpen('w', id)) { askUnlock('w', id); return; } useWorld(id); closeDialogs(); say(w.name + ' background'); });
       wg.appendChild(b);
     });
   }
-  $('pickBomb').addEventListener('click', function () { fillPickers(); openDlg('dlgBomb'); });
-  $('pickWorld').addEventListener('click', function () { fillPickers(); openDlg('dlgWorld'); });
+  $('pickBomb').addEventListener('click', function () { fillPickers(); openDlg('dlgBomb'); adSlot('adBomb'); });
+  $('pickWorld').addEventListener('click', function () { fillPickers(); openDlg('dlgWorld'); adSlot('adWorld'); });
+
+  function adSlot(id) { try { if (window.BombAds) window.BombAds.show($(id)); } catch (e) { } }
+  function useBomb(id) { var c = A.CHARS[id]; S.bomb = id; if (isOpen('w', c.home)) S.world = c.home; save(); drawWorld(); drawChar(); render(); }
+  function useWorld(id) { S.world = id; save(); drawWorld(); }
+  /* Unlock screen: the button is a real link, so the ad opens in a new tab and is never blocked as a pop-up.
+     The item unlocks 5 seconds after the ad opens (timed with Date.now, so it also finishes while the visitor is on the ad tab). */
+  var pend = null, unlT = 0;
+  function askUnlock(kind, id) {
+    var isB = kind === 'b', item = isB ? A.CHARS[id] : A.WORLDS[id];
+    pend = { kind: kind, id: id };
+    $('dlgUnlockH').textContent = 'Unlock ' + item.name;
+    if (isB) $('unlPrev').innerHTML = '<svg class="cth" viewBox="' + (item.vb || '0 0 400 440') + '">' + uniq(item.svg(), 'u-') + '</svg>';
+    else $('unlPrev').innerHTML = '<span class="th"><svg viewBox="' + (item.vb || '0 0 1600 900') + '" preserveAspectRatio="xMidYMax slice">' + item.layers().map(function (l, j) { return '<g>' + uniq(l.svg, 'u' + j + '-') + '</g>'; }).join('') + '</svg></span>';
+    var r = $('unlPrev').querySelector('.readout'); if (r) r.textContent = fmt(S.chosen);
+    $('unlSub').textContent = 'Watch a short ad from our sponsor. It opens in a new tab, and ' + item.name + (isB ? ' and its world unlock' : ' unlocks') + ' on this device for 24 hours.';
+    clearInterval(unlT); $('unlGo').hidden = false; $('unlWait').hidden = true;
+    openDlg('dlgUnlock'); adSlot('adUnlock');
+  }
+  $('unlGo').addEventListener('click', function () {
+    if (!pend) return;
+    var p = pend, t0 = Date.now(); pend = null;
+    $('unlGo').hidden = true; $('unlWait').hidden = false; $('unlWait').textContent = 'Unlocking in 5…';
+    clearInterval(unlT);
+    unlT = setInterval(function () {
+      var left = Math.ceil((5000 - (Date.now() - t0)) / 1000);
+      if (left > 0) { $('unlWait').textContent = 'Unlocking in ' + left + '…'; return; }
+      clearInterval(unlT);
+      if (p.kind === 'b') { grant('b', p.id); grant('w', A.CHARS[p.id].home); useBomb(p.id); }
+      else { grant('w', p.id); useWorld(p.id); }
+      closeDialogs(); markGallery();
+      toast((p.kind === 'b' ? A.CHARS[p.id].name : A.WORLDS[p.id].name) + ' unlocked for 24 hours');
+    }, 250);
+  });
+  /* lock badges on the home page gallery */
+  function markGallery() {
+    each('[data-pick-bomb],[data-pick-world]', function (b) {
+      var isB = b.hasAttribute('data-pick-bomb'), id = b.getAttribute(isB ? 'data-pick-bomb' : 'data-pick-world'), lk = !isOpen(isB ? 'b' : 'w', id);
+      b.classList.toggle('locked', lk);
+      var badge = b.querySelector('.lockb');
+      if (lk && !badge) b.insertAdjacentHTML('beforeend', '<span class="lockb">' + ICON_LOCK + 'Unlock</span>');
+      if (!lk && badge) badge.remove();
+    });
+  }
   $('more').addEventListener('click', function () { renderSettings(); openDlg('dlgSet'); });
   $('menuBtn').addEventListener('click', function () { openDlg('dlgMenu'); });
   $('fsBtn').addEventListener('click', toggleFs);
@@ -436,10 +494,10 @@
     });
   });
   each('[data-pick-bomb]', function (b) {
-    b.addEventListener('click', function () { var id = b.getAttribute('data-pick-bomb'); if (!A.CHARS[id]) return; S.bomb = id; S.world = A.CHARS[id].home; save(); reset(); drawWorld(); drawChar(); render(); window.scrollTo({ top: 0, behavior: S.motion ? 'smooth' : 'auto' }); });
+    b.addEventListener('click', function () { var id = b.getAttribute('data-pick-bomb'); if (!A.CHARS[id]) return; if (!isOpen('b', id)) { askUnlock('b', id); return; } S.bomb = id; S.world = A.CHARS[id].home; save(); reset(); drawWorld(); drawChar(); render(); window.scrollTo({ top: 0, behavior: S.motion ? 'smooth' : 'auto' }); });
   });
   each('[data-pick-world]', function (b) {
-    b.addEventListener('click', function () { var id = b.getAttribute('data-pick-world'); if (!A.WORLDS[id]) return; S.world = id; save(); drawWorld(); window.scrollTo({ top: 0, behavior: S.motion ? 'smooth' : 'auto' }); });
+    b.addEventListener('click', function () { var id = b.getAttribute('data-pick-world'); if (!A.WORLDS[id]) return; if (!isOpen('w', id)) { askUnlock('w', id); return; } S.world = id; save(); drawWorld(); window.scrollTo({ top: 0, behavior: S.motion ? 'smooth' : 'auto' }); });
   });
   function typing(t) { return t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable); }
   document.addEventListener('keydown', function (e) {
@@ -501,7 +559,7 @@
 
   /* ---------- boot ---------- */
   fx('init', { scene: scene, stage: stage, charEl: bombBtn, worldEl: worldEl, canvas: $('fx'), getState: function () { return { phase: S.phase, mode: S.mode }; } });
-  drawWorld(true); drawChar(); applyMotion();
+  drawWorld(true); drawChar(); applyMotion(); markGallery();
   S.total = S.chosen * 1000; S.left = S.total;
   render();
 })();
