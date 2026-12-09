@@ -306,7 +306,7 @@ def footer():
     return f"""<footer><div class="in">
   <p>Bomb Timer is a free countdown tool made by {AUTHOR}. Free to use, with no sign-up.</p>
   <nav aria-label="Site"><a href="/">Bomb timer</a><a href="/faq/">FAQ</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
-  <nav aria-label="More free games"><span class="navlbl">More free games:</span><a href="{PNP}/">Pass and Play Games</a><a href="https://chess.passandplaygames.com/">Chess Pass and Play</a><a href="https://checkers-pass-and-play.netlify.app/">Checkers Pass &amp; Play</a></nav>
+  <nav aria-label="More free games"><span class="navlbl">More free games:</span><a href="{PNP}/">Pass and Play Games</a><a href="https://chess.passandplaygames.com/">Chess Pass and Play</a><a href="https://checkers-pass-and-play.github.io/">Checkers Pass &amp; Play</a></nav>
 </div></footer>"""
 
 
@@ -511,7 +511,7 @@ def main():
             "## Timer lengths"] + [f"- [{by[length_slug(s)]['h1']}]({url_of(length_slug(s))})" for s, _ in LENGTHS if length_slug(s) in by] + \
            ["", "## Activity timers"] + [f"- [{by[s]['h1']}]({url_of(s)})" for s, _, _ in ACTIVITIES if s in by] + \
            ["", "## Help", f"- [FAQ]({SITE}/faq/)", f"- [About]({SITE}/about/)", "", "## Related",
-            f"- [Pass and Play Games]({PNP}/): free board and party games for one shared phone", f"- [Hot Potato word game]({PNP}/hot-potato)", "- [Chess Pass and Play](https://chess.passandplaygames.com/): chess for two players on one device", "- [Checkers Pass & Play](https://checkers-pass-and-play.netlify.app/): free two-player checkers"]
+            f"- [Pass and Play Games]({PNP}/): free board and party games for one shared phone", f"- [Hot Potato word game]({PNP}/hot-potato)", "- [Chess Pass and Play](https://chess.passandplaygames.com/): chess for two players on one device", "- [Checkers Pass & Play](https://checkers-pass-and-play.github.io/): free two-player checkers"]
     (ROOT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8", newline="\n")
 
     rel = sorted(set([vhash(f) for f in out_files] + list(vers.values())))
