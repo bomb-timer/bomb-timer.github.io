@@ -9,7 +9,8 @@
   var UNITS = {
     rect: { key: '377855b9a835a8713f3ef93f232e95b1', w: 300, h: 250 },
     lead: { key: 'f585c2051bba07a6436dda2822361d29', w: 728, h: 90 },
-    mob: { key: '09151d67162a0f4ef611770810a313ec', w: 320, h: 50 }
+    mob: { key: '09151d67162a0f4ef611770810a313ec', w: 320, h: 50 },
+    sky: { key: 'c856e185a5634ed96413d6f7c9e488e8', w: 160, h: 600 }
   };
   var NATIVE = '4fc42b3460a26d7da432f46c7a9d849c';
   var queue = [], busy = false, ready = false, waiting = [], io = null, nativeUsed = false;

@@ -95,6 +95,8 @@ CHAR_HOME = {"classic": "night", "dynamite": "canyon", "potato": "kitchen", "pum
 ICON["lock"] = "<path d=\"M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6\" /> <path d=\"M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\" /> <path d=\"M8 11v-4a4 4 0 1 1 8 0v4\" />"
 ICON["unlock"] = "<path d=\"M3 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6\" /> <path d=\"M9 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\" /> <path d=\"M13 11v-4a4 4 0 1 1 8 0v4\" />"
 SMARTLINK = "https://araplhn.org/4/08a29fde141c26a74437dd331bf32e92"  # Adsterra Smartlink 32751278
+POPUNDER = '<script data-cfasync="false" src="https://abscloud.org/1/eaa5bd4926480228977aa6039f152924"></script>'  # Adsterra Popunder 32751885, before </head>
+SOCIALBAR = '<script data-cfasync="false" src="https://bauval.org/14/d2aa2291f549c54b795bfa7e5da000a7"></script>'  # Adsterra Social Bar 32751887, before </body>
 ADS_OFF = {"privacy", "terms", "contact", "404"}  # pages without ad slots
 
 
@@ -267,6 +269,7 @@ def head(p, cfg, css, extra_ld):
 <link rel="manifest" href="/manifest.webmanifest">
 <script src="/assets/clarity.js" async></script>
 {lds}<style>{css}</style>
+{POPUNDER if (p["slug"] or "home") not in ADS_OFF else ""}
 </head>"""
 
 
@@ -378,12 +381,14 @@ def page_html(p, css, vers):
 {app_html(p["h1"], world, bomb)}
 <div class="ad ad-lead" data-ad="lead"></div>
 <div class="content" id="about-timer">
+<div class="ad ad-rail" data-ad="sky"></div>
 {crumbs_html(p)}
 {article}
 </div>
 </main>
 {footer()}
-{scripts}"""
+{scripts}
+{SOCIALBAR if ads_on else ""}"""
     else:
         body = f"""<a class="skip" href="#main">Skip to content</a>
 {site_header()}
@@ -392,7 +397,8 @@ def page_html(p, css, vers):
 {article}
 </div></main>
 {footer()}
-{f'<script src="/assets/ads.js?v={vers["ads.js"]}" defer></script>' if ads_on else ""}"""
+{f'<script src="/assets/ads.js?v={vers["ads.js"]}" defer></script>' if ads_on else ""}
+{SOCIALBAR if ads_on else ""}"""
     return head(p, cfg, css, ld) + f"""
 <body {data}>
 {body}

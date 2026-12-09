@@ -320,3 +320,9 @@ footer .navlbl{font-weight:800;opacity:.85}
 .dlg-b .ad{margin:16px auto 0;width:100%;justify-self:stretch}
 .end .ad{margin:14px 0 0}
 .end .ad::before{color:#4A4672}
+
+/* 160x600 side rail: only on wide screens, in the empty margin left of the article; sticks while reading */
+.content{position:relative}
+.ad-rail{position:absolute;top:26px;bottom:0;left:-196px;width:160px;margin:0;overflow:visible}
+.ad-rail .ad-in{position:sticky;top:16px}
+@media (max-width:1199px){.ad-rail{display:none}}
