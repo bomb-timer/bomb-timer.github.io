@@ -326,3 +326,7 @@ footer .navlbl{font-weight:800;opacity:.85}
 .ad-rail{position:absolute;top:26px;bottom:0;left:-196px;width:160px;margin:0;overflow:visible}
 .ad-rail .ad-in{position:sticky;top:16px}
 @media (max-width:1199px){.ad-rail{display:none}}
+
+.hero-shot{margin:16px 0 8px}
+.hero-shot img{display:block;width:100%;height:auto;border-radius:22px;border:3px solid var(--ink);box-shadow:0 6px 0 var(--ink)}
+.text .glance{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px 18px;padding-left:20px}

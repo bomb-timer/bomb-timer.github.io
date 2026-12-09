@@ -51,9 +51,10 @@ for s, _ in LENGTHS:
 for slug, _, c in ACTIVITIES:
     CONFIG[slug] = c
 
-FEATURES = ["Preset and custom countdown times from 5 seconds to 60 minutes", "Hidden random fuse mode for pass-the-bomb games",
-            "8 cartoon bomb characters with reacting faces", "10 animated backgrounds", "Ticking that speeds up and an explosion with sound",
-            "Full screen and keyboard shortcuts", "Share links that carry the time", "Works offline and can be added to the home screen"]
+FEATURES = ["Preset and custom countdown times from 5 seconds to 60 minutes", "Hidden random fuse mode for hot potato and pass-the-bomb games",
+            "8 cartoon bomb characters whose faces go from calm to panic", "10 animated backgrounds", "Ticking that speeds up at halfway and in the last 10 seconds",
+            "A big 5-4-3-2-1 countdown and a cartoon explosion with sound", "Full screen with buttons that hide while the timer runs",
+            "Keyboard shortcuts: Space, R and F", "Share links that carry the time, bomb and background", "Works offline and can be added to the home screen"]
 SAME_AS = ["https://github.com/Pass-And-Play-Games", "https://bsky.app/profile/passandplaygames.bsky.social",
            "https://www.linkedin.com/company/144087571/", "https://play.google.com/store/apps/details?id=com.passandplaygames"]
 
@@ -258,11 +259,13 @@ def head(p, cfg, css, extra_ld):
 <meta property="og:title" content="{e(p.get("og_title") or p["h1"])}">
 <meta property="og:description" content="{e(p["description"])}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/og.png">
+<meta property="og:image" content="{SITE}/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A cartoon bomb with a burning fuse and a digital countdown on its body">
+<meta property="og:image:alt" content="Bomb Timer: a cartoon bomb with a 0:30 countdown, surrounded by seven more bomb characters">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE}/og.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -324,8 +327,12 @@ def page_html(p, css, vers):
         ld.append({"@context": "https://schema.org", "@type": "WebApplication", "@id": url + "#app", "name": p["h1"], "url": url,
                    "description": p["description"], "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
                    "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": "en",
-                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": SITE + "/og.png", "screenshot": SITE + "/og.png",
+                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": [SITE + "/assets/img/bomb-timer-1x1.webp", SITE + "/assets/img/bomb-timer-4x3.webp", SITE + "/assets/img/bomb-timer-16x9.webp"], "screenshot": SITE + "/og.jpg",
                    "featureList": FEATURES, "publisher": {"@id": ORG_ID} if slug else org, "author": {"@type": "Person", "name": AUTHOR}})
+    if is_tool:
+        ld.append({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#page", "url": url, "name": p["title"], "inLanguage": "en",
+                   "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + "/assets/img/bomb-timer-1x1.webp", "width": 1200, "height": 1200},
+                   "mainEntity": {"@id": url + "#app"}, "dateModified": p["_lastmod"]})
     if slug in ("about", "contact"):
         ld.append({"@context": "https://schema.org", "@type": "AboutPage" if slug == "about" else "ContactPage", "name": p["h1"], "url": url, "mainEntity": org})
     if slug:
@@ -360,10 +367,13 @@ def page_html(p, css, vers):
     nice = d.strftime("%#d %B %Y") if sys.platform == "win32" else d.strftime("%-d %B %Y")
     byline = f'<p class="byline">Updated <time datetime="{p["_lastmod"]}">{nice}</time></p>'
     gallery = home_gallery() if not slug else ""
+    hero = (f'<figure class="hero-shot"><img src="/assets/img/bomb-timer-16x9.webp" width="1200" height="675" loading="lazy" decoding="async" '
+            f'alt="{e(p["h1"])}: Classic Bomb counting down from 0:30 with the Ornament, Robo, Pumpkin and Cherry bombs"></figure>') if is_tool else ""
     article = f"""<article class="text">
 {"" if is_tool else f'<h1>{e(p["h1"])}</h1>'}
 <p class="lede">{e(p["lede"])}</p>
 {byline}
+{hero}
 {gallery}
 {lengths if slug else ""}
 {sections}
@@ -408,8 +418,8 @@ def page_html(p, css, vers):
 
 
 def home_gallery():
-    bombs = "".join(f'<button type="button" data-pick-bomb="{i}"><img src="/assets/pre/char-{i}.svg" width="400" height="440" loading="lazy" alt="{e(n)} character">{e(n)}</button>' for i, n in CHAR_NAMES)
-    worlds = "".join(f'<button type="button" data-pick-world="{i}"><img src="/assets/pre/world-{i}.svg" width="1600" height="900" loading="lazy" alt="{e(n)} background">{e(n)}</button>' for i, n in WORLD_NAMES)
+    bombs = "".join(f'<button type="button" data-pick-bomb="{i}"><img src="/assets/pre/char-{i}.webp" width="320" height="352" loading="lazy" decoding="async" alt="{e(n)} bomb character with a digital countdown">{e(n)}</button>' for i, n in CHAR_NAMES)
+    worlds = "".join(f'<button type="button" data-pick-world="{i}"><img src="/assets/pre/world-{i}.svg" width="1600" height="900" loading="lazy" decoding="async" alt="{e(n)} animated background">{e(n)}</button>' for i, n in WORLD_NAMES)
     return f'<h2 id="bombs">Pick a bomb</h2><div class="gallery">{bombs}</div><h2 id="worlds">Pick a world</h2><div class="gallery">{worlds}</div>'
 
 

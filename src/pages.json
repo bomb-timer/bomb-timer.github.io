@@ -7,6 +7,10 @@
   "lede": "This bomb timer is a free online countdown: pick a time, press Start, and a cartoon bomb burns its fuse to a BOOM.",
   "sections": [
    {
+    "h2": "What can this bomb timer do?",
+    "html": "<p>In one line: a free online bomb countdown timer with a burning fuse, ticking that speeds up, a cartoon explosion, 8 bomb characters, 10 animated worlds and a hidden random fuse for hot potato.</p><ul class=\"glance\"><li><strong>Any time:</strong> presets from 10 seconds to 10 minutes, or custom from 5 seconds to 60 minutes</li><li><strong>Escalating tension:</strong> ticking speeds up at halfway and again in the last 10 seconds, then a big 5-4-3-2-1</li><li><strong>Explosion:</strong> a cartoon BOOM with sound and confetti, then Run again in one tap</li><li><strong>Hidden fuse:</strong> a secret random time for hot potato and pass-the-bomb games</li><li><strong>8 bombs, 10 worlds:</strong> Classic Bomb, Dynamite, Pumpkin, Ornament, Robo Bomb and more, in scenes from Night to Outer Space</li><li><strong>Made for a big screen:</strong> full screen, buttons that hide while it runs, and large digits for projectors and smartboards</li><li><strong>Keyboard:</strong> <kbd>Space</kbd> start/pause, <kbd>R</kbd> reset, <kbd>F</kbd> full screen</li><li><strong>No sign-up:</strong> share links keep your time, and it works offline after the first visit</li></ul>"
+   },
+   {
     "h2": "How does the bomb timer work?",
     "html": "<p>This bomb timer counts down any time from 5 seconds to 60 minutes while a cartoon bomb burns its fuse, then explodes on screen with sound. It runs in your browser, right on this page.</p><ol><li>Pick a preset chip or choose <strong>Custom</strong> to enter your own time.</li><li>Choose a bomb and a world if you want a change from the default.</li><li>Press <strong>Start</strong>, tap the bomb, or press <kbd>Space</kbd>.</li><li>Watch the fuse shorten as the display moves from green to amber to red.</li><li>At zero, the bomb explodes and a \"BOOM! Time's up\" screen offers <strong>Run again</strong> or <strong>Change time</strong>.</li></ol><p>Think of it as a cartoon time bomb timer with no danger at all. The ticking speeds up at the halfway point and again in the last 10 seconds. That final stretch is also when the bomb starts to shake and its face goes from nervous to full panic.</p>"
    },
@@ -19,12 +23,16 @@
     "html": "<p>Hidden fuse mode picks a random time inside a range and shows ??:?? instead of the time, so nobody knows when the bomb will blow. It was made for pass-the-bomb and hot potato games.</p><p>You can choose 10 to 30 seconds, 20 to 60 seconds, 30 to 90 seconds, 1 to 3 minutes, or a custom range. The ticking holds one steady speed in this mode, which means listening closely gives nothing away. Press <strong>Run again</strong> and it draws a fresh random time. The <a href=\"/hot-potato-timer/\">hot potato timer</a> page covers the rules and a few twists. For a full phone game with categories and lives, play <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a>.</p>"
    },
    {
+    "h2": "Bomb timer vs a regular countdown timer",
+    "html": "<p>Both count down to zero. A bomb timer adds tension you can see and hear from across the room, which is why teachers and game hosts pick it.</p><table><thead><tr><th></th><th>Bomb timer</th><th>Regular countdown</th></tr></thead><tbody><tr><td>How time shows</td><td>Burning fuse, colour change and a reacting face</td><td>Numbers only</td></tr><tr><td>Last seconds</td><td>Faster ticking, shaking and a big 5-4-3-2-1</td><td>Usually a single beep</td></tr><tr><td>End of time</td><td>Cartoon explosion with sound</td><td>Alarm tone</td></tr><tr><td>Secret time</td><td>Hidden fuse picks a random length</td><td>Not available</td></tr><tr><td>Best for</td><td>Games, classrooms, quizzes, parties</td><td>Cooking, exams, plain timing</td></tr></tbody></table>"
+   },
+   {
     "h2": "Which bombs and backgrounds can I choose?",
     "html": "<p>You can choose from 8 cartoon bombs and 10 animated worlds. Classic Bomb is ready from the start, and each of the others unlocks for 24 hours after a short ad. Any bomb can go in any world.</p><p>The bombs are Classic Bomb, Dynamite (a bundle of TNT sticks), Hot Potato, Pumpkin, Ornament (a Christmas bauble), Cherry Bomb, Robo Bomb and Beach Ball. Each has a face that follows the clock: calm early on, nervous after halfway, and panicking in the final 10 seconds. The worlds are Night, Classroom, Outer Space, Kitchen, Haunted House, Snowy Village, Party, Beach, Desert Canyon and Plain. Every bomb has a home world, but a Pumpkin floating in Outer Space works fine.</p>"
    },
    {
     "h2": "Where can I use a bomb countdown timer?",
-    "html": "<p>A bomb countdown timer works anywhere people need to see time running out: classrooms, parties, kitchens, gyms and meetings. These pages come set up for common jobs.</p><ul><li><strong>Classroom:</strong> put the <a href=\"/classroom-timer/\">classroom timer</a> on the smartboard during independent work, or use the <a href=\"/transition-timer/\">transition timer</a> when the class changes activities.</li><li><strong>Tidy-ups:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns putting toys away into a race against the fuse.</li><li><strong>Quizzes:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives every question a clear answer window.</li><li><strong>Parties:</strong> run one-minute challenges with the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>, or pair it with <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</li><li><strong>Holidays:</strong> the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> load seasonal bombs and backgrounds.</li></ul>"
+    "html": "<p>A bomb countdown timer works anywhere people need to see time running out: classrooms, parties, kitchens, gyms and meetings. These pages come set up for common jobs.</p><ul><li><strong>Classroom:</strong> put the <a href=\"/classroom-timer/\">classroom timer</a> on the smartboard during independent work, or use the <a href=\"/transition-timer/\">transition timer</a> when the class changes activities.</li><li><strong>Tidy-ups:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns putting toys away into a race against the fuse.</li><li><strong>Quizzes:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives every question a clear answer window.</li><li><strong>Parties:</strong> run one-minute challenges with the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>, or pair it with <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</li><li><strong>Holidays:</strong> the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> load seasonal bombs and backgrounds.</li><li><strong>Trivia and game shows:</strong> give each team 30 seconds per answer, or use hidden fuse so nobody knows when the round ends.</li><li><strong>Escape rooms:</strong> run a 30 or 60 minute bomb on a TV as the room's “defuse it in time” clock.</li><li><strong>Board and card games:</strong> a 1 minute bomb keeps slow turns moving in word, drawing and party games.</li><li><strong>Live streams:</strong> add the page as a browser source in OBS for on-stream challenges and giveaways.</li></ul>"
    },
    {
     "h2": "What settings does the bomb timer with sound have?",
@@ -51,6 +59,18 @@
    {
     "q": "Is the bomb timer really free?",
     "a": "Yes. You never pay or sign up. Classic Bomb is always unlocked, and each of the other bombs and worlds unlocks for 24 hours after a short ad. A few ads below the timer help keep it free."
+   },
+   {
+    "q": "Is a bomb timer OK for young children?",
+    "a": "Yes. The bombs are friendly cartoon characters and the explosion is a comic BOOM with confetti, with nothing realistic. For very young or sensitive children, set the sound to soft and switch Motion off in Settings to stop the shaking."
+   },
+   {
+    "q": "Does the ticking speed up near the end?",
+    "a": "Yes. The ticking speeds up at the halfway point and again in the last 10 seconds, the display turns from green to amber to red, and a big 5-4-3-2-1 appears before the explosion."
+   },
+   {
+    "q": "Can I use the bomb timer on a projector or in OBS?",
+    "a": "Yes. Press F for full screen on a projector, smartboard or TV, and the buttons hide while the timer runs. For a live stream, add the page as a browser source in OBS and use a share link such as bomb-timer.github.io/?t=60 to load your time."
    }
   ]
  },
