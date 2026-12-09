@@ -174,6 +174,7 @@ def app_html(h1, world, bomb):
     </div>
     <a class="below" href="#about-timer">How it works{svg("down")}</a>
   </div>
+  <p class="uihint" id="uiHint" aria-hidden="true"></p>
   <p class="sr" id="live" aria-live="polite"></p>
   <p class="toast" id="toast" role="status" hidden></p>
   <div class="flash" aria-hidden="true"></div>
@@ -203,6 +204,7 @@ def app_html(h1, world, bomb):
       <div class="setrow" id="rowFs"><span>Full screen</span><button type="button" class="sw" role="switch" id="swFs" aria-checked="false" aria-label="Full screen"></button></div>
       <div class="setrow" id="rowAuto"><span>Full screen on start</span><button type="button" class="sw" role="switch" id="swAuto" aria-checked="false" aria-label="Full screen on start"></button></div>
       <div class="setrow"><span>Motion<small>Off: no shaking, still backgrounds, no flying pieces</small></span><button type="button" class="sw" role="switch" id="swMotion" aria-checked="true" aria-label="Motion"></button></div>
+      <div class="setrow"><span>Hide buttons while running<small>They come back when you move the mouse, tap or press a key</small></span><button type="button" class="sw" role="switch" id="swHide" aria-checked="true" aria-label="Hide buttons while running"></button></div>
       <div class="setrow"><span>Lite mode<small>Fewer pieces for older devices</small></span><div class="seg" id="segLite" role="group" aria-label="Lite mode"><button type="button" data-v="auto">Auto</button><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div></div>
       <div class="setrow"><span>Add to home screen<small id="installTip">On iPhone: Share, then Add to Home Screen. Works offline after the first visit.</small></span><button type="button" class="btn" id="installBtn" hidden>Install</button></div>
       <p class="keys"><kbd>Space</kbd> start / pause · <kbd>R</kbd> reset · <kbd>F</kbd> full screen · <kbd>Esc</kbd> close</p>

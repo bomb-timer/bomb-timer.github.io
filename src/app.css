@@ -110,7 +110,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .key.go{flex:1 1 auto;flex-direction:row;gap:8px;min-width:120px;background:var(--spark);color:var(--ink);border:0;border-bottom:7px solid #C99A0A;font:400 clamp(18px,5.2vw,24px)/1 var(--disp);letter-spacing:.02em;white-space:nowrap}
 .key.go.pause{background:#fff;border-bottom-color:#B9B3DE}
 .key.go.pulse{animation:goPulse 1.8s ease-in-out infinite}
-.key.go:hover{background:#FFE071}
+@media (hover:hover){.key.go:not(.pause):hover{background:#FFE071}}
 .key.go:active{border-bottom-width:4px}
 .key.go .ic{width:26px;height:26px}
 .below{display:none}
@@ -274,3 +274,22 @@ footer nav a{padding:6px 0;font-weight:800}
 .brand .bt{display:flex;flex-direction:column;gap:3px}
 .brand small{font:800 12px/1 "Nunito",system-ui,sans-serif;letter-spacing:.02em;text-shadow:0 1px 0 #1D1A39,1px 0 0 #1D1A39,-1px 0 0 #1D1A39,0 -1px 0 #1D1A39}
 footer .navlbl{font-weight:800;opacity:.85}
+
+/* ---------- focus mode ----------
+   running: setup controls (modes, lengths, nav, Bomb/World) leave at once so a stray tap cannot reset the game;
+   the panel keeps its height (--ctl-h) so the bomb and world never jump.
+   ui-off: after a short rest the dock, top bar and heading fade; any mouse move, tap or key brings them back. */
+.scene{--ui-t:.35s}
+.dock,.topbar>*,.scene-h1,.side,.topnav{transition:opacity var(--ui-t) ease,transform var(--ui-t) var(--ease-out),visibility 0s linear 0s}
+.scene.running .controls{min-height:var(--ctl-h,auto);align-content:end;background:transparent;box-shadow:none}
+.scene.running .modes,.scene.running .chips,.scene.running .below{display:none}
+.scene.running .dock{background:var(--ink);padding:10px;border-radius:24px;box-shadow:0 0 0 4px #fff,0 14px 34px rgba(29,26,57,.4);animation:dockIn var(--ui-t) var(--ease-out)}
+.scene.running .topnav,.scene.running .side{opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--ui-t) ease,visibility 0s linear var(--ui-t)}
+.scene.ui-off .dock{opacity:0;transform:translateY(calc(100% + 40px));visibility:hidden;transition:opacity var(--ui-t) ease,transform var(--ui-t) ease-in,visibility 0s linear var(--ui-t)}
+.scene.ui-off .topbar>*,.scene.ui-off .scene-h1{opacity:0;visibility:hidden;transition:opacity var(--ui-t) ease,visibility 0s linear var(--ui-t)}
+@media (hover:hover){.scene.ui-off,.scene.ui-off .char{cursor:none}}
+.uihint{position:absolute;z-index:8;left:50%;bottom:max(24px,env(safe-area-inset-bottom));margin:0;padding:10px 18px;border-radius:999px;background:rgba(29,26,57,.86);color:#fff;border:3px solid #fff;font-weight:900;font-size:15px;white-space:nowrap;pointer-events:none;opacity:0;visibility:hidden;transform:translate(-50%,12px);transition:opacity .3s,transform .3s var(--ease-out),visibility 0s linear .3s}
+.uihint.on{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .3s,transform .3s var(--ease-out)}
+@keyframes dockIn{from{transform:translateY(14px);opacity:.4}}
+.scene.calm-motion{--ui-t:.15s}
+@media (prefers-reduced-motion:reduce){.scene{--ui-t:.01s}.scene.running .dock{animation:none}}

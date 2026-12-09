@@ -14,7 +14,7 @@
 
   var S = {
     mode: cfg.mode === 'hidden' ? 'hidden' : 'timer', chosen: clampInt(+cfg.t, 30), min: 20, max: 60,
-    bomb: A.CHARS[cfg.bomb] ? cfg.bomb : 'classic', world: null, sound: 'loud', motion: !reduce, lite: 'auto', autoFs: false,
+    bomb: A.CHARS[cfg.bomb] ? cfg.bomb : 'classic', world: null, sound: 'loud', motion: !reduce, lite: 'auto', autoFs: false, autoHide: true,
     phase: 'idle', booming: false, total: 0, endAt: 0, left: 0, lastTick: -1, lastSec: -1, heat: null
   };
   if (cfg.min && cfg.max) { S.min = +cfg.min; S.max = +cfg.max; }
@@ -40,6 +40,7 @@
       if (typeof d.motion === 'boolean') S.motion = d.motion;
       if (d.lite === 'auto' || d.lite === 'on' || d.lite === 'off') S.lite = d.lite;
       S.autoFs = !!d.autoFs;
+      if (typeof d.autoHide === 'boolean') S.autoHide = d.autoHide;
       if (!cfg.force) { if (A.CHARS[d.bomb]) S.bomb = d.bomb; if (A.WORLDS[d.world]) S.world = d.world; }
     }
     if (cfg.force && A.WORLDS[cfg.world]) S.world = cfg.world;
@@ -54,7 +55,7 @@
     if (!S.world) S.world = (cfg.world && A.WORLDS[cfg.world] && cfg.bomb === S.bomb) ? cfg.world : A.CHARS[S.bomb].home;
   })();
   function save() {
-    try { localStorage.setItem(LS, JSON.stringify({ mode: S.mode, t: S.chosen, min: S.min, max: S.max, sound: S.sound, motion: S.motion, lite: S.lite, autoFs: S.autoFs, bomb: S.bomb, world: S.world })); } catch (e) { }
+    try { localStorage.setItem(LS, JSON.stringify({ mode: S.mode, t: S.chosen, min: S.min, max: S.max, sound: S.sound, motion: S.motion, lite: S.lite, autoFs: S.autoFs, autoHide: S.autoHide, bomb: S.bomb, world: S.world })); } catch (e) { }
   }
   function liteOn() {
     if (S.lite === 'on') return true; if (S.lite === 'off') return false;
@@ -114,7 +115,7 @@
     worldEl.style.width = (vw * s) + 'px'; worldEl.style.height = (vh * s) + 'px';
     worldEl.style.left = ((W - vw * s) / 2) + 'px'; worldEl.style.top = (B - stand * s) + 'px';
   }
-  if ('ResizeObserver' in window) new ResizeObserver(function () { fitWorld(); }).observe(scene); else window.addEventListener('resize', fitWorld);
+  if ('ResizeObserver' in window) { var ro = new ResizeObserver(function () { fitWorld(); }); ro.observe(scene); ro.observe(stage); } else window.addEventListener('resize', fitWorld);
   function applyMotion() {
     scene.classList.toggle('still', !S.motion || liteOn());
     scene.classList.toggle('calm-motion', !S.motion);
@@ -327,6 +328,7 @@
     hint.textContent = ph === 'paused' ? 'Paused' : hid ? 'Random fuse, ' + rangeLabel(S.min, S.max) + '. Tap me!' : 'Tap me to start';
     $('sndIc').innerHTML = ICON_SOUND[S.sound]; $('sound').setAttribute('aria-label', 'Sound: ' + S.sound); $('sndTx').textContent = S.sound.charAt(0).toUpperCase() + S.sound.slice(1);
     $('fsBtn').hidden = !fsOK; $('fsBtn').setAttribute('aria-pressed', fsEl() ? 'true' : 'false');
+    uiSync();
     if (ph === 'idle') document.title = BASE_TITLE;
     if (ph === 'done') document.title = "Time's up! – Bomb Timer";
     lastText = '';
@@ -366,13 +368,14 @@
 
   function setSwitch(el, on) { el.setAttribute('aria-checked', on ? 'true' : 'false'); }
   function renderSettings() {
-    setSwitch($('swFs'), !!fsEl()); setSwitch($('swAuto'), S.autoFs); setSwitch($('swMotion'), S.motion);
+    setSwitch($('swFs'), !!fsEl()); setSwitch($('swAuto'), S.autoFs); setSwitch($('swMotion'), S.motion); setSwitch($('swHide'), S.autoHide);
     $('rowFs').hidden = !fsOK; $('rowAuto').hidden = !fsOK;
     each('#segLite button', function (b) { b.setAttribute('aria-pressed', b.dataset.v === S.lite ? 'true' : 'false'); });
     $('nativeShare').hidden = !navigator.share;
   }
   $('swFs').addEventListener('click', function () { closeDialogs(); toggleFs(); });
   $('swAuto').addEventListener('click', function () { S.autoFs = !S.autoFs; save(); renderSettings(); });
+  $('swHide').addEventListener('click', function () { S.autoHide = !S.autoHide; save(); renderSettings(); render(); });
   $('swMotion').addEventListener('click', function () { S.motion = !S.motion; save(); applyMotion(); renderSettings(); });
   each('#segLite button', function (b) { b.addEventListener('click', function () { S.lite = b.dataset.v; save(); applyMotion(); renderSettings(); }); });
 
@@ -445,6 +448,56 @@
     else if (e.key === 'r' || e.key === 'R') reset();
     else if (e.key === 'f' || e.key === 'F') toggleFs();
   });
+
+  /* ---------- focus mode: buttons step aside while the timer runs ---------- */
+  var ctl = document.querySelector('.controls'), uiHint = $('uiHint'), uiT = 0, hintT = 0, uiHover = false, uiSwallow = false, hintDone = false, lastXY = '';
+  var HIDE_MS = 2600, coarse = window.matchMedia && matchMedia('(hover: none)').matches;
+  function running() { return S.phase === 'running' || S.booming; }
+  function keyFocusInUi() {
+    var a = document.activeElement; if (!a || a === document.body) return false;
+    var inUi = ctl.contains(a) || a.closest('.topbar'); if (!inUi) return false;
+    try { return a.matches(':focus-visible'); } catch (e) { return false; }
+  }
+  function uiHide() {
+    if (!S.autoHide || S.phase !== 'running') return;
+    if (uiHover || keyFocusInUi() || document.querySelector('dialog[open]')) { clearTimeout(uiT); uiT = setTimeout(uiHide, HIDE_MS); return; }
+    scene.classList.add('ui-off');
+    if (!hintDone) {
+      hintDone = true;
+      uiHint.textContent = coarse ? 'Tap anywhere to show the buttons' : 'Move the mouse to show the buttons';
+      uiHint.classList.add('on'); clearTimeout(hintT); hintT = setTimeout(function () { uiHint.classList.remove('on'); }, 2800);
+    }
+  }
+  function uiShow() {
+    clearTimeout(uiT);
+    if (scene.classList.contains('ui-off')) { scene.classList.remove('ui-off'); uiHint.classList.remove('on'); }
+    if (S.autoHide && S.phase === 'running') uiT = setTimeout(uiHide, HIDE_MS);
+  }
+  /* Called from render(): measure the full panel while it is showing, so the running panel keeps the same height. */
+  function uiSync() {
+    if (!running()) {
+      scene.classList.remove('running');
+      if (ctl.offsetHeight) scene.style.setProperty('--ctl-h', ctl.offsetHeight + 'px');
+      clearTimeout(uiT); scene.classList.remove('ui-off'); uiHint.classList.remove('on');
+      return;
+    }
+    scene.classList.add('running');
+    if (!S.autoHide) { clearTimeout(uiT); scene.classList.remove('ui-off'); }
+    else if (S.phase === 'running' && !scene.classList.contains('ui-off')) { clearTimeout(uiT); uiT = setTimeout(uiHide, HIDE_MS); }
+  }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse' || !running()) return;
+    var p = e.clientX + ',' + e.clientY; if (p === lastXY) return; lastXY = p; uiShow();
+  }, { passive: true });
+  /* On touch, the first tap on a hidden screen only brings the buttons back; it does not pause the bomb. */
+  scene.addEventListener('pointerdown', function (e) {
+    if (!running()) return;
+    if (e.pointerType !== 'mouse' && scene.classList.contains('ui-off')) { uiSwallow = true; setTimeout(function () { uiSwallow = false; }, 700); }
+    uiShow();
+  }, true);
+  scene.addEventListener('click', function (e) { if (uiSwallow) { uiSwallow = false; e.stopPropagation(); e.preventDefault(); } }, true);
+  document.addEventListener('keydown', function () { if (running()) uiShow(); }, true);
+  scene.addEventListener('focusin', function () { if (running()) uiShow(); });
 
   /* ---------- boot ---------- */
   fx('init', { scene: scene, stage: stage, charEl: bombBtn, worldEl: worldEl, canvas: $('fx'), getState: function () { return { phase: S.phase, mode: S.mode }; } });
