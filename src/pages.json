@@ -1285,7 +1285,7 @@
   "sections": [
    {
     "h2": "Who makes Bomb Timer?",
-    "html": "<p>Bomb Timer is made by Dhaval Patel, who also builds free games that a group can play on one shared phone or tablet.</p><p>The full collection lives at <a href=\"https://passandplaygames.com/\">Pass and Play Games</a>, including <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato party game</a>, which adds categories and lives to the classic pass-the-bomb idea. Two board games also have their own sites: <a href=\"https://chess.passandplaygames.com/\">Chess Pass and Play</a> for a full chess board on one device, and <a href=\"https://checkers-pass-and-play.github.io/\">Checkers Pass &amp; Play</a> for a free two-player checkers game.</p>"
+    "html": "<p>Bomb Timer is made by Dhaval Patel, who also builds free games that a group can play on one shared phone or tablet.</p><p>The full collection lives at <a href=\"https://passandplaygames.com/\">Pass and Play Games</a>, including <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato party game</a>, which adds categories and lives to the classic pass-the-bomb idea. Two board games also have their own sites: <a href=\"https://chess.passandplaygames.com/\">Chess Pass and Play</a> for a full chess board on one device, and <a href=\"https://checkers-pass-and-play.netlify.app/\">Checkers Pass &amp; Play</a> for a free two-player checkers game.</p>"
    },
    {
     "h2": "Why a free bomb timer?",
