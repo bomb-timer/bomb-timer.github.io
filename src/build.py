@@ -98,6 +98,13 @@ ICON["unlock"] = "<path d=\"M3 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2
 SMARTLINK = "https://araplhn.org/4/08a29fde141c26a74437dd331bf32e92"  # Adsterra Smartlink 32751278
 POPUNDER = '<script data-cfasync="false" src="https://abscloud.org/1/eaa5bd4926480228977aa6039f152924"></script>'  # Adsterra Popunder 32751885, before </head>
 SOCIALBAR = '<script data-cfasync="false" src="https://bauval.org/14/d2aa2291f549c54b795bfa7e5da000a7"></script>'  # Adsterra Social Bar 32751887, before </body>
+# Adsterra banners run eval() and fill a blank iframe with inline script; that iframe inherits this policy,
+# so ad pages must allow 'unsafe-inline' and 'unsafe-eval' or every banner stays empty. Pages without ads stay strict.
+CSP_ADS = ("default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'self' 'unsafe-inline' https:; "
+           "img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https: wss:; frame-src https: blob: data:; "
+           "worker-src 'self' blob:; font-src 'self' data: https:; base-uri 'self'; form-action 'self' https:; object-src 'none'")
+CSP_STRICT = ("default-src 'self'; script-src 'self' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; "
+              "connect-src 'self' https:; frame-src https:; font-src 'self' https:; base-uri 'self'; form-action 'self'; object-src 'none'")
 ADS_OFF = {"privacy", "terms", "contact", "404"}  # pages without ad slots
 
 
@@ -247,7 +254,7 @@ def head(p, cfg, css, extra_ld):
 <meta name="description" content="{e(p["description"])}">
 {"" if p.get("noindex") else f'<link rel="canonical" href="{url}">'}
 <meta name="robots" content="{robots}">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; connect-src 'self' https:; frame-src https:; font-src 'self' https:; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="{CSP_ADS if (p["slug"] or "home") not in ADS_OFF else CSP_STRICT}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1D1A39">
 <link rel="preload" href="/assets/fonts/lilita-one-400.woff2" as="font" type="font/woff2" crossorigin>
