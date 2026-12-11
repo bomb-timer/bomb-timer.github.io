@@ -462,3 +462,26 @@ footer .navlbl{font-weight:800;opacity:.85}
 @media (max-width:430px){.spick{grid-template-columns:36px 1fr auto;}.spick img{width:36px;height:36px}.sp-use{grid-column:2/4;justify-self:start}}
 .btn.sm{min-height:38px;font-size:14px;padding:0 12px;border-bottom-width:4px}
 .unl-snd{display:block;margin:0 auto}
+
+/* ---------- dropped sign: try the Pass and Play Games bomb timer ---------- */
+.dropbomb{position:absolute;z-index:6;left:clamp(12px,3vw,40px);top:0;display:flex;flex-direction:column;align-items:center;transform-origin:50% 0;pointer-events:none}
+.dropbomb[hidden]{display:none}
+.db-rope{display:block;width:4px;height:var(--rope,118px);background:repeating-linear-gradient(180deg,#C9A66B 0 8px,#8B6A3A 8px 12px);border-radius:2px}
+.db-sign{pointer-events:auto;display:flex;align-items:center;gap:10px;margin-top:-2px;padding:10px 14px 10px 10px;max-width:250px;background:#fff;color:var(--ink);text-decoration:none;
+  border:3px solid var(--ink);border-bottom-width:7px;border-radius:18px;box-shadow:0 12px 26px rgba(29,26,57,.35)}
+.db-sign:hover{background:var(--spark)}
+.db-sign img{flex:0 0 auto;width:44px;height:44px;animation:dbWobble 1.6s ease-in-out infinite}
+.db-sign span{display:grid;gap:2px;line-height:1.15}
+.db-sign small{justify-self:start;padding:3px 7px;border-radius:999px;background:var(--fuse);color:#fff;font:900 10px/1 var(--text);letter-spacing:.08em;text-transform:uppercase}
+.db-sign b{font:400 18px/1.05 var(--disp)}
+.db-sign em{font-style:normal;font-weight:800;font-size:13px;color:#4A4672}
+.db-x{pointer-events:auto;position:absolute;right:-10px;top:calc(var(--rope,118px) - 12px);width:28px;height:28px;border-radius:50%;border:3px solid var(--ink);background:#fff;color:var(--ink);font:900 16px/1 var(--text);padding:0}
+.db-x:hover{background:var(--spark)}
+.dropbomb.in{animation:dbDrop .9s cubic-bezier(.2,1.4,.4,1) both,dbSway 4s ease-in-out .9s infinite}
+@keyframes dbDrop{0%{transform:translateY(-110%)}100%{transform:translateY(0)}}
+@keyframes dbSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@keyframes dbWobble{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) scale(1.06)}}
+@media (min-width:900px){.dropbomb{--rope:130px}}
+@media (max-width:640px){.dropbomb{--rope:118px;left:10px}.db-sign{max-width:210px;padding:8px 10px 8px 8px}.db-sign b{font-size:16px}.db-sign img{width:36px;height:36px}}
+.scene.calm-motion .dropbomb.in{animation:none}
+@media (prefers-reduced-motion:reduce){.dropbomb.in,.db-sign img{animation:none}}

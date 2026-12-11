@@ -632,6 +632,7 @@
     if (!S.autoHide || S.phase !== 'running') return;
     if (uiHover || keyFocusInUi() || document.querySelector('dialog[open]')) { clearTimeout(uiT); uiT = setTimeout(uiHide, HIDE_MS); return; }
     scene.classList.add('ui-off');
+    dropShow();
     if (!hintDone) {
       hintDone = true;
       uiHint.textContent = coarse ? 'Tap anywhere to show the buttons' : 'Move the mouse to show the buttons';
@@ -729,6 +730,21 @@
       var s = midOK(); if (!s) return;
       S.chosen = s; S.total = S.left = s * 1000; render(); hint.textContent = 'Counting down to midnight';
     }, 1000);
+  }
+
+  /* ---------- 'dropped bomb' sign for the Pass and Play Games bomb timer ----------
+     Drops into the empty top-left sky once the buttons have hidden during a run. Never over the bomb,
+     gone in the last 10 seconds and when the run ends; closing it keeps it away for this visit. */
+  var drop = $('dropBomb'), dropDone = false;
+  function dropOff() { try { return sessionStorage.getItem('bt.dropX') === '1'; } catch (e) { return false; } }
+  function dropShow() {
+    if (!drop || dropDone || dropOff() || S.phase !== 'running' || remaining() < 15000) return;
+    dropDone = true; drop.hidden = false; drop.classList.remove('in'); void drop.offsetWidth; drop.classList.add('in');
+  }
+  function dropHide() { if (drop && !drop.hidden) { drop.classList.remove('in'); drop.hidden = true; } }
+  if (drop) {
+    $('dropX').addEventListener('click', function () { try { sessionStorage.setItem('bt.dropX', '1'); } catch (e) { } dropHide(); });
+    setInterval(function () { if (S.phase !== 'running') { dropHide(); if (S.phase === 'idle' || S.phase === 'done') dropDone = false; return; } if (remaining() < 10000) dropHide(); }, 500);
   }
 
   /* ---------- boot ---------- */
