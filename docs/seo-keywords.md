@@ -54,3 +54,21 @@ Check this list before creating any page on any of our sites.
 - bombtimer.com: 34 English pages, 14 languages, 56 characters (55 paid). Its most-visited pages are /5-minute-bomb-timer, the home page and the 2, 20, 1, 30 and 15 minute pages.
 - online-stopwatch.com/bomb-countdown/: number 1 for "bomb timer", a strong domain, with thin text.
 - visualtimer.com/timers/bomb-timer/: weak domain, good tool.
+
+## Themed pages added 2026-12-11 (Google Keyword Planner, US, Dec 2025 – Nov 2026)
+Raw data: `docs/kp_themed_US_2026-12-11.tsv` (bucket midpoints: 50000 = 10K–100K, 5000 = 1K–10K, 500 = 100–1K).
+
+| Page | Main keywords (monthly US searches) |
+|---|---|
+| /new-years-countdown-timer/ | new years eve countdown 10K–100K; new year countdown timer, new year timer, countdown to midnight 1K–10K |
+| /game-timer/ | game timer 100K–1M |
+| /party-timer/ | party timer 10K–100K; birthday timer, birthday countdown timer 100–1K |
+| /summer-timer/ | summer timer 10K–100K |
+| /kitchen-timer/ | kitchen timer 10K–100K (high competition); cooking timer 1K–10K; popcorn timer 10K–100K (section) |
+| /egg-timer/ | egg timer 10K–100K (high competition) |
+| /winter-timer/ | winter timer, snow timer 1K–10K |
+| /time-bomb-timer/ | time bomb timer, ticking time bomb 1K–10K; escape room timer 100–1K |
+| /toothbrush-timer/ | toothbrush timer 1K–10K |
+| /workout-timer/ | workout timer, plank timer 1K–10K |
+
+Skipped on purpose: super bowl timer (date countdown), turkey timer (pop-up thermometer product), christmas countdown timer (days-to-date intent). Candidates for later: easter/spring timer 1K–10K (needs a spring world), dinosaur timer 1K–10K, speech/reading timer 1K–10K, valentines/thanksgiving/st patricks 100–1K.
