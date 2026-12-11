@@ -83,6 +83,7 @@
 
   function drawChar() {
     var c = A.CHARS[S.bomb];
+    var pcb = $('pcBombImg'); if (pcb) pcb.src = '/assets/pre/char-' + S.bomb + '.webp';
     bombBtn.innerHTML = '<svg viewBox="' + (c.vb || '0 0 400 440') + '" aria-hidden="true" focusable="false">' + uniq(c.svg(), 'm-') + '</svg>';
     bombBtn.classList.toggle('legacy', !!c.legacy);
     fuse = bombBtn.querySelector('.fuse'); fuses = bombBtn.querySelectorAll('.fuse, .fuse-ol');
@@ -93,6 +94,7 @@
   }
   function drawWorld(first) {
     var w = A.WORLDS[S.world], html = '';
+    var pcw = $('pcWorldImg'); if (pcw) pcw.src = '/assets/pre/world-' + S.world + '.svg';
     w.layers().forEach(function (l, i) {
       html += '<svg class="layer" data-depth="' + (l.depth || 0) + '" viewBox="' + (w.vb || '0 0 1600 900') + '" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">' + uniq(l.svg, 'w' + i + '-') + '</svg>';
     });
@@ -363,7 +365,7 @@
     A.CHAR_ORDER.forEach(function (id, i) {
       var c = A.CHARS[id], lk = !isOpen('b', id), b = document.createElement('button'); b.type = 'button'; b.className = 'pick' + (lk ? ' locked' : ''); b.setAttribute('aria-pressed', id === S.bomb ? 'true' : 'false');
       if (lk) b.setAttribute('aria-label', c.name + ', locked. Watch a short ad to unlock it for 24 hours');
-      b.innerHTML = '<svg class="cth" viewBox="' + (c.vb || '0 0 400 440') + '" aria-hidden="true">' + uniq(c.svg(), 'c' + i + '-') + '</svg><span>' + c.name + '</span>' + (lk ? '<span class="lockb">' + ICON_LOCK + 'Unlock</span>' : '');
+      b.innerHTML = '<svg class="cth" viewBox="' + (c.vb || '0 0 400 440') + '" aria-hidden="true">' + uniq(c.svg(), 'c' + i + '-') + '</svg><span>' + c.name + '</span>' + (lk ? '<span class="lockb">' + ICON_LOCK + 'Unlock</span>' : id === S.bomb ? '<span class="usedb">\u2713 In use</span>' : '<span class="freeb">Free</span>');
       var r = b.querySelector('.readout'); if (r) r.textContent = fmt(S.chosen);
       b.addEventListener('click', function () { if (!isOpen('b', id)) { askUnlock('b', id); return; } useBomb(id); closeDialogs(); say(c.name + ' selected'); });
       cg.appendChild(b);
@@ -372,13 +374,16 @@
       var w = A.WORLDS[id], lk = !isOpen('w', id), b = document.createElement('button'); b.type = 'button'; b.className = 'pick' + (lk ? ' locked' : ''); b.setAttribute('aria-pressed', id === S.world ? 'true' : 'false');
       if (lk) b.setAttribute('aria-label', w.name + ', locked. Watch a short ad to unlock it for 24 hours');
       var inner = w.layers().map(function (l, j) { return '<g>' + uniq(l.svg, 'v' + i + '_' + j + '-') + '</g>'; }).join('');
-      b.innerHTML = '<span class="th"><svg viewBox="' + (w.vb || '0 0 1600 900') + '" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' + inner + '</svg></span><span>' + w.name + '</span>' + (lk ? '<span class="lockb">' + ICON_LOCK + 'Unlock</span>' : '');
+      b.innerHTML = '<span class="th"><svg viewBox="' + (w.vb || '0 0 1600 900') + '" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' + inner + '</svg></span><span>' + w.name + '</span>' + (lk ? '<span class="lockb">' + ICON_LOCK + 'Unlock</span>' : id === S.world ? '<span class="usedb">\u2713 In use</span>' : '<span class="freeb">Free</span>');
       b.addEventListener('click', function () { if (!isOpen('w', id)) { askUnlock('w', id); return; } useWorld(id); closeDialogs(); say(w.name + ' background'); });
       wg.appendChild(b);
     });
   }
-  $('pickBomb').addEventListener('click', function () { fillPickers(); openDlg('dlgBomb'); });
-  $('pickWorld').addEventListener('click', function () { fillPickers(); openDlg('dlgWorld'); });
+  function stopNudge() { each('.pickcard.nudge', function (b) { b.classList.remove('nudge'); }); try { localStorage.setItem('bt.picked', '1'); } catch (e) { } }
+  try { if (localStorage.getItem('bt.picked')) stopNudge(); } catch (e) { }
+  each('[data-switch]', function (b) { b.addEventListener('click', function () { var to = b.getAttribute('data-switch'); fillPickers(); openDlg(to); }); });
+  $('pickBomb').addEventListener('click', function () { stopNudge(); fillPickers(); openDlg('dlgBomb'); });
+  $('pickWorld').addEventListener('click', function () { stopNudge(); fillPickers(); openDlg('dlgWorld'); });
 
   function adSlot(id) { try { if (window.BombAds) window.BombAds.show($(id)); } catch (e) { } }
   function useBomb(id) { var c = A.CHARS[id]; S.bomb = id; if (isOpen('w', c.home)) S.world = c.home; save(); drawWorld(); drawChar(); render(); }

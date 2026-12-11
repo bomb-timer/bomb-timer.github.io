@@ -165,9 +165,11 @@ def app_html(h1, world, bomb):
   <div class="topbar">
     <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span class="bt">Bomb Timer</span></a>
     <nav class="topnav" aria-label="Main"><a href="/#lengths">Lengths</a><a href="/hot-potato-timer/">Hot potato</a><a href="/faq/">FAQ</a></nav>
+    <div class="tgroup">
     <button type="button" class="ibtn" id="sound" aria-label="Sound: loud"><svg class="ic" id="sndIc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"></svg><span class="sr" id="sndTx">Loud</span></button>
     <button type="button" class="ibtn" id="fsBtn" aria-label="Full screen" aria-pressed="false">{svg("fs")}</button>
     <button type="button" class="ibtn" id="menuBtn" aria-label="Menu">{svg("menu")}</button>
+    </div>
   </div>
   <h1 class="scene-h1">{e(h1)}</h1>
   <div class="stage idle" id="stage" data-ex="calm" data-heat="calm">
@@ -180,8 +182,8 @@ def app_html(h1, world, bomb):
     <canvas class="fx" id="fx" aria-hidden="true"></canvas>
     <div class="boomword" id="boomWord" aria-hidden="true">{starburst()}<b>BOOM!</b></div>
     <div class="side r">
-      <button type="button" class="rbtn" id="pickBomb" aria-label="Choose a bomb">{svg("bomb")}<span aria-hidden="true">Bomb</span></button>
-      <button type="button" class="rbtn" id="pickWorld" aria-label="Choose a world">{svg("world")}<span aria-hidden="true">World</span></button>
+      <button type="button" class="pickcard nudge" id="pickBomb" aria-label="Choose a bomb ({len(CHAR_NAMES)} bombs)"><span class="pc-th"><img id="pcBombImg" src="/assets/pre/char-{bomb}.webp" alt="" width="64" height="70"></span><span class="pc-l" aria-hidden="true">Bombs</span><span class="pc-badge" aria-hidden="true">+{len(CHAR_NAMES) - 1}</span></button>
+      <button type="button" class="pickcard nudge" id="pickWorld" aria-label="Choose a world ({len(WORLD_NAMES)} worlds)"><span class="pc-th pc-w"><img id="pcWorldImg" src="/assets/pre/world-{world}.svg" alt="" width="96" height="54"></span><span class="pc-l" aria-hidden="true">Worlds</span><span class="pc-badge" aria-hidden="true">+{len(WORLD_NAMES) - 1}</span></button>
     </div>
     <div class="end" id="end" hidden>
       <p class="end-t">BOOM! Time&#39;s up</p>
@@ -219,9 +221,13 @@ def app_html(h1, world, bomb):
   <p class="sr" id="live" aria-live="polite"></p>
   <p class="toast" id="toast" role="status" hidden></p>
   <div class="flash" aria-hidden="true"></div>
-  <dialog id="dlgBomb" aria-labelledby="dlgBombH"><div class="dlg-h"><h2 id="dlgBombH">Choose a bomb</h2>{close_btn()}</div>
+  <dialog id="dlgBomb" class="picker" aria-labelledby="dlgBombH"><div class="dlg-h"><h2 id="dlgBombH">Choose a bomb</h2>{close_btn()}</div>
+    <div class="pk-top"><div class="pk-tabs" role="group" aria-label="Pick"><button type="button" aria-pressed="true">Bombs</button><button type="button" data-switch="dlgWorld" aria-pressed="false">Worlds</button></div>
+      <p class="pk-note">Classic Bomb is free. Tap a locked bomb to unlock it for 24 hours.</p></div>
     <div class="dlg-b"><div class="grid" id="charGrid"></div></div></dialog>
-  <dialog id="dlgWorld" aria-labelledby="dlgWorldH"><div class="dlg-h"><h2 id="dlgWorldH">Choose a world</h2>{close_btn()}</div>
+  <dialog id="dlgWorld" class="picker" aria-labelledby="dlgWorldH"><div class="dlg-h"><h2 id="dlgWorldH">Choose a world</h2>{close_btn()}</div>
+    <div class="pk-top"><div class="pk-tabs" role="group" aria-label="Pick"><button type="button" data-switch="dlgBomb" aria-pressed="false">Bombs</button><button type="button" aria-pressed="true">Worlds</button></div>
+      <p class="pk-note">Night is free. Tap a locked world to unlock it for 24 hours.</p></div>
     <div class="dlg-b"><div class="grid" id="worldGrid"></div></div></dialog>
   <dialog id="dlgUnlock" aria-labelledby="dlgUnlockH"><div class="dlg-h"><h2 id="dlgUnlockH">Unlock</h2>{close_btn()}</div>
     <div class="dlg-b unl"><div class="unl-prev" id="unlPrev" aria-hidden="true"></div>
