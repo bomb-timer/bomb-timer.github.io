@@ -1,0 +1,33 @@
+{
+ "note": "Pass and Play Games tools promoted on the bomb timer. Never list /tools/bomb-timer or /tools/timer here: they compete with this site.",
+ "tools": {
+  "score": {"path": "/tools/score-pad", "name": "Score pad", "line": "Keep score for every round", "icon": "trophy",
+            "hook": "Who got blown up? Mark it on the score pad."},
+  "team": {"path": "/tools/team-picker", "name": "Team picker", "line": "Split players into fair teams", "icon": "busts-in-silhouette",
+           "hook": "Mix it up: pick new teams for the next round."},
+  "wheel": {"path": "/tools/spin-the-wheel", "name": "Spin the wheel", "line": "Pick a name or a dare at random", "icon": "ferris-wheel",
+            "hook": "Who got blown up? Spin the wheel for their dare."},
+  "first": {"path": "/tools/who-goes-first", "name": "Who goes first", "line": "Fingers on the screen, one is picked", "icon": "index-pointing-up",
+            "hook": "Who starts with the bomb next round? Let fate pick."},
+  "charades": {"path": "/tools/charades-ideas", "name": "Charades ideas", "line": "Random words to act out", "icon": "performing-arts",
+               "hook": "The loser acts out the next charade."},
+  "potato": {"path": "/hot-potato", "name": "Hot Potato word game", "line": "Pass one phone, say a word, dodge the bomb", "icon": "potato",
+             "hook": "Liked that? Play the Hot Potato word game next."},
+  "bingo": {"path": "/tools/bingo-cards", "name": "Bingo cards", "line": "Print free bingo cards", "icon": "admission-tickets",
+            "hook": "Next up: a round of bingo."},
+  "dice": {"path": "/tools/dice-roller", "name": "Dice roller", "line": "Roll 1 to 10 dice online", "icon": "game-die",
+           "hook": "Roll the dice to pick the next player."}
+ },
+ "default": ["score", "team", "wheel", "charades"],
+ "pages": {
+  "hot-potato-timer": ["potato", "first", "score", "team"],
+  "quiz-timer": ["score", "team", "wheel", "charades"],
+  "minute-to-win-it-timer": ["score", "team", "wheel", "charades"],
+  "classroom-timer": ["wheel", "team", "score", "charades"],
+  "transition-timer": ["wheel", "team", "score", "charades"],
+  "cleanup-timer": ["wheel", "team", "score", "first"],
+  "christmas-timer": ["bingo", "charades", "score", "team"],
+  "halloween-timer": ["bingo", "charades", "score", "team"],
+  "dynamite-timer": ["charades", "score", "team", "first"]
+ }
+}

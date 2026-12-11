@@ -104,6 +104,20 @@ CSP_ADS = ("default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 
            "worker-src 'self' blob:; font-src 'self' data: https:; base-uri 'self'; form-action 'self' https:; object-src 'none'")
 CSP_STRICT = ("default-src 'self'; script-src 'self' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; "
               "connect-src 'self' https:; frame-src https:; font-src 'self' https:; base-uri 'self'; form-action 'self'; object-src 'none'")
+PNP_TOOLS = json.loads((ROOT / "src" / "pnp-tools.json").read_text(encoding="utf-8"))
+def tools_for(slug):
+    return PNP_TOOLS["pages"].get(slug, PNP_TOOLS["default"])
+def tool_url(key, placement=None):
+    u = PNP + PNP_TOOLS["tools"][key]["path"]
+    return u + f"?utm_source=bomb-timer&utm_medium=house&utm_campaign=tools&utm_content={placement}" if placement else u
+def tool_cards(keys, placement=None, cls="toolcards"):
+    out = []
+    for k in keys:
+        t = PNP_TOOLS["tools"][k]
+        out.append(f'<a class="tcard" href="{e(tool_url(k, placement))}" target="_blank" rel="noopener"><img src="/assets/props/{t["icon"]}.svg" alt="" width="44" height="44" loading="lazy">'
+                   f'<span><b>{e(t["name"])}</b><small>{e(t["line"])}</small></span></a>')
+    return f'<div class="{cls}">' + "".join(out) + "</div>"
+
 ADS_OFF = {"privacy", "terms", "contact", "404"}  # pages without ad slots
 
 
@@ -170,10 +184,12 @@ def app_html(h1, world, bomb):
         <button type="button" class="btn" data-share="copy">{svg("link")}Copy link</button>
         <button type="button" class="btn" data-share="wa">{svg("chat")}WhatsApp</button>
       </div>
+      <div class="end-next" id="endNext" hidden></div>
     </div>
     <noscript><p class="bubble">Turn on JavaScript to run the timer.</p></noscript>
   </div>
   <div class="controls">
+    <aside class="promo" id="promo" hidden aria-label="Game night tip"></aside>
     <div class="modes" role="group" aria-label="Timer mode">
       <button type="button" id="mTimer" aria-pressed="true">Timer</button>
       <button type="button" id="mHidden" aria-pressed="false">Hidden fuse</button>
@@ -187,7 +203,7 @@ def app_html(h1, world, bomb):
       <button type="button" class="key" id="plus" aria-label="Plus 30 seconds"><b>+30</b><span class="lbl">s</span></button>
       <button type="button" class="key" id="more" aria-label="Settings">{svg("more")}<span class="lbl">Settings</span></button>
     </div>
-    <a class="below" href="#about-timer">How it works{svg("down")}</a>
+    <div class="belowrow"><a class="below" href="#about-timer">How it works{svg("down")}</a><a class="pairpill" id="pairPill" target="_blank" rel="noopener" hidden></a></div>
   </div>
   <p class="uihint" id="uiHint" aria-hidden="true"></p>
   <p class="sr" id="live" aria-live="polite"></p>
@@ -201,6 +217,7 @@ def app_html(h1, world, bomb):
     <div class="dlg-b unl"><div class="unl-prev" id="unlPrev" aria-hidden="true"></div>
       <p class="unl-s" id="unlSub"></p>
       <a class="btn primary unl-go" id="unlGo" href="{SMARTLINK}" target="_blank" rel="sponsored noopener">{svg("unlock")}Watch ad to unlock</a>
+      <a class="btn unl-alt" id="unlAlt" target="_blank" rel="noopener">Or unlock free: try a Pass and Play tool</a>
       <p class="unl-wait" id="unlWait" role="status" hidden>Unlocking in 5…</p>
       <p class="unl-note">Classic Bomb is always free. Unlocks are saved on this device for 24 hours.</p>
       <div class="ad" id="adUnlock" data-ad="rect" data-manual></div>
@@ -228,6 +245,7 @@ def app_html(h1, world, bomb):
       <div class="setrow" id="rowAuto"><span>Full screen on start</span><button type="button" class="sw" role="switch" id="swAuto" aria-checked="false" aria-label="Full screen on start"></button></div>
       <div class="setrow"><span>Motion<small>Off: no shaking, still backgrounds, no flying pieces</small></span><button type="button" class="sw" role="switch" id="swMotion" aria-checked="true" aria-label="Motion"></button></div>
       <div class="setrow"><span>Hide buttons while running<small>They come back when you move the mouse, tap or press a key</small></span><button type="button" class="sw" role="switch" id="swHide" aria-checked="true" aria-label="Hide buttons while running"></button></div>
+      <div class="setrow"><span>Game night tips<small>A small card with a free Pass and Play tool while long timers run</small></span><button type="button" class="sw" role="switch" id="swTips" aria-checked="true" aria-label="Game night tips"></button></div>
       <div class="setrow"><span>Lite mode<small>Fewer pieces for older devices</small></span><div class="seg" id="segLite" role="group" aria-label="Lite mode"><button type="button" data-v="auto">Auto</button><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div></div>
       <div class="setrow"><span>Add to home screen<small id="installTip">On iPhone: Share, then Add to Home Screen. Works offline after the first visit.</small></span><button type="button" class="btn" id="installBtn" hidden>Install</button></div>
       <p class="keys"><kbd>Space</kbd> start / pause · <kbd>R</kbd> reset · <kbd>F</kbd> full screen · <kbd>Esc</kbd> close</p>
@@ -235,7 +253,8 @@ def app_html(h1, world, bomb):
   <dialog id="dlgMenu" aria-labelledby="dlgMenuH"><div class="dlg-h"><h2 id="dlgMenuH">Menu</h2>{close_btn()}</div>
     <div class="dlg-b"><ul class="menu-links">
       <li><a href="/">Bomb timer home</a></li><li><a href="/#lengths">All timer lengths</a></li><li><a href="/hot-potato-timer/">Hot potato timer</a></li>
-      <li><a href="/classroom-timer/">Classroom timer</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/about/">About</a></li></ul></div></dialog>
+      <li><a href="/classroom-timer/">Classroom timer</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/about/">About</a></li></ul>
+    <h3 class="menu-h">Free game-night tools</h3>{tool_cards(PNP_TOOLS["default"], "menu", "toolcards mini")}</div></dialog>
 </section>"""
 
 
@@ -355,6 +374,7 @@ def page_html(p, css, vers):
             data += ' data-force="1"'
         if cfg.get("keep"):
             data += ' data-keep-time="1"'
+        data += f' data-tools="{",".join(tools_for(slug))}"'
 
     ads_on = (slug or "home") not in ADS_OFF
     sec_list = [f'<h2>{e(s["h2"])}</h2>\n{s["html"]}\n' for s in p.get("sections", [])]
@@ -367,6 +387,9 @@ def page_html(p, css, vers):
         faqs = f'<section class="faq"><h2>{e(faq_title)}</h2>' + "".join(f'<h3>{e(f["q"])}</h3><p>{e(f["a"])}</p>' for f in p["faqs"]) + "</section>"
     lengths = f'<h2 id="lengths">Bomb timer lengths</h2><p>Every length opens with the timer already set. You can still pick any time from 5 seconds to an hour.</p>{length_grid(slug)}' if is_tool else ""
     acts = f'<h2>Timers for activities</h2>{activity_grid(slug)}' if is_tool or slug == "faq" else ""
+    if is_tool or slug == "faq":
+        acts += ('<h2>Free game-night tools</h2><p>The bomb timer pairs well with these free tools from '
+                 f'<a href="{PNP}/tools">Pass and Play Games</a>. Each opens in a new tab, so your timer keeps its place.</p>' + tool_cards(tools_for(slug)))
     d = datetime.date.fromisoformat(p["_lastmod"])
     nice = d.strftime("%#d %B %Y") if sys.platform == "win32" else d.strftime("%-d %B %Y")
     byline = f'<p class="byline">Updated <time datetime="{p["_lastmod"]}">{nice}</time></p>'
@@ -389,6 +412,8 @@ def page_html(p, css, vers):
         bomb = cfg.get("bomb", "classic")
         world = cfg.get("world") or CHAR_HOME.get(bomb, "night")
         scripts = "\n".join(f'<script src="/assets/{n}?v={vers[n]}" defer></script>' for n in SCRIPTS)
+        pt = {k: dict(url=PNP + v["path"], name=v["name"], line=v["line"], icon=v["icon"], hook=v["hook"]) for k, v in PNP_TOOLS["tools"].items()}
+        scripts = '<script type="application/json" id="pnpTools">' + json.dumps(pt, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" + scripts
         body = f"""<a class="skip" href="#about-timer">Skip to content</a>
 <main id="main">
 {app_html(p["h1"], world, bomb)}
@@ -432,7 +457,8 @@ def page_404(css):
 <main id="main"><div class="content"><article class="text"><h1>Page not found</h1>
 <p class="lede">That address doesn't exist. Try one of these instead.</p>
 <p><a href="/">Bomb timer home</a> · <a href="/5-minute-bomb-timer/">5 minute bomb timer</a> · <a href="/hot-potato-timer/">Hot potato timer</a> · <a href="/faq/">FAQ</a></p>
-{length_grid("")}</article></div></main>
+{length_grid("")}
+<h2>Free game-night tools</h2>{tool_cards(PNP_TOOLS["default"], "404")}</article></div></main>
 {footer()}
 </body>
 </html>

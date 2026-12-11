@@ -3,9 +3,10 @@
 // Every page is a real file:// HTML file in this folder (a data: page cannot load local files).
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import zlib from 'node:zlib';
 import os from 'node:os';
-const REPO = path.resolve(path.dirname(new URL(import.meta.url).pathname).replace(/^\/([a-z]:)/i, '$1'), '..');
+const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ART = fs.mkdtempSync(path.join(os.tmpdir(), 'bt-art-'));  // temp pages and gallery renders
 const only = process.argv[2] || 'all';
 const fileUrl = p => 'file:///' + p.replace(/\\/g, '/').split('/').map((s, i) => i === 0 ? s : encodeURIComponent(s)).join('/');

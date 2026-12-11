@@ -14,7 +14,7 @@
 
   var S = {
     mode: cfg.mode === 'hidden' ? 'hidden' : 'timer', chosen: clampInt(+cfg.t, 30), min: 20, max: 60,
-    bomb: A.CHARS[cfg.bomb] ? cfg.bomb : 'classic', world: null, sound: 'loud', motion: !reduce, lite: 'auto', autoFs: false, autoHide: true,
+    bomb: A.CHARS[cfg.bomb] ? cfg.bomb : 'classic', world: null, sound: 'loud', motion: !reduce, lite: 'auto', autoFs: false, autoHide: true, tips: true,
     phase: 'idle', booming: false, total: 0, endAt: 0, left: 0, lastTick: -1, lastSec: -1, heat: null
   };
   if (cfg.min && cfg.max) { S.min = +cfg.min; S.max = +cfg.max; }
@@ -51,6 +51,7 @@
       if (d.lite === 'auto' || d.lite === 'on' || d.lite === 'off') S.lite = d.lite;
       S.autoFs = !!d.autoFs;
       if (typeof d.autoHide === 'boolean') S.autoHide = d.autoHide;
+      if (typeof d.tips === 'boolean') S.tips = d.tips;
       if (!cfg.force) { if (A.CHARS[d.bomb]) S.bomb = d.bomb; if (A.WORLDS[d.world]) S.world = d.world; }
     }
     if (cfg.force && A.WORLDS[cfg.world]) S.world = cfg.world;
@@ -68,7 +69,7 @@
     if (!S.world || !isOpen('w', S.world)) S.world = isOpen('w', A.CHARS[S.bomb].home) ? A.CHARS[S.bomb].home : 'night';
   })();
   function save() {
-    try { localStorage.setItem(LS, JSON.stringify({ mode: S.mode, t: S.chosen, min: S.min, max: S.max, sound: S.sound, motion: S.motion, lite: S.lite, autoFs: S.autoFs, autoHide: S.autoHide, bomb: S.bomb, world: S.world })); } catch (e) { }
+    try { localStorage.setItem(LS, JSON.stringify({ mode: S.mode, t: S.chosen, min: S.min, max: S.max, sound: S.sound, motion: S.motion, lite: S.lite, autoFs: S.autoFs, autoHide: S.autoHide, tips: S.tips, bomb: S.bomb, world: S.world })); } catch (e) { }
   }
   function liteOn() {
     if (S.lite === 'on') return true; if (S.lite === 'off') return false;
@@ -210,7 +211,7 @@
     S.left = S.total; S.endAt = Date.now() + S.total; S.phase = 'running'; S.lastTick = -1; S.lastSec = -1; S.heat = null;
     wake(true); if (S.autoFs && fsOK && !fsEl()) enterFs();
     sizzleOn(S.sound !== 'off');
-    say('Timer started'); render(); fx('onStart', fromDone); loop();
+    promoShownRun = false; say('Timer started'); render(); fx('onStart', fromDone); loop();
   }
   function pause() { S.left = remaining(); S.phase = 'paused'; wake(false); sizzleOn(false); say('Paused'); render(); fx('onPause'); }
   function resume() { audioInit(); S.endAt = Date.now() + S.left; S.phase = 'running'; wake(true); sizzleOn(S.sound !== 'off'); say('Resumed'); render(); fx('onResume'); loop(); }
@@ -226,12 +227,12 @@
     $('endSub').textContent = (S.mode === 'hidden' ? 'The fuse was ' : 'That was ') + fmt(S.total / 1000) + '.';
     say("Time's up");
     var c = A.CHARS[S.bomb];
-    if (late) { S.booming = false; render(); fx('boom', { late: true }); $('end').hidden = false; return; }
+    if (late) { S.booming = false; render(); fx('boom', { late: true }); $('end').hidden = false; fillEndNext(); return; }
     S.booming = true; stage.classList.add('booming'); boomSound();
     if (navigator.vibrate) { try { navigator.vibrate([200, 80, 300]); } catch (e) { } }
     render();
     fx('boom', { late: false, colors: c.colors, debris: c.debris || ['rect', 'circle'] });
-    boomTimer = setTimeout(function () { S.booming = false; stage.classList.remove('booming'); $('end').hidden = false; render(); $('again').focus({ preventScroll: true }); }, 2200);
+    boomTimer = setTimeout(function () { S.booming = false; stage.classList.remove('booming'); $('end').hidden = false; fillEndNext(); render(); $('again').focus({ preventScroll: true }); }, 2200);
   }
   function adjust(delta) {
     if (S.mode === 'hidden' || S.phase === 'done') return;
@@ -393,12 +394,13 @@
     var r = $('unlPrev').querySelector('.readout'); if (r) r.textContent = fmt(S.chosen);
     $('unlSub').textContent = 'Watch a short ad from our sponsor. It opens in a new tab, and ' + item.name + (isB ? ' and its world unlock' : ' unlocks') + ' on this device for 24 hours.';
     clearInterval(unlT); $('unlGo').hidden = false; $('unlWait').hidden = true;
+    var alt = pickTool(); if (alt) { $('unlAlt').href = toolHref(alt, 'unlock'); $('unlAlt').textContent = 'Or unlock free: try the ' + TOOLS[alt].name; $('unlAlt').hidden = false; } else $('unlAlt').hidden = true;
     openDlg('dlgUnlock'); adSlot('adUnlock');
   }
-  $('unlGo').addEventListener('click', function () {
+  function startUnlock() {
     if (!pend) return;
     var p = pend, t0 = Date.now(); pend = null;
-    $('unlGo').hidden = true; $('unlWait').hidden = false; $('unlWait').textContent = 'Unlocking in 5…';
+    $('unlGo').hidden = true; $('unlAlt').hidden = true; $('unlWait').hidden = false; $('unlWait').textContent = 'Unlocking in 5…';
     clearInterval(unlT);
     unlT = setInterval(function () {
       var left = Math.ceil((5000 - (Date.now() - t0)) / 1000);
@@ -409,7 +411,9 @@
       closeDialogs(); markGallery();
       toast((p.kind === 'b' ? A.CHARS[p.id].name : A.WORLDS[p.id].name) + ' unlocked for 24 hours');
     }, 250);
-  });
+  }
+  $('unlGo').addEventListener('click', startUnlock);
+  $('unlAlt').addEventListener('click', startUnlock);
   /* lock badges on the home page gallery */
   function markGallery() {
     each('[data-pick-bomb],[data-pick-world]', function (b) {
@@ -426,7 +430,7 @@
 
   function setSwitch(el, on) { el.setAttribute('aria-checked', on ? 'true' : 'false'); }
   function renderSettings() {
-    setSwitch($('swFs'), !!fsEl()); setSwitch($('swAuto'), S.autoFs); setSwitch($('swMotion'), S.motion); setSwitch($('swHide'), S.autoHide);
+    setSwitch($('swFs'), !!fsEl()); setSwitch($('swAuto'), S.autoFs); setSwitch($('swMotion'), S.motion); setSwitch($('swHide'), S.autoHide); setSwitch($('swTips'), S.tips);
     $('rowFs').hidden = !fsOK; $('rowAuto').hidden = !fsOK;
     each('#segLite button', function (b) { b.setAttribute('aria-pressed', b.dataset.v === S.lite ? 'true' : 'false'); });
     $('nativeShare').hidden = !navigator.share;
@@ -434,6 +438,7 @@
   $('swFs').addEventListener('click', function () { closeDialogs(); toggleFs(); });
   $('swAuto').addEventListener('click', function () { S.autoFs = !S.autoFs; save(); renderSettings(); });
   $('swHide').addEventListener('click', function () { S.autoHide = !S.autoHide; save(); renderSettings(); render(); });
+  $('swTips').addEventListener('click', function () { S.tips = !S.tips; save(); renderSettings(); if (!S.tips) promoHide(); });
   $('swMotion').addEventListener('click', function () { S.motion = !S.motion; save(); applyMotion(); renderSettings(); });
   each('#segLite button', function (b) { b.addEventListener('click', function () { S.lite = b.dataset.v; save(); applyMotion(); renderSettings(); }); });
 
@@ -556,6 +561,56 @@
   scene.addEventListener('click', function (e) { if (uiSwallow) { uiSwallow = false; e.stopPropagation(); e.preventDefault(); } }, true);
   document.addEventListener('keydown', function () { if (running()) uiShow(); }, true);
   scene.addEventListener('focusin', function () { if (running()) uiShow(); });
+
+  /* ---------- Pass and Play Games tools: end-screen cards, pill, running card with QR ----------
+     Own promotions only. Links open in a new tab so the timer keeps its place. Nothing covers the bomb,
+     nothing shows in the last 15 seconds, and hidden-fuse rounds get no running card (its timing would hint at the secret length). */
+  var TOOLS = {}; try { TOOLS = JSON.parse($('pnpTools').textContent); } catch (e) { }
+  var PAGE_TOOLS = (cfg.tools || '').split(',').filter(function (k) { return TOOLS[k]; });
+  var tRot = Math.floor(Math.random() * 4), promo = $('promo'), promoT = 0, promoShownRun = false, wide = window.matchMedia && matchMedia('(min-width: 700px)');
+  function pickTool() { if (!PAGE_TOOLS.length) return null; var k = PAGE_TOOLS[tRot % PAGE_TOOLS.length]; tRot++; return k; }
+  function toolHref(k, where) { return TOOLS[k].url + '?utm_source=bomb-timer&utm_medium=house&utm_campaign=tools&utm_content=' + where; }
+  function card(k, where) {
+    var t = TOOLS[k];
+    return '<a class="tcard" href="' + toolHref(k, where) + '" target="_blank" rel="noopener"><img src="/assets/props/' + t.icon + '.svg" alt="" width="40" height="40">' +
+      '<span><b>' + t.name + '</b><small>' + t.line + '</small></span></a>';
+  }
+  function fillEndNext() {
+    var el = $('endNext'); if (!el || !PAGE_TOOLS.length) return;
+    var a = pickTool(), b = pickTool(); if (b === a) b = pickTool();
+    el.innerHTML = '<p class="end-hook">' + TOOLS[a].hook + '</p><div class="toolcards mini">' + card(a, 'end') + (b && b !== a ? card(b, 'end') : '') + '</div>';
+    el.hidden = false;
+  }
+  (function pill() {
+    var el = $('pairPill'), k = PAGE_TOOLS[0]; if (!el || !k) return;
+    el.href = toolHref(k, 'pill');
+    el.innerHTML = '<img src="/assets/props/' + TOOLS[k].icon + '.svg" alt="" width="20" height="20"><span>Pair it with the free <b>' + TOOLS[k].name + '</b></span>';
+    el.hidden = false;
+  })();
+  function promoHide() { clearTimeout(promoT); if (promo) { promo.classList.remove('on'); promo.hidden = true; } }
+  function promoShow() {
+    var k = pickTool(); if (!k || !promo) return;
+    var t = TOOLS[k], qr = wide && wide.matches;
+    promo.innerHTML = '<a class="promo-a" href="' + toolHref(k, 'running') + '" target="_blank" rel="noopener"><img class="promo-ic" src="/assets/props/' + t.icon + '.svg" alt="" width="40" height="40">' +
+      '<span class="promo-t"><small>Game night tip</small><b>' + t.name + '</b><span>' + t.line + (qr ? ' · scan or click' : ' · tap to open') + '</span></span>' +
+      (qr ? '<img class="promo-qr" src="/assets/qr/' + k + '.svg" alt="QR code for the ' + t.name + '" width="76" height="76">' : '') + '</a>' +
+      '<button type="button" class="promo-x" aria-label="Close tip">' + '\u00d7' + '</button>';
+    promo.querySelector('.promo-x').addEventListener('click', promoHide);
+    promo.hidden = false; requestAnimationFrame(function () { promo.classList.add('on'); });
+    try { sessionStorage.setItem('bt.promoAt', String(Date.now())); } catch (e) { }
+    clearTimeout(promoT); promoT = setTimeout(promoHide, 9000);
+  }
+  setInterval(function () {
+    if (!promo) return;
+    if (S.phase !== 'running') { if (!promo.hidden) promoHide(); if (S.phase === 'idle') promoShownRun = false; return; }
+    var left = remaining();
+    if (!promo.hidden && left < 15000) { promoHide(); return; }
+    if (promoShownRun || !S.tips || S.mode === 'hidden' || S.total < 60000 || left < 20000) return;
+    if ((S.total - left) / S.total < 0.35) return;
+    var last = 0; try { last = +sessionStorage.getItem('bt.promoAt') || 0; } catch (e) { }
+    if (Date.now() - last < 180000) { promoShownRun = true; return; }
+    promoShownRun = true; promoShow();
+  }, 1000);
 
   /* ---------- boot ---------- */
   fx('init', { scene: scene, stage: stage, charEl: bombBtn, worldEl: worldEl, canvas: $('fx'), getState: function () { return { phase: S.phase, mode: S.mode }; } });

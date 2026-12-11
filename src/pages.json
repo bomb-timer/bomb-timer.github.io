@@ -32,7 +32,7 @@
    },
    {
     "h2": "Where can I use a bomb countdown timer?",
-    "html": "<p>A bomb countdown timer works anywhere people need to see time running out: classrooms, parties, kitchens, gyms and meetings. These pages come set up for common jobs.</p><ul><li><strong>Classroom:</strong> put the <a href=\"/classroom-timer/\">classroom timer</a> on the smartboard during independent work, or use the <a href=\"/transition-timer/\">transition timer</a> when the class changes activities.</li><li><strong>Tidy-ups:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns putting toys away into a race against the fuse.</li><li><strong>Quizzes:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives every question a clear answer window.</li><li><strong>Parties:</strong> run one-minute challenges with the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>, or pair it with <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</li><li><strong>Holidays:</strong> the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> load seasonal bombs and backgrounds.</li><li><strong>Trivia and game shows:</strong> give each team 30 seconds per answer, or use hidden fuse so nobody knows when the round ends.</li><li><strong>Escape rooms:</strong> run a 30 or 60 minute bomb on a TV as the room's “defuse it in time” clock.</li><li><strong>Board and card games:</strong> a 1 minute bomb keeps slow turns moving in word, drawing and party games.</li><li><strong>Live streams:</strong> add the page as a browser source in OBS for on-stream challenges and giveaways.</li></ul>"
+    "html": "<p>A bomb countdown timer works anywhere people need to see time running out: classrooms, parties, kitchens, gyms and meetings. These pages come set up for common jobs.</p><ul><li><strong>Classroom:</strong> put the <a href=\"/classroom-timer/\">classroom timer</a> on the smartboard during independent work, or use the <a href=\"/transition-timer/\">transition timer</a> when the class changes activities.</li><li><strong>Tidy-ups:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns putting toys away into a race against the fuse.</li><li><strong>Quizzes:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives every question a clear answer window.</li><li><strong>Parties:</strong> run one-minute challenges with the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>, or pair it with <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</li><li><strong>Holidays:</strong> the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> load seasonal bombs and backgrounds.</li><li><strong>Trivia and game shows:</strong> give each team 30 seconds per answer, or use hidden fuse so nobody knows when the round ends.</li><li><strong>Escape rooms:</strong> run a 30 or 60 minute bomb on a TV as the room's “defuse it in time” clock.</li><li><strong>Board and card games:</strong> a 1 minute bomb keeps slow turns moving in word, drawing and party games.</li><li><strong>Live streams:</strong> add the page as a browser source in OBS for on-stream challenges and giveaways.</li></ul><p>For game nights, pair the timer with free tools from Pass and Play Games: the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>, the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a>, <a href=\"https://passandplaygames.com/tools/spin-the-wheel\">spin the wheel</a> and <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a>.</p>"
    },
    {
     "h2": "What settings does the bomb timer with sound have?",
@@ -787,7 +787,7 @@
   "sections": [
    {
     "h2": "What is a hot potato timer?",
-    "html": "<p>A hot potato timer is a countdown that ends at a random moment nobody can see. Whoever is holding the device when it blows loses the round.</p><p>This page opens in hidden fuse mode with the Hot Potato character in the Kitchen world. The timer picks a random time inside the range you choose and shows ??:?? instead of the digits. In this mode the ticking stays at one steady speed, so players cannot listen for the end. Press <strong>Run again</strong> after each bang and the random timer picks a new time, so no two rounds feel the same.</p>"
+    "html": "<p>A hot potato timer is a countdown that ends at a random moment nobody can see. Whoever is holding the device when it blows loses the round.</p><p>This page opens in hidden fuse mode with the Hot Potato character in the Kitchen world. The timer picks a random time inside the range you choose and shows ??:?? instead of the digits. In this mode the ticking stays at one steady speed, so players cannot listen for the end. Press <strong>Run again</strong> after each bang and the random timer picks a new time, so no two rounds feel the same.</p><p>Use <a href=\"https://passandplaygames.com/tools/who-goes-first\">who goes first</a> to choose the player who starts with the bomb, and keep track of who got blown up on the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>.</p>"
    },
    {
     "h2": "How to play pass the bomb",
@@ -834,7 +834,7 @@
   "sections": [
    {
     "h2": "What is the dynamite timer?",
-    "html": "<p>The dynamite timer is the bomb timer with the Dynamite character, a bundle of TNT sticks, set in the Desert Canyon world. It loads one minute, and you can change the time before you press Start.</p><p>The fuse sparks and shortens as the seconds drop. The display moves from green to amber to red, and the face on the dynamite stays calm, gets nervous after halfway, then panics in the last ten seconds. At zero the TNT goes off with a cartoon explosion, flying particles and a \"BOOM! Time's up\" screen. All of it is drawn in a cartoon style, so it suits kids' games as well as adult game nights.</p>"
+    "html": "<p>The dynamite timer is the bomb timer with the Dynamite character, a bundle of TNT sticks, set in the Desert Canyon world. It loads one minute, and you can change the time before you press Start.</p><p>The fuse sparks and shortens as the seconds drop. The display moves from green to amber to red, and the face on the dynamite stays calm, gets nervous after halfway, then panics in the last ten seconds. At zero the TNT goes off with a cartoon explosion, flying particles and a \"BOOM! Time's up\" screen. All of it is drawn in a cartoon style, so it suits kids' games as well as adult game nights.</p><p>Act out a word from the <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a> list before the dynamite blows, and keep points on the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>.</p>"
    },
    {
     "h2": "When to use a TNT countdown timer",
@@ -877,7 +877,7 @@
   "sections": [
    {
     "h2": "What makes a good visual timer for classroom use?",
-    "html": "<p>A good visual timer for classroom use can be read from the back row without anyone reading digits. This one shows time three ways: a fuse that shortens, a display that moves from green to amber to red, and a face that changes from calm to nervous to panicked.</p><p>The page loads the Classic Bomb in the Classroom world with 5:00 on the clock. Students who are still learning to read a clock can follow the fuse and the colors. Older students get the exact digits. The browser tab title also shows the time left, which helps when you switch to slides in another tab.</p>"
+    "html": "<p>A good visual timer for classroom use can be read from the back row without anyone reading digits. This one shows time three ways: a fuse that shortens, a display that moves from green to amber to red, and a face that changes from calm to nervous to panicked.</p><p>The page loads the Classic Bomb in the Classroom world with 5:00 on the clock. Students who are still learning to read a clock can follow the fuse and the colors. Older students get the exact digits. The browser tab title also shows the time left, which helps when you switch to slides in another tab.</p><p>Need a volunteer? <a href=\"https://passandplaygames.com/tools/spin-the-wheel\">Spin the wheel</a> picks a student at random, and the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a> makes fair groups before the timer starts.</p>"
    },
    {
     "h2": "How to set up the timer on a smartboard",
@@ -924,7 +924,7 @@
   "sections": [
    {
     "h2": "How does a clean up timer help kids tidy?",
-    "html": "<p>A clean up timer gives tidying a clear end, and it turns a chore into a race. Kids work faster when they can see the fuse burning and know the job stops at the bang.</p><p>This page loads 5:00 in the Classroom world. The fuse shortens, the display moves from green to amber to red, and the bomb looks nervous once half the time is gone. In the last ten seconds it shakes and the ticking speeds up, which usually sparks a final rush to grab the last few toys. A loud, silly ending also gives kids something to look forward to, which makes the routine easier to repeat the next day.</p>"
+    "html": "<p>A clean up timer gives tidying a clear end, and it turns a chore into a race. Kids work faster when they can see the fuse burning and know the job stops at the bang.</p><p>This page loads 5:00 in the Classroom world. The fuse shortens, the display moves from green to amber to red, and the bomb looks nervous once half the time is gone. In the last ten seconds it shakes and the ticking speeds up, which usually sparks a final rush to grab the last few toys. A loud, silly ending also gives kids something to look forward to, which makes the routine easier to repeat the next day.</p><p>Use <a href=\"https://passandplaygames.com/tools/spin-the-wheel\">spin the wheel</a> to hand out jobs, such as books, blocks or bins, before you light the fuse.</p>"
    },
    {
     "h2": "How to run a beat-the-bomb tidy up",
@@ -971,7 +971,7 @@
   "sections": [
    {
     "h2": "What is a quiz timer for?",
-    "html": "<p>A quiz timer limits how long players have to answer, which keeps rounds fair and moving. Everyone gets the same window, and nobody has to watch a stopwatch.</p><p>This page loads 0:30, a common length for a written trivia answer. Use it for trivia nights, class review games, family quizzes at the dinner table, or a question game on a long car ride. The fuse, the color of the display and the bomb's face all show how much time is left, so teams can keep their eyes on the answer sheet. The bang also ends each round clearly, so nobody can argue about whether time was up.</p>"
+    "html": "<p>A quiz timer limits how long players have to answer, which keeps rounds fair and moving. Everyone gets the same window, and nobody has to watch a stopwatch.</p><p>This page loads 0:30, a common length for a written trivia answer. Use it for trivia nights, class review games, family quizzes at the dinner table, or a question game on a long car ride. The fuse, the color of the display and the bomb's face all show how much time is left, so teams can keep their eyes on the answer sheet. The bang also ends each round clearly, so nobody can argue about whether time was up.</p><p>Keep running totals on the free <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>, and split the room into even sides with the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a>.</p>"
    },
    {
     "h2": "How to run a quiz round with the timer",
@@ -1018,7 +1018,7 @@
   "sections": [
    {
     "h2": "What is a transition timer?",
-    "html": "<p>A transition timer counts down the short gap between one activity and the next, so everyone knows exactly when the change happens. This one loads 2:00 and shows the time as a cartoon bomb with a fuse that burns shorter every second.</p><p>Transitions are the moments when a class or a family is most likely to drift. Books are half packed, someone is still drawing, and nobody is sure how long they have. A visible countdown answers that question for everyone at once. Common classroom transition timer uses include:</p><ul><li>Moving from the carpet back to desks</li><li>Packing up before lunch, recess or home time</li><li>Switching between learning stations</li><li>Putting away one set of materials and getting out the next</li></ul>"
+    "html": "<p>A transition timer counts down the short gap between one activity and the next, so everyone knows exactly when the change happens. This one loads 2:00 and shows the time as a cartoon bomb with a fuse that burns shorter every second.</p><p>Transitions are the moments when a class or a family is most likely to drift. Books are half packed, someone is still drawing, and nobody is sure how long they have. A visible countdown answers that question for everyone at once. Common classroom transition timer uses include:</p><ul><li>Moving from the carpet back to desks</li><li>Packing up before lunch, recess or home time</li><li>Switching between learning stations</li><li>Putting away one set of materials and getting out the next</li></ul><p>For group changes, let the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a> build the new groups, then start the transition bomb.</p>"
    },
    {
     "h2": "How to run a classroom transition timer",
@@ -1065,7 +1065,7 @@
   "sections": [
    {
     "h2": "What is a minute to win it timer?",
-    "html": "<p>A minute to win it timer gives each player exactly 60 seconds to finish a silly challenge using everyday household items. This page loads 1:00 in the Party world, so you can press Start the moment a player is ready.</p><p>The burning fuse works well for an audience. Everyone watching can see the time slip away, and the ticking speeds up at thirty seconds and again in the last ten. When the bomb blows, the round is over, and the BOOM settles any argument about whether the cup tower was finished in time.</p>"
+    "html": "<p>A minute to win it timer gives each player exactly 60 seconds to finish a silly challenge using everyday household items. This page loads 1:00 in the Party world, so you can press Start the moment a player is ready.</p><p>The burning fuse works well for an audience. Everyone watching can see the time slip away, and the ticking speeds up at thirty seconds and again in the last ten. When the bomb blows, the round is over, and the BOOM settles any argument about whether the cup tower was finished in time.</p><p>Track who wins each challenge on the free <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>, and use the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a> when you play in teams.</p>"
    },
    {
     "h2": "Minute to win it game ideas",
@@ -1112,7 +1112,7 @@
   "sections": [
    {
     "h2": "What is the Halloween timer?",
-    "html": "<p>The Halloween timer is the regular bomb timer dressed for October, with the Pumpkin bomb in the Haunted House world and five minutes on the fuse. Everything else works the same, including custom times, hidden fuse and sound settings.</p><p>The pumpkin has a face that reacts as time runs down. It stays calm at first, gets nervous after halfway and panics in the last ten seconds. The display goes from green to amber to red, and the explosion comes with sound and flying particles. That makes it a fun spooky timer for parties, classrooms and haunted-house games at home.</p>"
+    "html": "<p>The Halloween timer is the regular bomb timer dressed for October, with the Pumpkin bomb in the Haunted House world and five minutes on the fuse. Everything else works the same, including custom times, hidden fuse and sound settings.</p><p>The pumpkin has a face that reacts as time runs down. It stays calm at first, gets nervous after halfway and panics in the last ten seconds. The display goes from green to amber to red, and the explosion comes with sound and flying particles. That makes it a fun spooky timer for parties, classrooms and haunted-house games at home.</p><p>Add printable <a href=\"https://passandplaygames.com/tools/bingo-cards\">bingo cards</a> or spooky <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a> to your Halloween party.</p>"
    },
    {
     "h2": "Halloween party games to play with a timer",
@@ -1159,7 +1159,7 @@
   "sections": [
    {
     "h2": "What does the Christmas timer count down?",
-    "html": "<p>The Christmas timer counts down minutes and seconds, from 5 seconds up to 60 minutes. It does not count the days until December 25. It loads five minutes with the Ornament bomb, a round Christmas bauble, in the Snowy Village world.</p><p>Think of it as a holiday timer for the games and jobs that fill the season. The ornament's face starts calm, turns nervous after halfway and panics in the last ten seconds. The fuse burns down, the ticking speeds up, and the bauble finishes with a festive bang.</p>"
+    "html": "<p>The Christmas timer counts down minutes and seconds, from 5 seconds up to 60 minutes. It does not count the days until December 25. It loads five minutes with the Ornament bomb, a round Christmas bauble, in the Snowy Village world.</p><p>Think of it as a holiday timer for the games and jobs that fill the season. The ornament's face starts calm, turns nervous after halfway and panics in the last ten seconds. The fuse burns down, the ticking speeds up, and the bauble finishes with a festive bang.</p><p>Mix in a round of festive <a href=\"https://passandplaygames.com/tools/bingo-cards\">bingo cards</a> or Christmas <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a> between bomb rounds.</p>"
    },
    {
     "h2": "Holiday timer ideas for family and friends",
