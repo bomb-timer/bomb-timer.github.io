@@ -42,6 +42,16 @@ ACTIVITIES = [
     ("minute-to-win-it-timer", "Minute to Win It", dict(t=60, bomb="cherry", world="party", force=1)),
     ("halloween-timer", "Halloween", dict(t=300, bomb="pumpkin", world="haunted", force=1)),
     ("christmas-timer", "Christmas", dict(t=300, bomb="ornament", world="snowy", force=1)),
+    ("new-years-countdown-timer", "New Year countdown", dict(t=60, bomb="cherry", world="party", force=1, midnight=1)),
+    ("game-timer", "Game", dict(t=60, bomb="robo", world="space", force=1)),
+    ("party-timer", "Party", dict(t=60, bomb="beach", world="party", force=1)),
+    ("summer-timer", "Summer", dict(t=300, bomb="beach", world="beach", force=1)),
+    ("winter-timer", "Winter", dict(t=300, bomb="classic", world="snowy", force=1)),
+    ("kitchen-timer", "Kitchen", dict(t=600, bomb="potato", world="kitchen", force=1)),
+    ("egg-timer", "Egg", dict(t=360, bomb="classic", world="kitchen", force=1)),
+    ("time-bomb-timer", "Time bomb", dict(t=600, bomb="classic", world="night", force=1)),
+    ("toothbrush-timer", "Toothbrush", dict(t=120, bomb="robo", world="space", force=1)),
+    ("workout-timer", "Workout", dict(t=60, bomb="dynamite", world="canyon", force=1)),
 ]
 INFO = {"faq": "FAQ", "about": "About", "contact": "Contact", "privacy": "Privacy", "terms": "Terms"}
 
@@ -372,6 +382,8 @@ def page_html(p, css, vers):
         data = " ".join(f'data-{k}="{v}"' for k, v in attrs.items() if v != "")
         if cfg.get("force"):
             data += ' data-force="1"'
+        if cfg.get("midnight"):
+            data += ' data-midnight="1"'
         if cfg.get("keep"):
             data += ' data-keep-time="1"'
         data += f' data-tools="{",".join(tools_for(slug))}"'
@@ -386,7 +398,7 @@ def page_html(p, css, vers):
     if p.get("faqs"):
         faqs = f'<section class="faq"><h2>{e(faq_title)}</h2>' + "".join(f'<h3>{e(f["q"])}</h3><p>{e(f["a"])}</p>' for f in p["faqs"]) + "</section>"
     lengths = f'<h2 id="lengths">Bomb timer lengths</h2><p>Every length opens with the timer already set. You can still pick any time from 5 seconds to an hour.</p>{length_grid(slug)}' if is_tool else ""
-    acts = f'<h2>Timers for activities</h2>{activity_grid(slug)}' if is_tool or slug == "faq" else ""
+    acts = f'<h2>Themed and activity timers</h2>{activity_grid(slug)}' if is_tool or slug == "faq" else ""
     if is_tool or slug == "faq":
         acts += ('<h2>Free game-night tools</h2><p>The bomb timer pairs well with these free tools from '
                  f'<a href="{PNP}/tools">Pass and Play Games</a>. Each opens in a new tab, so your timer keeps its place.</p>' + tool_cards(tools_for(slug)))
@@ -536,7 +548,7 @@ def main():
     llms = [f"# Bomb Timer\n\n> A free online bomb timer at {SITE}/ by Pass and Play Games. A cartoon bomb with a burning fuse counts down any time from 5 seconds to 60 minutes and explodes with sound at zero. Hidden fuse mode picks a random secret time for pass-the-bomb and hot potato games.\n",
             "Key facts:\n- Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad. Ads appear below the timer. English only.\n- 8 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball) and 10 animated backgrounds.\n- Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.\n- Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.\n- Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed, other languages.\n",
             "## Timer lengths"] + [f"- [{by[length_slug(s)]['h1']}]({url_of(length_slug(s))})" for s, _ in LENGTHS if length_slug(s) in by] + \
-           ["", "## Activity timers"] + [f"- [{by[s]['h1']}]({url_of(s)})" for s, _, _ in ACTIVITIES if s in by] + \
+           ["", "## Themed and activity timers"] + [f"- [{by[s]['h1']}]({url_of(s)})" for s, _, _ in ACTIVITIES if s in by] + \
            ["", "## Help", f"- [FAQ]({SITE}/faq/)", f"- [About]({SITE}/about/)", "", "## Related",
             f"- [Pass and Play Games]({PNP}/): free board and party games for one shared phone", f"- [Hot Potato word game]({PNP}/hot-potato)", "- [Chess Pass and Play](https://chess.passandplaygames.com/): chess for two players on one device", "- [Checkers Pass & Play](https://checkers-pass-and-play.netlify.app/): free two-player checkers"]
     (ROOT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8", newline="\n")

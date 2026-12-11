@@ -27,7 +27,7 @@ Key facts:
 - [30 Minute Bomb Timer](https://bomb-timer.github.io/30-minute-bomb-timer/)
 - [1 Hour Bomb Timer](https://bomb-timer.github.io/1-hour-bomb-timer/)
 
-## Activity timers
+## Themed and activity timers
 - [Hot Potato Timer](https://bomb-timer.github.io/hot-potato-timer/)
 - [Dynamite Timer](https://bomb-timer.github.io/dynamite-timer/)
 - [Classroom Timer with a Visual Fuse](https://bomb-timer.github.io/classroom-timer/)
@@ -37,6 +37,16 @@ Key facts:
 - [Minute to Win It Timer for Party Games](https://bomb-timer.github.io/minute-to-win-it-timer/)
 - [Halloween Timer with a Pumpkin Bomb](https://bomb-timer.github.io/halloween-timer/)
 - [Christmas Timer with an Ornament Bomb](https://bomb-timer.github.io/christmas-timer/)
+- [New Year Countdown Timer to Midnight](https://bomb-timer.github.io/new-years-countdown-timer/)
+- [Game Timer for Board Games and Party Games](https://bomb-timer.github.io/game-timer/)
+- [Party Timer for Games and Birthday Parties](https://bomb-timer.github.io/party-timer/)
+- [Summer Timer with a Beach Ball Bomb](https://bomb-timer.github.io/summer-timer/)
+- [Winter Timer with a Snowy Village](https://bomb-timer.github.io/winter-timer/)
+- [Kitchen Timer with a Hot Potato Bomb](https://bomb-timer.github.io/kitchen-timer/)
+- [Egg Timer for Soft and Hard Boiled Eggs](https://bomb-timer.github.io/egg-timer/)
+- [Time Bomb Timer with Ticking and a Burning Fuse](https://bomb-timer.github.io/time-bomb-timer/)
+- [Toothbrush Timer for Kids: Brush for 2 Minutes](https://bomb-timer.github.io/toothbrush-timer/)
+- [Workout Timer for Planks and Circuits](https://bomb-timer.github.io/workout-timer/)
 
 ## Help
 - [FAQ](https://bomb-timer.github.io/faq/)

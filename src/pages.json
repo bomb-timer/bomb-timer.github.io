@@ -32,7 +32,7 @@
    },
    {
     "h2": "Where can I use a bomb countdown timer?",
-    "html": "<p>A bomb countdown timer works anywhere people need to see time running out: classrooms, parties, kitchens, gyms and meetings. These pages come set up for common jobs.</p><ul><li><strong>Classroom:</strong> put the <a href=\"/classroom-timer/\">classroom timer</a> on the smartboard during independent work, or use the <a href=\"/transition-timer/\">transition timer</a> when the class changes activities.</li><li><strong>Tidy-ups:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns putting toys away into a race against the fuse.</li><li><strong>Quizzes:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives every question a clear answer window.</li><li><strong>Parties:</strong> run one-minute challenges with the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>, or pair it with <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</li><li><strong>Holidays:</strong> the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> load seasonal bombs and backgrounds.</li><li><strong>Trivia and game shows:</strong> give each team 30 seconds per answer, or use hidden fuse so nobody knows when the round ends.</li><li><strong>Escape rooms:</strong> run a 30 or 60 minute bomb on a TV as the room's “defuse it in time” clock.</li><li><strong>Board and card games:</strong> a 1 minute bomb keeps slow turns moving in word, drawing and party games.</li><li><strong>Live streams:</strong> add the page as a browser source in OBS for on-stream challenges and giveaways.</li></ul><p>For game nights, pair the timer with free tools from Pass and Play Games: the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>, the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a>, <a href=\"https://passandplaygames.com/tools/spin-the-wheel\">spin the wheel</a> and <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a>.</p>"
+    "html": "<p>A bomb countdown timer works anywhere people need to see time running out: classrooms, parties, kitchens, gyms and meetings. These pages come set up for common jobs.</p><ul><li><strong>Classroom:</strong> put the <a href=\"/classroom-timer/\">classroom timer</a> on the smartboard during independent work, or use the <a href=\"/transition-timer/\">transition timer</a> when the class changes activities.</li><li><strong>Tidy-ups:</strong> the <a href=\"/cleanup-timer/\">clean up timer</a> turns putting toys away into a race against the fuse.</li><li><strong>Quizzes:</strong> the <a href=\"/quiz-timer/\">quiz timer</a> gives every question a clear answer window.</li><li><strong>Parties:</strong> run one-minute challenges with the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a>, or pair it with <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a>.</li><li><strong>Seasons:</strong> count down to midnight with the <a href=\"/new-years-countdown-timer/\">New Year countdown timer</a>, or pick the <a href=\"/winter-timer/\">winter timer</a> or <a href=\"/summer-timer/\">summer timer</a>.</li><li><strong>Kitchen and home:</strong> the <a href=\"/kitchen-timer/\">kitchen timer</a>, <a href=\"/egg-timer/\">egg timer</a> and <a href=\"/toothbrush-timer/\">toothbrush timer</a> come set up for everyday jobs.</li><li><strong>Games and workouts:</strong> use the <a href=\"/game-timer/\">game timer</a> for turns, the <a href=\"/party-timer/\">party timer</a> for birthdays, the <a href=\"/time-bomb-timer/\">time bomb timer</a> for escape rooms, and the <a href=\"/workout-timer/\">workout timer</a> for planks.</li><li><strong>Holidays:</strong> the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> load seasonal bombs and backgrounds.</li><li><strong>Trivia and game shows:</strong> give each team 30 seconds per answer, or use hidden fuse so nobody knows when the round ends.</li><li><strong>Escape rooms:</strong> run a 30 or 60 minute bomb on a TV as the room's “defuse it in time” clock.</li><li><strong>Board and card games:</strong> a 1 minute bomb keeps slow turns moving in word, drawing and party games.</li><li><strong>Live streams:</strong> add the page as a browser source in OBS for on-stream challenges and giveaways.</li></ul><p>For game nights, pair the timer with free tools from Pass and Play Games: the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>, the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a>, <a href=\"https://passandplaygames.com/tools/spin-the-wheel\">spin the wheel</a> and <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a>.</p>"
    },
    {
     "h2": "What settings does the bomb timer with sound have?",
@@ -212,7 +212,7 @@
   "sections": [
    {
     "h2": "What fits in a 45 second bomb timer?",
-    "html": "<p>A 45 second bomb timer fits one hard effort: a plank, a set of squats, or a short spoken pitch. Most people can hold good effort for that long, and it is a common length for workout intervals.</p><p>This page loads 0:45, so the 45 second timer is ready right away.</p><ul><li><strong>Plank holds:</strong> forty-five seconds is a solid goal for many beginners. Watch the fuse instead of counting.</li><li><strong>Interval work sets:</strong> squats, burpees, mountain climbers or skipping in 45-second blocks.</li><li><strong>Elevator pitches:</strong> explain your idea, product or job in the time a short elevator ride takes.</li><li><strong>Getting-ready races:</strong> shoes on, coat zipped and backpack on before the bomb goes off.</li><li><strong>Answer practice:</strong> rehearse a short interview answer so it stays under a minute.</li></ul>"
+    "html": "<p>A 45 second bomb timer fits one hard effort: a plank, a set of squats, or a short spoken pitch. Most people can hold good effort for that long, and it is a common length for workout intervals.</p><p>This page loads 0:45, so the 45 second timer is ready right away.</p><ul><li><strong>Plank holds:</strong> forty-five seconds is a solid goal for many beginners. Watch the fuse instead of counting.</li><li><strong>Interval work sets:</strong> squats, burpees, mountain climbers or skipping in 45-second blocks.</li><li><strong>Elevator pitches:</strong> explain your idea, product or job in the time a short elevator ride takes.</li><li><strong>Getting-ready races:</strong> shoes on, coat zipped and backpack on before the bomb goes off.</li><li><strong>Answer practice:</strong> rehearse a short interview answer so it stays under a minute.</li></ul><p>For planks and circuit stations, the <a href=\"/workout-timer/\">workout timer</a> has one-tap hold times.</p>"
    },
    {
     "h2": "How to run 45 second workout sets",
@@ -294,7 +294,7 @@
   "sections": [
    {
     "h2": "What is a 2 minute bomb timer good for?",
-    "html": "<p>A 2 minute bomb timer suits short daily routines like brushing teeth, meeting updates and quick speeches. Two minutes feels short to adults and long to kids, which is why a visible fuse helps.</p><p>This page loads 2:00, and the 2:00 chip brings it back any time. Popular uses:</p><ul><li><strong>Tooth brushing:</strong> dentists usually suggest brushing for two minutes. Kids can brush until the bang instead of stopping after twenty seconds.</li><li><strong>Stand-up updates:</strong> give each person in a team meeting two minutes to share progress and blockers.</li><li><strong>Short speeches:</strong> a toast, a show-and-tell, or a book report summary.</li><li><strong>Warning before leaving:</strong> \"Two more minutes at the park\" lands better when kids can see the fuse.</li><li><strong>Laundry sorting race:</strong> lights, darks and towels in separate piles before it blows.</li></ul>"
+    "html": "<p>A 2 minute bomb timer suits short daily routines like brushing teeth, meeting updates and quick speeches. Two minutes feels short to adults and long to kids, which is why a visible fuse helps.</p><p>This page loads 2:00, and the 2:00 chip brings it back any time. Popular uses:</p><ul><li><strong>Tooth brushing:</strong> dentists usually suggest brushing for two minutes. Kids can brush until the bang instead of stopping after twenty seconds.</li><li><strong>Stand-up updates:</strong> give each person in a team meeting two minutes to share progress and blockers.</li><li><strong>Short speeches:</strong> a toast, a show-and-tell, or a book report summary.</li><li><strong>Warning before leaving:</strong> \"Two more minutes at the park\" lands better when kids can see the fuse.</li><li><strong>Laundry sorting race:</strong> lights, darks and towels in separate piles before it blows.</li></ul><p>For brushing teeth, the <a href=\"/toothbrush-timer/\">toothbrush timer</a> loads two minutes with a Robo Bomb in outer space.</p>"
    },
    {
     "h2": "How to brush teeth with a bomb timer 2 minutes long",
@@ -474,7 +474,7 @@
   "sections": [
    {
     "h2": "What can you do in six minutes?",
-    "html": "<p>Six minutes is a good length for a jammy boiled egg, a short presentation or a written reflection. A 6 minute bomb timer handles jobs that need a little more than five minutes.</p><p>This page loads 6:00, so there is no need to fiddle with the buttons.</p><ul><li><strong>Jammy boiled eggs:</strong> six minutes in boiling water often gives a set white and a soft, jammy yolk.</li><li><strong>Short presentations:</strong> student talks and lightning talks often have a six-minute slot.</li><li><strong>Exit reflections:</strong> students write what they learned and one question they still have.</li><li><strong>Room laps:</strong> walk through the house and put away anything that is out of place.</li><li><strong>Plant care:</strong> water and check every plant before the bomb blows.</li></ul>"
+    "html": "<p>Six minutes is a good length for a jammy boiled egg, a short presentation or a written reflection. A 6 minute bomb timer handles jobs that need a little more than five minutes.</p><p>This page loads 6:00, so there is no need to fiddle with the buttons.</p><ul><li><strong>Jammy boiled eggs:</strong> six minutes in boiling water often gives a set white and a soft, jammy yolk.</li><li><strong>Short presentations:</strong> student talks and lightning talks often have a six-minute slot.</li><li><strong>Exit reflections:</strong> students write what they learned and one question they still have.</li><li><strong>Room laps:</strong> walk through the house and put away anything that is out of place.</li><li><strong>Plant care:</strong> water and check every plant before the bomb blows.</li></ul><p>Six minutes is also a soft boiled egg; the <a href=\"/egg-timer/\">egg timer</a> has every egg time in one tap.</p>"
    },
    {
     "h2": "How to boil eggs with the 6 minute bomb timer",
@@ -803,7 +803,7 @@
    },
    {
     "h2": "Where can you play the full hot potato game?",
-    "html": "<p>For a ready-made version with built-in categories and lives, play <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato phone game from Pass and Play Games</a>. It handles prompts and scoring, so nobody needs to keep track on paper.</p><p>This page stays useful when you want your own rules, a ball game, or a big screen. Looking for more group ideas? Browse <a href=\"https://passandplaygames.com/party-games\">pass-and-play party games</a>, or try the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a> for one-minute challenges.</p>"
+    "html": "<p>For a ready-made version with built-in categories and lives, play <a href=\"https://passandplaygames.com/hot-potato\">the Hot Potato phone game from Pass and Play Games</a>. It handles prompts and scoring, so nobody needs to keep track on paper.</p><p>This page stays useful when you want your own rules, a ball game, or a big screen. Looking for more group ideas? Browse <a href=\"https://passandplaygames.com/party-games\">pass-and-play party games</a>, or try the <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a> for one-minute challenges.</p><p>The same potato bomb also works as a <a href=\"/kitchen-timer/\">kitchen timer</a> for real cooking.</p>"
    }
   ],
   "faqs": [
@@ -1081,7 +1081,7 @@
    },
    {
     "h2": "What to play between rounds",
-    "html": "<p>A quick group game between challenges keeps everyone involved while the next table is set up. Pass-the-bomb games work well because the whole room plays at once.</p><p>Switch on hidden fuse and pass a phone around the circle, as described on the <a href=\"/hot-potato-timer/\">pass the bomb game rules</a> page. For a full phone version with categories and lives, try <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a>, and browse more <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a> for the rest of the night.</p>"
+    "html": "<p>A quick group game between challenges keeps everyone involved while the next table is set up. Pass-the-bomb games work well because the whole room plays at once.</p><p>Switch on hidden fuse and pass a phone around the circle, as described on the <a href=\"/hot-potato-timer/\">pass the bomb game rules</a> page. For a full phone version with categories and lives, try <a href=\"https://passandplaygames.com/hot-potato\">Hot Potato on Pass and Play Games</a>, and browse more <a href=\"https://passandplaygames.com/party-games\">party games from Pass and Play Games</a> for the rest of the night.</p><p>For birthdays and other party games, the <a href=\"/party-timer/\">party timer</a> loads a beach ball bomb in the Party world.</p>"
    }
   ],
   "faqs": [
@@ -1128,7 +1128,7 @@
    },
    {
     "h2": "Halloween countdown timer for trick-or-treat night",
-    "html": "<p>Short countdowns help the evening run on time. Start a five minute warning before you head out the door, and everyone can watch the pumpkin while they find their shoes and buckets.</p><p>A two-minute costume check before photos works well too. After trick-or-treating, give the kids a set time to sort and trade candy with the <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a>, then put the rest away for another day. Planning ahead for the next holiday? The <a href=\"/christmas-timer/\">Christmas timer with an ornament bomb</a> works the same way.</p>"
+    "html": "<p>Short countdowns help the evening run on time. Start a five minute warning before you head out the door, and everyone can watch the pumpkin while they find their shoes and buckets.</p><p>A two-minute costume check before photos works well too. After trick-or-treating, give the kids a set time to sort and trade candy with the <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a>, then put the rest away for another day. Planning ahead for the next holiday? The <a href=\"/christmas-timer/\">Christmas timer with an ornament bomb</a> works the same way.</p><p>For the rest of the year, try the <a href=\"/winter-timer/\">winter timer</a>, the <a href=\"/summer-timer/\">summer timer</a> or the <a href=\"/party-timer/\">party timer</a>.</p>"
    }
   ],
   "faqs": [
@@ -1175,7 +1175,7 @@
    },
    {
     "h2": "Other seasonal setups",
-    "html": "<p>Every bomb and world is free all year, so you can build your own holiday look. The Snowy Village works with any bomb, and the Ornament works in any world. A Beach Ball in the snow makes a fun choice for a warm-weather Christmas, and the Classic Bomb in the Snowy Village suits a winter game night.</p><p>Earlier in the fall, the <a href=\"/halloween-timer/\">Halloween timer with a pumpkin bomb</a> uses the Haunted House. Share your setup with family by copying the link or sending it on WhatsApp. Links keep the time, bomb and world.</p>"
+    "html": "<p>Every bomb and world is free all year, so you can build your own holiday look. The Snowy Village works with any bomb, and the Ornament works in any world. A Beach Ball in the snow makes a fun choice for a warm-weather Christmas, and the Classic Bomb in the Snowy Village suits a winter game night.</p><p>Earlier in the fall, the <a href=\"/halloween-timer/\">Halloween timer with a pumpkin bomb</a> uses the Haunted House. Share your setup with family by copying the link or sending it on WhatsApp. Links keep the time, bomb and world.</p><p>After Christmas, the <a href=\"/new-years-countdown-timer/\">New Year countdown timer</a> counts down to midnight, and the <a href=\"/winter-timer/\">winter timer</a> keeps the snowy village for January.</p>"
    }
   ],
   "faqs": [
@@ -1194,6 +1194,476 @@
    {
     "q": "What is a good time limit for a gift wrapping race?",
     "a": "Three to five minutes works well for most gifts. Use the chips or tap +30 s to adjust."
+   }
+  ]
+ },
+ {
+  "slug": "new-years-countdown-timer",
+  "title": "New Year Countdown Timer: Bomb Countdown to Midnight",
+  "description": "Free New Year countdown timer that counts down to midnight in the last hour of the year, with a cherry bomb, party lights and a BOOM at 12.",
+  "h1": "New Year Countdown Timer to Midnight",
+  "lede": "This New Year countdown timer counts down to midnight: open it in the last hour of the year and it sets itself to the exact time left.",
+  "sections": [
+   {
+    "h2": "How does the countdown to midnight work?",
+    "html": "<p>In the final hour before midnight, this page reads your device's clock and loads the exact minutes and seconds left until 12:00. The display keeps updating while you wait, and when you press <strong>Start</strong> it recalculates, so the bomb lands on midnight even if you set it up early.</p><p>More than an hour before midnight, the page loads a one-minute countdown instead, ready for the final minute of the year. The timer counts up to 60 minutes, so it does not count down the days or hours until New Year's Day.</p><p>The countdown follows your device's time zone. Phones and laptops that set their clock automatically are usually accurate to the second.</p>"
+   },
+   {
+    "h2": "New Year's Eve countdown ideas",
+    "html": "<p>The last seconds of the year are the moment everyone watches, and a cartoon bomb gives the room something to shout along to.</p><ul><li><strong>Ten second countdown:</strong> load a <a href=\"?t=10\" data-t=\"10\">10 second countdown</a> and press Start at 11:59:50 for the classic shout from ten to one.</li><li><strong>Final minute on the TV:</strong> load <a href=\"?t=60\" data-t=\"60\">one minute</a> at 11:59, press <kbd>F</kbd> for full screen and let the ticking build.</li><li><strong>Midnight for everyone:</strong> in the last hour, just open the page and press Start. The bomb explodes at 12:00.</li><li><strong>Kids' early countdown:</strong> run a pretend midnight at 8 PM with a five minute fuse, then send the kids to bed happy.</li></ul>"
+   },
+   {
+    "h2": "Setting up the countdown on a TV or projector",
+    "html": "<p>Open the page on a laptop connected to the TV, or cast a phone or tablet, then press <kbd>F</kbd> for full screen. Turn the sound to loud in Settings so the whole room hears the ticking speed up.</p><p>While the timer runs, the buttons hide and the screen stays awake, so only the bomb, the fuse and the digits are on screen. The 5-4-3-2-1 in the last seconds is big enough to read from across the room, and the explosion is a comic BOOM with confetti.</p>"
+   },
+   {
+    "h2": "New Year party games with a bomb timer",
+    "html": "<p>Fill the hours before midnight with short rounds. Each one needs only a phone.</p><ul><li><strong>Resolution hot seat:</strong> one player has 30 seconds to explain their resolution while the others ask questions.</li><li><strong>Pass the bomb:</strong> switch to hidden fuse, pass the phone around and name something from the past year before you hand it on.</li><li><strong>Charades and bingo:</strong> act out words from the <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a> list against a one minute bomb, or print <a href=\"https://passandplaygames.com/tools/bingo-cards\">bingo cards</a> for a quieter round.</li></ul>"
+   },
+   {
+    "h2": "Other seasonal timers",
+    "html": "<p>The <a href=\"/christmas-timer/\">Christmas timer</a> loads the Ornament bomb in a snowy village, and the <a href=\"/winter-timer/\">winter timer</a> keeps the snow for January. For birthday and holiday games all year, use the <a href=\"/party-timer/\">party timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Does the timer count down to midnight in my time zone?",
+    "a": "Yes. It uses your device's clock and time zone, so it counts to midnight wherever you are. Make sure the device sets its time automatically for the best accuracy."
+   },
+   {
+    "q": "Can it count down the days until New Year?",
+    "a": "No. The timer runs for up to 60 minutes. In the last hour before midnight it sets itself to the time left; earlier in the day it loads one minute, ready for the final countdown."
+   },
+   {
+    "q": "How do I do a 10 second countdown to midnight?",
+    "a": "Load the 10 second countdown on this page and press Start at 11:59:50. The big 5-4-3-2-1 appears for the last five seconds and the bomb explodes at midnight."
+   },
+   {
+    "q": "Will the countdown stay accurate if I switch apps?",
+    "a": "The countdown is based on the clock, so it stays accurate if you switch tabs. Keep the page open, and the screen stays awake while the timer runs on browsers that support it."
+   }
+  ]
+ },
+ {
+  "slug": "game-timer",
+  "title": "Game Timer: Bomb Countdown for Board and Party Games",
+  "description": "Free game timer with a cartoon bomb for board games, word games and trivia. Set turn limits from 5 seconds to an hour, or hide the fuse. No sign-up.",
+  "h1": "Game Timer for Board Games and Party Games",
+  "lede": "This game timer puts a ticking cartoon bomb on any game: set a turn limit, press Start, and the fuse burns down to a BOOM.",
+  "sections": [
+   {
+    "h2": "What can a game timer do for your game night?",
+    "html": "<p>A timer keeps turns short, settles arguments about who is taking too long and adds pressure that makes simple games exciting. This one loads one minute with the Robo Bomb in Outer Space, and you can set anything from 5 seconds to 60 minutes.</p><p>Everyone can see time running out without reading numbers: the fuse burns down, the display turns from green to amber to red, and the ticking speeds up at the halfway point and again in the last 10 seconds.</p>"
+   },
+   {
+    "h2": "Good time limits for common games",
+    "html": "<p>Start with these limits and adjust them for your group.</p><table><thead><tr><th>Game type</th><th>Time limit</th></tr></thead><tbody><tr><td>Trivia answer or quick guess</td><td><a href=\"?t=30\" data-t=\"30\">30 seconds</a></td></tr><tr><td>Word guessing or describing round</td><td><a href=\"?t=60\" data-t=\"60\">1 minute</a></td></tr><tr><td>Drawing and guessing round</td><td><a href=\"?t=90\" data-t=\"90\">90 seconds</a></td></tr><tr><td>Category or word list round</td><td><a href=\"?t=180\" data-t=\"180\">3 minutes</a></td></tr><tr><td>Slow board game turn</td><td><a href=\"?t=120\" data-t=\"120\">2 minutes</a></td></tr><tr><td>Team building or puzzle challenge</td><td><a href=\"?t=300\" data-t=\"300\">5 minutes</a></td></tr></tbody></table>"
+   },
+   {
+    "h2": "Using it as a turn timer",
+    "html": "<p>For a turn timer, set the limit once and press <strong>Run again</strong> after every turn, or press <kbd>R</kbd> to reset and <kbd>Space</kbd> to start. If a turn needs a little longer, the +30 s button adds time without stopping the fuse.</p><p>Not sure who starts? Let <a href=\"https://passandplaygames.com/tools/who-goes-first\">who goes first</a> pick a player, roll with the online <a href=\"https://passandplaygames.com/tools/dice-roller\">dice roller</a>, and keep the points on the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>.</p>"
+   },
+   {
+    "h2": "Hidden fuse for pass-around games",
+    "html": "<p>Switch to <strong>Hidden fuse</strong> and the timer picks a secret length inside the range you choose, such as 20 to 60 seconds. Nobody knows when it will blow, so pass-around games like <a href=\"/hot-potato-timer/\">hot potato</a> stay tense to the last second.</p>"
+   },
+   {
+    "h2": "One phone for the whole table",
+    "html": "<p>Put the phone in the middle of the table, or press <kbd>F</kbd> for full screen on a laptop or TV. The buttons hide while the timer runs, and a share link such as bomb-timer.github.io/game-timer/?t=90 loads the same limit on every device.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I use the game timer as a turn timer?",
+    "a": "Yes. Set the turn limit once, then press Run again or Space after each turn. The time you set stays loaded until you change it."
+   },
+   {
+    "q": "Can I add time in the middle of a turn?",
+    "a": "Yes. Press +30 s while the timer runs to add 30 seconds, or -30 s to take time away, without stopping the fuse."
+   },
+   {
+    "q": "Does the game timer work without internet?",
+    "a": "After your first visit the page works offline, and you can add it to your home screen like an app."
+   },
+   {
+    "q": "How do I keep score between rounds?",
+    "a": "Use the free score pad from Pass and Play Games in another tab. The timer keeps its place while you switch."
+   }
+  ]
+ },
+ {
+  "slug": "party-timer",
+  "title": "Party Timer: Bomb Countdown for Party Games and Birthdays",
+  "description": "Free party timer with a beach ball bomb for birthday games, pass the parcel and one-minute challenges. Hidden fuse mode, loud sound and full screen.",
+  "h1": "Party Timer for Games and Birthday Parties",
+  "lede": "This party timer counts down party games with a beach ball bomb in the Party world, starting at one minute.",
+  "sections": [
+   {
+    "h2": "Party games that need a timer",
+    "html": "<p>Most party games are better with a deadline. A cartoon bomb that everyone can see makes the countdown part of the fun.</p><ul><li><strong>One-minute challenges:</strong> stack cups, unwrap a sweet with gloves on or name ten animals before the bang.</li><li><strong>Charades:</strong> act out a word from the <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a> list before the fuse runs out.</li><li><strong>Musical freeze:</strong> use hidden fuse instead of music; everyone dances until the bomb explodes.</li><li><strong>Team relays:</strong> give each team five minutes to finish a course or a puzzle.</li></ul>"
+   },
+   {
+    "h2": "Birthday party timer ideas",
+    "html": "<p>For a birthday party, let the birthday child pick the bomb and the world before each game. Short rounds of 30 seconds to two minutes suit younger children, and the comic explosion gets a laugh every time.</p><p>Keep track of the winners on the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>, and split the guests into even teams with the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a>.</p>"
+   },
+   {
+    "h2": "Pass the parcel with a hidden fuse",
+    "html": "<p>Switch to <strong>Hidden fuse</strong>, choose a range such as 10 to 30 seconds and pass the parcel around the circle. Whoever holds it when the bomb explodes unwraps a layer. Because the time is random, the adult running it can join in without favouring anyone.</p>"
+   },
+   {
+    "h2": "Setting up the timer for a group",
+    "html": "<p>Turn the sound to loud in Settings and press <kbd>F</kbd> for full screen on a TV or laptop. While the timer runs, the buttons hide and the screen stays awake. On a phone, prop it up where the whole group can see the bomb.</p>"
+   },
+   {
+    "h2": "More party and seasonal timers",
+    "html": "<p>The <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a> is set up for one-minute challenges, and the <a href=\"/new-years-countdown-timer/\">New Year countdown timer</a> counts down to midnight. For summer parties outside, try the <a href=\"/summer-timer/\">summer timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is the party timer OK for young children?",
+    "a": "Yes. The bombs are friendly cartoon characters and the explosion is a comic BOOM with confetti. For very young children, set the sound to soft and switch Motion off to stop the shaking."
+   },
+   {
+    "q": "Can I hide when the timer will go off?",
+    "a": "Yes. Switch to Hidden fuse, pick a range, and the timer chooses a secret time inside it. The display shows question marks instead of numbers."
+   },
+   {
+    "q": "Can I show the party timer on a TV?",
+    "a": "Yes. Open it on a laptop connected to the TV, or cast your phone, then press F for full screen."
+   },
+   {
+    "q": "Which bomb does the party timer use?",
+    "a": "It loads the Beach Ball bomb in the Party world. You can switch to Classic Bomb at any time, and other bombs unlock for 24 hours after a short ad."
+   }
+  ]
+ },
+ {
+  "slug": "summer-timer",
+  "title": "Summer Timer: Beach Ball Bomb Countdown for Summer Fun",
+  "description": "Free summer timer with a beach ball bomb on the beach for camp games, pool breaks, summer reading and backyard challenges. No sign-up, works offline.",
+  "h1": "Summer Timer with a Beach Ball Bomb",
+  "lede": "This summer timer counts down summer games and breaks with a beach ball bomb on a sunny beach, starting at five minutes.",
+  "sections": [
+   {
+    "h2": "What is the summer timer for?",
+    "html": "<p>The summer timer counts minutes and seconds, from 5 seconds up to 60 minutes, with the Beach Ball bomb in the Beach world. It is built for the activities that fill summer days, not for counting the days until summer starts.</p><p>The beach ball's face starts calm, gets nervous after halfway and panics in the last ten seconds, then bursts with a cartoon BOOM.</p>"
+   },
+   {
+    "h2": "Summer camp and backyard games",
+    "html": "<ul><li><strong>Relay races:</strong> give each team <a href=\"?t=120\" data-t=\"120\">two minutes</a> to finish the course.</li><li><strong>Water balloon toss:</strong> take a step back every <a href=\"?t=30\" data-t=\"30\">30 seconds</a> until the bomb ends the round.</li><li><strong>Scavenger hunt:</strong> set ten or fifteen minutes and see which team brings back the most.</li><li><strong>Camp choices:</strong> let <a href=\"https://passandplaygames.com/tools/spin-the-wheel\">spin the wheel</a> pick the next game, and the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a> split the group fairly.</li></ul>"
+   },
+   {
+    "h2": "Pool, water and shade breaks",
+    "html": "<p>On hot days, short timed breaks help everyone pace themselves. A <a href=\"?t=300\" data-t=\"300\">5 minute</a> shade break or a <a href=\"?t=600\" data-t=\"600\">10 minute</a> water stop is easy to see on a phone propped up in the shade, and the bang tells everyone when it is time to swim again.</p>"
+   },
+   {
+    "h2": "Summer reading and screen-time limits",
+    "html": "<p>Summer reading goes faster in short blocks. Set <a href=\"?t=900\" data-t=\"900\">15 minutes</a> or <a href=\"?t=1200\" data-t=\"1200\">20 minutes</a> for a reading session, or use the same lengths as a friendly screen-time limit that ends with a laugh instead of an argument.</p>"
+   },
+   {
+    "h2": "Other seasonal timers",
+    "html": "<p>When the weather turns, the <a href=\"/winter-timer/\">winter timer</a> has a snowy village, and the <a href=\"/halloween-timer/\">Halloween timer</a> and <a href=\"/christmas-timer/\">Christmas timer</a> cover the holidays. The <a href=\"/party-timer/\">party timer</a> works for birthdays all year.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Does the summer timer count down the days until summer?",
+    "a": "No. It counts minutes and seconds, from 5 seconds up to 60 minutes, for games, breaks and activities."
+   },
+   {
+    "q": "Can I use the summer timer outside?",
+    "a": "Yes. It works on any phone or tablet, and after your first visit it also works offline, which helps at the beach or the park."
+   },
+   {
+    "q": "Is the beach ball bomb free?",
+    "a": "Yes. On this page the Beach Ball bomb and the Beach world load for free. Other bombs and worlds unlock for 24 hours after a short ad."
+   },
+   {
+    "q": "How loud is the timer?",
+    "a": "Choose loud, soft or off in Settings. Loud works best outside; soft suits reading time indoors."
+   }
+  ]
+ },
+ {
+  "slug": "winter-timer",
+  "title": "Winter Timer: Snowy Bomb Countdown for Games and Class",
+  "description": "Free winter timer with a bomb in a snowy village for indoor recess, snow day games, cocoa breaks and classroom countdowns. No sign-up, works offline.",
+  "h1": "Winter Timer with a Snowy Village",
+  "lede": "This winter timer counts down games and activities with the Classic Bomb in a snowy village, starting at five minutes.",
+  "sections": [
+   {
+    "h2": "What does the winter timer do?",
+    "html": "<p>The winter timer counts minutes and seconds, from 5 seconds up to 60 minutes, in the Snowy Village world with falling snow. It is the same bomb timer as the rest of the site, dressed for the cold months, so it fits January and February as well as December.</p>"
+   },
+   {
+    "h2": "Indoor recess and snow day games",
+    "html": "<p>When it is too cold to go outside, short timed games keep a room busy.</p><ul><li><strong>Snowball toss:</strong> throw paper snowballs into a bucket for <a href=\"?t=60\" data-t=\"60\">one minute</a>.</li><li><strong>Freeze dance:</strong> switch to hidden fuse and dance until the bomb explodes.</li><li><strong>Charades and bingo:</strong> use winter words from the <a href=\"https://passandplaygames.com/tools/charades-ideas\">charades ideas</a> list, or print <a href=\"https://passandplaygames.com/tools/bingo-cards\">bingo cards</a> for a calm round.</li></ul>"
+   },
+   {
+    "h2": "Winter timer for the classroom",
+    "html": "<p>Put the timer on the smartboard with the sound set to soft. A <a href=\"?t=300\" data-t=\"300\">5 minute</a> fuse suits warm-ups, a <a href=\"?t=600\" data-t=\"600\">10 minute</a> fuse suits group tasks, and the snowy scene keeps the room calm. The <a href=\"/classroom-timer/\">classroom timer</a> has more smartboard tips.</p>"
+   },
+   {
+    "h2": "Cocoa breaks and cold-weather routines",
+    "html": "<p>Use a <a href=\"?t=180\" data-t=\"180\">3 minute</a> timer while cocoa cools, a <a href=\"?t=120\" data-t=\"120\">2 minute</a> race to put on coats, boots and gloves, or a <a href=\"?t=600\" data-t=\"600\">10 minute</a> tidy-up after a snowy afternoon. The <a href=\"/cleanup-timer/\">clean up timer</a> turns that last one into a game.</p>"
+   },
+   {
+    "h2": "Other seasonal timers",
+    "html": "<p>For the holidays, the <a href=\"/christmas-timer/\">Christmas timer</a> loads the Ornament bomb, and the <a href=\"/new-years-countdown-timer/\">New Year countdown timer</a> counts down to midnight. When it warms up, switch to the <a href=\"/summer-timer/\">summer timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is the winter timer the same as the Christmas timer?",
+    "a": "Both use the Snowy Village world. The winter timer uses the Classic Bomb and suits any cold-weather day, while the Christmas timer uses the Ornament bomb."
+   },
+   {
+    "q": "Can I use the winter timer for indoor recess?",
+    "a": "Yes. Put it on a smartboard in full screen and run short games such as freeze dance or snowball toss."
+   },
+   {
+    "q": "Does the snow animation slow down older devices?",
+    "a": "If it does, set Lite mode to On in Settings for fewer moving pieces, or switch Motion off to keep the background still."
+   },
+   {
+    "q": "Can students see the winter timer from the back of the room?",
+    "a": "Yes. In full screen the bomb fills most of the screen, and the colour change from green to red shows the time left from across the room."
+   }
+  ]
+ },
+ {
+  "slug": "kitchen-timer",
+  "title": "Kitchen Timer Online: Hot Potato Bomb Cooking Countdown",
+  "description": "Free online kitchen timer with a hot potato bomb for cooking, baking and popcorn. Set any time up to 60 minutes; the screen stays awake. No sign-up.",
+  "h1": "Kitchen Timer with a Hot Potato Bomb",
+  "lede": "This online kitchen timer counts down cooking and baking times with a hot potato bomb in a cartoon kitchen, starting at ten minutes.",
+  "sections": [
+   {
+    "h2": "Using the bomb as a kitchen timer",
+    "html": "<p>Set any time from 5 seconds to 60 minutes, press Start and get on with cooking. The fuse and the colour of the display show how much time is left from across the kitchen, and the explosion is loud enough to hear over a busy stove when the sound is set to loud.</p><p>The screen stays awake while the timer runs, and the countdown stays accurate if you switch to a recipe in another tab.</p>"
+   },
+   {
+    "h2": "Cooking times you can load in one tap",
+    "html": "<p>These are common starting points. Always follow your recipe or packet.</p><table><thead><tr><th>Food</th><th>Typical time</th></tr></thead><tbody><tr><td>Steeping black tea</td><td><a href=\"?t=240\" data-t=\"240\">4 minutes</a></td></tr><tr><td>Resting a steak</td><td><a href=\"?t=300\" data-t=\"300\">5 minutes</a></td></tr><tr><td>Cookies</td><td><a href=\"?t=600\" data-t=\"600\">10 minutes</a></td></tr><tr><td>Dried pasta</td><td><a href=\"?t=600\" data-t=\"600\">10 minutes</a></td></tr><tr><td>Frozen pizza</td><td><a href=\"?t=900\" data-t=\"900\">15 minutes</a></td></tr><tr><td>White rice</td><td><a href=\"?t=1080\" data-t=\"1080\">18 minutes</a></td></tr></tbody></table>"
+   },
+   {
+    "h2": "Popcorn timer",
+    "html": "<p>Microwave popcorn usually takes two to four minutes. Start with <a href=\"?t=150\" data-t=\"150\">2 minutes 30 seconds</a>, then listen: when the pops slow to a few seconds apart, stop the microwave even if the bomb has not gone off. For stovetop popcorn, a <a href=\"?t=180\" data-t=\"180\">3 minute</a> fuse is a good guide once the first kernels pop.</p>"
+   },
+   {
+    "h2": "Keeping the timer working while you cook",
+    "html": "<p>Keep the page open and the phone plugged in for long bakes. Set the sound to loud in Settings, and press <kbd>F</kbd> for full screen on a tablet so the bomb is easy to see. If a dish needs longer, press +30 s while the timer runs.</p>"
+   },
+   {
+    "h2": "Egg timer and other kitchen setups",
+    "html": "<p>For boiled eggs, the <a href=\"/egg-timer/\">egg timer</a> has soft, jammy, medium and hard times in one tap. The <a href=\"/hot-potato-timer/\">hot potato timer</a> uses the same bomb for a party game, and every length from <a href=\"/1-minute-bomb-timer/\">1 minute</a> to <a href=\"/1-hour-bomb-timer/\">1 hour</a> has its own page.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can I use more than one kitchen timer at once?",
+    "a": "Each page runs one timer. Open the timer in a second browser tab for a second dish; each tab keeps its own countdown."
+   },
+   {
+    "q": "Will the kitchen timer ring if my phone screen turns off?",
+    "a": "The screen stays awake while the timer runs on browsers that support it. Keep the page open and in front for the best result."
+   },
+   {
+    "q": "What is the longest time I can set?",
+    "a": "Up to 60 minutes. For longer roasts, run the timer again or use the 1 hour bomb timer."
+   },
+   {
+    "q": "Does the kitchen timer work offline?",
+    "a": "Yes. After your first visit it works without internet, so it keeps going if the kitchen Wi-Fi drops."
+   }
+  ]
+ },
+ {
+  "slug": "egg-timer",
+  "title": "Egg Timer Online: Bomb Countdown for Perfect Boiled Eggs",
+  "description": "Free online egg timer with a cartoon bomb: soft, jammy, medium and hard boiled egg times in one tap, from 6 to 12 minutes. No sign-up, works offline.",
+  "h1": "Egg Timer for Soft and Hard Boiled Eggs",
+  "lede": "This online egg timer loads six minutes for a soft boiled egg, and one tap switches it to jammy, medium or hard boiled.",
+  "sections": [
+   {
+    "h2": "How long should you boil an egg?",
+    "html": "<p>These times are for large eggs taken straight from the fridge and lowered into water that is already boiling. Tap a time to load it into the timer above.</p><table><thead><tr><th>Egg</th><th>Time</th><th>Result</th></tr></thead><tbody><tr><td>Soft boiled</td><td><a href=\"?t=360\" data-t=\"360\">6 minutes</a></td><td>Runny yolk, just-set white</td></tr><tr><td>Jammy</td><td><a href=\"?t=420\" data-t=\"420\">7 minutes</a></td><td>Thick, sticky yolk</td></tr><tr><td>Medium</td><td><a href=\"?t=540\" data-t=\"540\">9 minutes</a></td><td>Mostly set, soft centre</td></tr><tr><td>Hard boiled</td><td><a href=\"?t=720\" data-t=\"720\">12 minutes</a></td><td>Fully set yolk</td></tr></tbody></table>"
+   },
+   {
+    "h2": "How to use the egg timer",
+    "html": "<ol><li>Bring a pan of water to a rolling boil.</li><li>Lower the eggs in gently with a spoon.</li><li>Tap your time in the table, then press <strong>Start</strong> straight away.</li><li>When the bomb explodes, move the eggs into cold water.</li></ol><p>Set the sound to loud in Settings so you hear the bang from the other side of the kitchen.</p>"
+   },
+   {
+    "h2": "Tips for soft boiled eggs",
+    "html": "<p>Soft boiled eggs depend on a few seconds. Start the timer the moment the eggs go in, and lift them out as soon as the bomb goes off. For a very runny yolk, use the -30 s button to take half a minute off before you start.</p>"
+   },
+   {
+    "h2": "Hard boiled eggs and the cold water bath",
+    "html": "<p>After 12 minutes, put hard boiled eggs into a bowl of ice water for a few minutes. It stops the cooking, which helps prevent a grey ring around the yolk, and it makes the shells easier to peel.</p>"
+   },
+   {
+    "h2": "More kitchen timers",
+    "html": "<p>The <a href=\"/kitchen-timer/\">kitchen timer</a> has quick times for pasta, rice, popcorn and baking. For one exact length, the <a href=\"/6-minute-bomb-timer/\">6 minute bomb timer</a> and <a href=\"/10-minute-bomb-timer/\">10 minute bomb timer</a> load in one click.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do I start the egg timer when the water boils?",
+    "a": "Yes. These times assume the eggs go into water that is already boiling. Start the timer as soon as the eggs are in the pan."
+   },
+   {
+    "q": "How long is a 3 minute egg?",
+    "a": "A 3 minute egg has a barely set white and a very runny yolk, and it works best with small eggs. Choose Custom and enter 3:00 to time one."
+   },
+   {
+    "q": "Does egg size change the boiling time?",
+    "a": "Yes. For medium eggs take off about a minute, and for extra large eggs add about a minute to the times in the table."
+   },
+   {
+    "q": "Can I time two batches of eggs?",
+    "a": "Each page runs one timer, so open the egg timer in a second tab for a second batch."
+   }
+  ]
+ },
+ {
+  "slug": "time-bomb-timer",
+  "title": "Time Bomb Timer: Ticking Countdown with a Cartoon Bomb",
+  "description": "Free time bomb timer with a ticking fuse, LED digits and a cartoon explosion. Build tension for escape rooms, games and class challenges. No sign-up.",
+  "h1": "Time Bomb Timer with Ticking and a Burning Fuse",
+  "lede": "This time bomb timer is a cartoon ticking time bomb with LED digits and a burning fuse, starting at ten minutes.",
+  "sections": [
+   {
+    "h2": "What makes a time bomb timer feel tense?",
+    "html": "<p>A ticking time bomb works because the tension keeps rising. The fuse gets shorter, the LED digits turn from green to amber to red, the ticking speeds up at halfway and again in the last ten seconds, and the bomb's face goes from calm to full panic before the cartoon explosion.</p><p>It is all cartoon: the bomb has eyes and shoes, and the explosion is a comic BOOM with confetti.</p>"
+   },
+   {
+    "h2": "Escape room countdown",
+    "html": "<p>For a home or classroom escape room, set <a href=\"?t=1800\" data-t=\"1800\">30 minutes</a> or <a href=\"?t=3600\" data-t=\"3600\">60 minutes</a> and put the timer on a TV in full screen with <kbd>F</kbd>. The buttons hide while the countdown runs, so players see only the bomb and the digits.</p><p>As a reward for a solved puzzle, press +30 s to give the team extra time, or take 30 seconds away for a wrong guess.</p>"
+   },
+   {
+    "h2": "Ticking time bomb games",
+    "html": "<ul><li><strong>Defuse the bomb:</strong> answer a set of questions before a <a href=\"?t=300\" data-t=\"300\">5 minute</a> fuse runs out.</li><li><strong>Pass the bomb:</strong> switch to hidden fuse and pass the phone; whoever holds it at the bang is out.</li><li><strong>Hot seat:</strong> one player answers rapid questions for <a href=\"?t=60\" data-t=\"60\">one minute</a> while the team keeps score on the <a href=\"https://passandplaygames.com/tools/score-pad\">score pad</a>.</li></ul>"
+   },
+   {
+    "h2": "Is a time bomb timer OK for kids and classrooms?",
+    "html": "<p>Yes, for most groups. The characters are friendly and nothing looks real. For young or sensitive children, set the sound to soft and switch Motion off in Settings to remove the shaking, or use a seasonal bomb such as the <a href=\"/christmas-timer/\">Christmas</a> ornament.</p>"
+   },
+   {
+    "h2": "Time bombs for every length",
+    "html": "<p>Every common length has its own page, from the <a href=\"/10-second-bomb-timer/\">10 second bomb timer</a> to the <a href=\"/30-minute-bomb-timer/\">30 minute bomb timer</a>. For a stick of dynamite in a desert canyon, try the <a href=\"/dynamite-timer/\">dynamite timer</a>.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Does the time bomb timer tick?",
+    "a": "Yes. It ticks while it counts down, and the ticking speeds up at the halfway point and again in the last 10 seconds. You can set the sound to loud, soft or off."
+   },
+   {
+    "q": "Can I use the time bomb timer for an escape room?",
+    "a": "Yes. Set 30 or 60 minutes, press F for full screen on a TV, and use +30 s or -30 s to reward or penalise the team."
+   },
+   {
+    "q": "Is the explosion realistic?",
+    "a": "No. It is a cartoon BOOM with confetti, and the bombs are friendly characters with faces."
+   },
+   {
+    "q": "What is the longest time bomb I can set?",
+    "a": "Up to 60 minutes. Choose Custom to enter any time from 5 seconds to an hour."
+   }
+  ]
+ },
+ {
+  "slug": "toothbrush-timer",
+  "title": "Toothbrush Timer: 2 Minute Bomb Countdown for Kids",
+  "description": "Free 2 minute toothbrush timer for kids with a Robo Bomb in outer space. Brush each quarter of the mouth for 30 seconds, then enjoy the cartoon BOOM.",
+  "h1": "Toothbrush Timer for Kids: Brush for 2 Minutes",
+  "lede": "This toothbrush timer counts down two minutes with a Robo Bomb in outer space, so kids brush for the full time.",
+  "sections": [
+   {
+    "h2": "Why brush for two minutes?",
+    "html": "<p>Dentists recommend brushing twice a day for two minutes. Most children stop well before that, because two minutes feels long when nothing changes. A bomb that ticks, changes colour and explodes at the end turns the full two minutes into a small game.</p>"
+   },
+   {
+    "h2": "A brushing routine with the bomb",
+    "html": "<ol><li>Press Start and brush the top teeth, left side first, then the right.</li><li>At the halfway point the display turns amber and the ticking speeds up: move to the bottom teeth.</li><li>Brush the bottom left, then the bottom right.</li><li>When the big 5-4-3-2-1 appears, give the tongue a quick brush before the bang.</li></ol><p>That gives each quarter of the mouth about 30 seconds.</p>"
+   },
+   {
+    "h2": "Making brushing fun",
+    "html": "<p>Let your child choose the bomb and the world before each brush. Some children like racing the bomb, others like watching the robot's face go from calm to panic. Either way, they keep brushing until the bang.</p>"
+   },
+   {
+    "h2": "Using the timer in the bathroom",
+    "html": "<p>Prop a phone or tablet on a shelf away from the sink, and set the sound to soft in Settings for early mornings. The screen stays awake while the timer runs, and a tap on the bomb pauses it if you need a break.</p>"
+   },
+   {
+    "h2": "Other routine timers",
+    "html": "<p>The <a href=\"/2-minute-bomb-timer/\">2 minute bomb timer</a> loads the same length with the Classic Bomb, and the <a href=\"/cleanup-timer/\">clean up timer</a> turns tidying the bedroom into a race.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How long should kids brush their teeth?",
+    "a": "Dentists recommend two minutes, twice a day. This page loads exactly two minutes."
+   },
+   {
+    "q": "Can I change the brushing time?",
+    "a": "Yes. Use -30 s or +30 s before you start, or choose Custom for any time. Your dentist may suggest a different routine for very young children."
+   },
+   {
+    "q": "Is the explosion scary for young kids?",
+    "a": "The explosion is a cartoon BOOM with confetti. If your child does not like the noise, set the sound to soft or off, and switch Motion off to stop the shaking."
+   },
+   {
+    "q": "Does the toothbrush timer need an app?",
+    "a": "No. It runs in the browser, works offline after the first visit and can be added to the home screen like an app."
+   }
+  ]
+ },
+ {
+  "slug": "workout-timer",
+  "title": "Workout Timer: Bomb Countdown for Planks and Circuits",
+  "description": "Free workout timer with a dynamite bomb for planks, wall sits and circuit stations. Set 10 seconds to 60 minutes, add 30 s on the fly, full screen.",
+  "h1": "Workout Timer for Planks and Circuits",
+  "lede": "This workout timer counts down planks, holds and circuit stations with a stick of dynamite, starting at one minute.",
+  "sections": [
+   {
+    "h2": "Using the bomb as a workout timer",
+    "html": "<p>The workout timer is a single countdown: set the length of one effort, press Start and work until the dynamite blows. For the next round or the next station, press <strong>Run again</strong>. It does not switch between work and rest by itself, so it suits holds and stations better than fast interval sets.</p>"
+   },
+   {
+    "h2": "Plank timer",
+    "html": "<p>Planks are the most common timed exercise. Tap a time to load it.</p><table><thead><tr><th>Level</th><th>Plank time</th></tr></thead><tbody><tr><td>Beginner</td><td><a href=\"?t=30\" data-t=\"30\">30 seconds</a></td></tr><tr><td>Building up</td><td><a href=\"?t=45\" data-t=\"45\">45 seconds</a></td></tr><tr><td>Comfortable</td><td><a href=\"?t=60\" data-t=\"60\">1 minute</a></td></tr><tr><td>Strong</td><td><a href=\"?t=90\" data-t=\"90\">90 seconds</a></td></tr><tr><td>Challenge</td><td><a href=\"?t=120\" data-t=\"120\">2 minutes</a></td></tr></tbody></table><p>The ticking speeds up in the last 10 seconds, which helps you push through the end of the hold.</p>"
+   },
+   {
+    "h2": "Circuit stations and group classes",
+    "html": "<p>For a circuit, set each station to <a href=\"?t=60\" data-t=\"60\">one minute</a> or <a href=\"?t=90\" data-t=\"90\">90 seconds</a>, put the timer on a TV with <kbd>F</kbd>, and move everyone on at every bang. In a class, let the <a href=\"https://passandplaygames.com/tools/team-picker\">team picker</a> make even groups and <a href=\"https://passandplaygames.com/tools/spin-the-wheel\">spin the wheel</a> choose the next exercise.</p>"
+   },
+   {
+    "h2": "Rest breaks and cool-downs",
+    "html": "<p>Use <a href=\"?t=30\" data-t=\"30\">30 seconds</a> or <a href=\"?t=60\" data-t=\"60\">one minute</a> between sets, and <a href=\"?t=300\" data-t=\"300\">five minutes</a> for a cool-down stretch. Press <kbd>R</kbd> to reset and <kbd>Space</kbd> to start without touching the screen with sweaty hands, if you are on a laptop.</p>"
+   },
+   {
+    "h2": "Other lengths and timers",
+    "html": "<p>Single lengths have their own pages, such as the <a href=\"/45-second-bomb-timer/\">45 second bomb timer</a> and the <a href=\"/1-minute-bomb-timer/\">1 minute bomb timer</a>. The <a href=\"/minute-to-win-it-timer/\">minute to win it timer</a> suits one-minute challenges with a group.</p>"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Is this an interval timer?",
+    "a": "No. It is a single countdown. Press Run again after each round or station; there is no automatic switch between work and rest."
+   },
+   {
+    "q": "How long should I hold a plank?",
+    "a": "Beginners often start at 20 to 30 seconds and build up over time. Stop if your form breaks or you feel pain."
+   },
+   {
+    "q": "Can I add time during a set?",
+    "a": "Yes. Press +30 s while the timer runs to add 30 seconds without stopping the countdown."
+   },
+   {
+    "q": "Can I use the workout timer in a gym class?",
+    "a": "Yes. Show it full screen on a TV or projector, set the sound to loud and move groups on at every bang."
    }
   ]
  },

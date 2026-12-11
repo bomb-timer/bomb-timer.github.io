@@ -205,6 +205,7 @@
   function remaining() { return S.phase === 'running' ? Math.max(0, S.endAt - Date.now()) : S.left; }
   function clearBoom() { clearTimeout(boomTimer); S.booming = false; stage.classList.remove('booming'); $('end').hidden = true; }
   function start() {
+    if (midAuto && S.mode === 'timer') { var sm2 = midOK(); if (sm2) S.chosen = sm2; }
     var fromDone = S.phase === 'done';
     audioInit(); clearBoom(); closeDialogs();
     S.total = S.mode === 'hidden' ? Math.round(S.min * 1000 + Math.random() * (S.max - S.min) * 1000) : S.chosen * 1000;
@@ -242,7 +243,7 @@
     S.total += d; if (S.phase === 'running') S.endAt += d; else S.left = nl;
     render(); fx('onAdjust', delta);
   }
-  function setChosen(sec) { S.chosen = sec; S.mode = 'timer'; save(); if (S.phase !== 'idle') reset(); else { S.total = sec * 1000; S.left = S.total; render(); } }
+  function setChosen(sec) { midAuto = false; S.chosen = sec; S.mode = 'timer'; save(); if (S.phase !== 'idle') reset(); else { S.total = sec * 1000; S.left = S.total; render(); } }
   function setRange(a, b) { S.min = a; S.max = b; S.mode = 'hidden'; save(); if (S.phase !== 'idle') reset(); else render(); }
   function setMode(m) { if (S.mode === m) return; S.mode = m; save(); reset(); }
   function heatOf(left) {
@@ -611,6 +612,18 @@
     if (Date.now() - last < 180000) { promoShownRun = true; return; }
     promoShownRun = true; promoShow();
   }, 1000);
+
+  /* ---------- New Year page: in the last hour before midnight, count down to 12:00 on this device's clock ---------- */
+  var midAuto = cfg.midnight === '1' && !/[?&]t=/.test(location.search);
+  function midOK() { var n = new Date(), m = new Date(n.getTime()); m.setHours(24, 0, 0, 0); var s = Math.round((m - n) / 1000); return s >= MIN && s <= MAX ? s : 0; }
+  if (midAuto) {
+    var sm0 = midOK(); if (sm0) { S.chosen = sm0; S.mode = 'timer'; }
+    setInterval(function () {
+      if (!midAuto || S.phase !== 'idle' || S.mode !== 'timer') return;
+      var s = midOK(); if (!s) return;
+      S.chosen = s; S.total = S.left = s * 1000; render(); hint.textContent = 'Counting down to midnight';
+    }, 1000);
+  }
 
   /* ---------- boot ---------- */
   fx('init', { scene: scene, stage: stage, charEl: bombBtn, worldEl: worldEl, canvas: $('fx'), getState: function () { return { phase: S.phase, mode: S.mode }; } });
