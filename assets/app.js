@@ -21,7 +21,7 @@
 
   /* ---------- locks: Classic Bomb (and the page's own bomb and world) are free; one short ad unlocks one more for 24 hours ---------- */
   var UL = 'bombTimer.unlocks', UNLOCK_MS = 24 * 3600 * 1000;
-  var freeB = { classic: 1 }, freeW = { night: 1, plain: 1 };
+  var freeB = { classic: 1 }, freeW = { night: 1 };
   if (A.CHARS[cfg.bomb]) { freeB[cfg.bomb] = 1; freeW[A.CHARS[cfg.bomb].home] = 1; }
   if (cfg.world && A.WORLDS[cfg.world]) freeW[cfg.world] = 1;
   var unlocks = {}; try { unlocks = JSON.parse(localStorage.getItem(UL) || '{}') || {}; } catch (e) { }
@@ -226,12 +226,12 @@
     $('endSub').textContent = (S.mode === 'hidden' ? 'The fuse was ' : 'That was ') + fmt(S.total / 1000) + '.';
     say("Time's up");
     var c = A.CHARS[S.bomb];
-    if (late) { S.booming = false; render(); fx('boom', { late: true }); $('end').hidden = false; adSlot('adEnd'); return; }
+    if (late) { S.booming = false; render(); fx('boom', { late: true }); $('end').hidden = false; return; }
     S.booming = true; stage.classList.add('booming'); boomSound();
     if (navigator.vibrate) { try { navigator.vibrate([200, 80, 300]); } catch (e) { } }
     render();
     fx('boom', { late: false, colors: c.colors, debris: c.debris || ['rect', 'circle'] });
-    boomTimer = setTimeout(function () { S.booming = false; stage.classList.remove('booming'); $('end').hidden = false; render(); adSlot('adEnd'); $('again').focus({ preventScroll: true }); }, 2200);
+    boomTimer = setTimeout(function () { S.booming = false; stage.classList.remove('booming'); $('end').hidden = false; render(); $('again').focus({ preventScroll: true }); }, 2200);
   }
   function adjust(delta) {
     if (S.mode === 'hidden' || S.phase === 'done') return;
@@ -375,8 +375,8 @@
       wg.appendChild(b);
     });
   }
-  $('pickBomb').addEventListener('click', function () { fillPickers(); openDlg('dlgBomb'); adSlot('adBomb'); });
-  $('pickWorld').addEventListener('click', function () { fillPickers(); openDlg('dlgWorld'); adSlot('adWorld'); });
+  $('pickBomb').addEventListener('click', function () { fillPickers(); openDlg('dlgBomb'); });
+  $('pickWorld').addEventListener('click', function () { fillPickers(); openDlg('dlgWorld'); });
 
   function adSlot(id) { try { if (window.BombAds) window.BombAds.show($(id)); } catch (e) { } }
   function useBomb(id) { var c = A.CHARS[id]; S.bomb = id; if (isOpen('w', c.home)) S.world = c.home; save(); drawWorld(); drawChar(); render(); }

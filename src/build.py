@@ -96,8 +96,7 @@ CHAR_HOME = {"classic": "night", "dynamite": "canyon", "potato": "kitchen", "pum
 ICON["lock"] = "<path d=\"M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6\" /> <path d=\"M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\" /> <path d=\"M8 11v-4a4 4 0 1 1 8 0v4\" />"
 ICON["unlock"] = "<path d=\"M3 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6\" /> <path d=\"M9 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\" /> <path d=\"M13 11v-4a4 4 0 1 1 8 0v4\" />"
 SMARTLINK = "https://araplhn.org/4/08a29fde141c26a74437dd331bf32e92"  # Adsterra Smartlink 32751278
-POPUNDER = '<script data-cfasync="false" src="https://abscloud.org/1/eaa5bd4926480228977aa6039f152924"></script>'  # Adsterra Popunder 32751885, before </head>
-SOCIALBAR = '<script data-cfasync="false" src="https://bauval.org/14/d2aa2291f549c54b795bfa7e5da000a7"></script>'  # Adsterra Social Bar 32751887, before </body>
+# Pop-under and Social Bar units were removed on 2026-12-11 (owner: too interruptive). Only banners + the unlock Smartlink remain.
 # Adsterra banners run eval() and fill a blank iframe with inline script; that iframe inherits this policy,
 # so ad pages must allow 'unsafe-inline' and 'unsafe-eval' or every banner stays empty. Pages without ads stay strict.
 CSP_ADS = ("default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'self' 'unsafe-inline' https:; "
@@ -171,7 +170,6 @@ def app_html(h1, world, bomb):
         <button type="button" class="btn" data-share="copy">{svg("link")}Copy link</button>
         <button type="button" class="btn" data-share="wa">{svg("chat")}WhatsApp</button>
       </div>
-      <div class="ad" id="adEnd" data-ad="mob" data-manual></div>
     </div>
     <noscript><p class="bubble">Turn on JavaScript to run the timer.</p></noscript>
   </div>
@@ -196,9 +194,9 @@ def app_html(h1, world, bomb):
   <p class="toast" id="toast" role="status" hidden></p>
   <div class="flash" aria-hidden="true"></div>
   <dialog id="dlgBomb" aria-labelledby="dlgBombH"><div class="dlg-h"><h2 id="dlgBombH">Choose a bomb</h2>{close_btn()}</div>
-    <div class="dlg-b"><div class="grid" id="charGrid"></div><div class="ad" id="adBomb" data-ad="mob" data-manual></div></div></dialog>
+    <div class="dlg-b"><div class="grid" id="charGrid"></div></div></dialog>
   <dialog id="dlgWorld" aria-labelledby="dlgWorldH"><div class="dlg-h"><h2 id="dlgWorldH">Choose a world</h2>{close_btn()}</div>
-    <div class="dlg-b"><div class="grid" id="worldGrid"></div><div class="ad" id="adWorld" data-ad="mob" data-manual></div></div></dialog>
+    <div class="dlg-b"><div class="grid" id="worldGrid"></div></div></dialog>
   <dialog id="dlgUnlock" aria-labelledby="dlgUnlockH"><div class="dlg-h"><h2 id="dlgUnlockH">Unlock</h2>{close_btn()}</div>
     <div class="dlg-b unl"><div class="unl-prev" id="unlPrev" aria-hidden="true"></div>
       <p class="unl-s" id="unlSub"></p>
@@ -279,7 +277,6 @@ def head(p, cfg, css, extra_ld):
 <link rel="manifest" href="/manifest.webmanifest">
 <script src="/assets/clarity.js" async></script>
 {lds}<style>{css}</style>
-{POPUNDER if (p["slug"] or "home") not in ADS_OFF else ""}
 </head>"""
 
 
@@ -387,7 +384,6 @@ def page_html(p, css, vers):
 {lengths if not slug else ""}
 {faqs}
 {acts}
-{'<div class="ad" data-ad="native"></div>' if ads_on else ""}
 </article>"""
     if is_tool:
         bomb = cfg.get("bomb", "classic")
@@ -404,8 +400,7 @@ def page_html(p, css, vers):
 </div>
 </main>
 {footer()}
-{scripts}
-{SOCIALBAR if ads_on else ""}"""
+{scripts}"""
     else:
         body = f"""<a class="skip" href="#main">Skip to content</a>
 {site_header()}
@@ -414,8 +409,7 @@ def page_html(p, css, vers):
 {article}
 </div></main>
 {footer()}
-{f'<script src="/assets/ads.js?v={vers["ads.js"]}" defer></script>' if ads_on else ""}
-{SOCIALBAR if ads_on else ""}"""
+{f'<script src="/assets/ads.js?v={vers["ads.js"]}" defer></script>' if ads_on else ""}"""
     return head(p, cfg, css, ld) + f"""
 <body {data}>
 {body}
