@@ -233,4 +233,5 @@
   };
 
   root.BombWorlds = W;
+  root.BombWorldsKit = { P: P, vgrad: vgrad, rgrad: rgrad, rng: rng, dots: dots, spot: spot, O: O, INK: INK };
 })(typeof window !== 'undefined' ? window : globalThis);

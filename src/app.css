@@ -436,3 +436,29 @@ footer .navlbl{font-weight:800;opacity:.85}
 .usedb,.freeb{position:absolute;top:6px;left:6px;padding:4px 8px;border-radius:999px;font:900 11px/1 var(--text);pointer-events:none}
 .usedb{background:var(--ink);color:#fff;box-shadow:0 0 0 2px #fff}
 .freeb{background:#DDF7EC;color:#0E6B4A;border:2px solid #0E6B4A}
+
+/* themed worlds */
+.scene[data-world=newyear]{--sky1:#0B0A2E;--sky2:#2E1A4F}.scene[data-world=gameroom]{--sky1:#2B1F4A;--sky2:#5A3A2A}.scene[data-world=gym]{--sky1:#DDE7F2;--sky2:#3A4A5E}
+.scene[data-world=bathroom]{--sky1:#DFF7F5;--sky2:#7CC7E8}.scene[data-world=lab]{--sky1:#08252E;--sky2:#1B2A30}
+/* sounds */
+.pc-th.pc-s{background:radial-gradient(circle at 50% 38%,#E8F7FF 0,#A5D8FF 75%)}
+.pc-th.pc-s img{height:46px}
+@media (max-width:640px){#pickSound{display:none}}
+.pk-tabs{grid-template-columns:repeat(3,1fr);width:min(100%,360px)}
+.sgrid{display:grid;gap:10px}
+.spick{display:grid;grid-template-columns:44px 1fr auto auto;align-items:center;gap:10px;padding:10px 12px;background:#fff;border:3px solid var(--ink);border-bottom-width:6px;border-radius:16px}
+.spick.on{background:var(--spark)}
+.spick.locked img{filter:grayscale(.5)}
+.sp-t{display:grid;gap:2px;line-height:1.2}
+.sp-t b{font-weight:900}
+.sp-t small{font-size:13px;font-weight:700;color:#4A4672}
+.sp-play{width:42px;height:42px;border-radius:50%;border:3px solid var(--ink);background:#fff;color:var(--ink);font-size:16px;padding:0}
+.sp-play:hover{background:var(--spark)}
+.sp-use{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 12px;border-radius:999px;border:3px solid var(--ink);background:var(--ink);color:#fff;font-weight:900;font-size:13px;white-space:nowrap}
+.sp-use .ic{width:14px;height:14px}
+.spick.on .sp-use{background:#fff;color:var(--ink)}
+.spick:not(.locked):not(.on) .sp-use{background:#fff;color:var(--ink)}
+.spick:not(.locked):not(.on) .sp-use:hover{background:var(--spark)}
+@media (max-width:430px){.spick{grid-template-columns:36px 1fr auto;}.spick img{width:36px;height:36px}.sp-use{grid-column:2/4;justify-self:start}}
+.btn.sm{min-height:38px;font-size:14px;padding:0 12px;border-bottom-width:4px}
+.unl-snd{display:block;margin:0 auto}

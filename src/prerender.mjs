@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-for (const f of ['assets/art-legacy.js', 'assets/worlds.js', 'assets/art.js']) {
+for (const f of ['assets/art-legacy.js', 'assets/art-themes.js', 'assets/worlds.js', 'assets/worlds-themes.js', 'assets/art.js']) {
   const p = path.join(root, f);
   if (fs.existsSync(p)) new Function(fs.readFileSync(p, 'utf8'))();
 }

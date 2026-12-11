@@ -14,9 +14,9 @@ PNP = "https://passandplaygames.com"
 TODAY = datetime.date.today().isoformat()
 AUTHOR = "Dhaval Patel"
 ORG_ID = PNP + "/#organization"
-SCRIPTS = ["vendor/gsap.min.js", "vendor/confetti.browser.js", "art-legacy.js", "worlds.js", "art.js", "fx.js", "ads.js", "app.js"]
-CHAR_NAMES = [("classic", "Classic Bomb"), ("dynamite", "Dynamite"), ("potato", "Hot Potato"), ("pumpkin", "Pumpkin"), ("ornament", "Ornament"), ("cherry", "Cherry Bomb"), ("robo", "Robo Bomb"), ("beach", "Beach Ball")]
-WORLD_NAMES = [("night", "Night"), ("classroom", "Classroom"), ("space", "Outer Space"), ("kitchen", "Kitchen"), ("haunted", "Haunted House"), ("snowy", "Snowy Village"), ("party", "Party"), ("beach", "Beach"), ("canyon", "Desert Canyon"), ("plain", "Plain")]
+SCRIPTS = ["vendor/gsap.min.js", "vendor/confetti.browser.js", "art-legacy.js", "art-themes.js", "worlds.js", "worlds-themes.js", "art.js", "fx.js", "ads.js", "app.js"]
+CHAR_NAMES = [("classic", "Classic Bomb"), ("dynamite", "Dynamite"), ("potato", "Hot Potato"), ("pumpkin", "Pumpkin"), ("ornament", "Ornament"), ("cherry", "Cherry Bomb"), ("robo", "Robo Bomb"), ("beach", "Beach Ball"), ("disco", "Disco Ball"), ("dice", "Dice Bomb"), ("snowball", "Snowball"), ("egg", "Egg Bomb"), ("clock", "Alarm Clock"), ("tooth", "Tooth Bomb"), ("kettlebell", "Kettlebell")]
+WORLD_NAMES = [("night", "Night"), ("classroom", "Classroom"), ("space", "Outer Space"), ("kitchen", "Kitchen"), ("haunted", "Haunted House"), ("snowy", "Snowy Village"), ("party", "Party"), ("beach", "Beach"), ("canyon", "Desert Canyon"), ("plain", "Plain"), ("newyear", "Midnight Fireworks"), ("gameroom", "Game Night"), ("gym", "Gym"), ("bathroom", "Bathroom"), ("lab", "Secret Lab")]
 INDEXNOW_KEY = "6f1c2b9e8d4a47f3b5e0c7a9d2f81e64"
 
 LENGTHS = [(10, "10 sec"), (15, "15 sec"), (30, "30 sec"), (45, "45 sec"), (60, "1 min"), (120, "2 min"), (180, "3 min"),
@@ -39,19 +39,19 @@ ACTIVITIES = [
     ("cleanup-timer", "Clean up", dict(t=300, bomb="classic", world="classroom", force=1)),
     ("quiz-timer", "Quiz", dict(t=30)),
     ("transition-timer", "Transition", dict(t=120)),
-    ("minute-to-win-it-timer", "Minute to Win It", dict(t=60, bomb="cherry", world="party", force=1)),
-    ("halloween-timer", "Halloween", dict(t=300, bomb="pumpkin", world="haunted", force=1)),
-    ("christmas-timer", "Christmas", dict(t=300, bomb="ornament", world="snowy", force=1)),
-    ("new-years-countdown-timer", "New Year countdown", dict(t=60, bomb="cherry", world="party", force=1, midnight=1)),
-    ("game-timer", "Game", dict(t=60, bomb="robo", world="space", force=1)),
-    ("party-timer", "Party", dict(t=60, bomb="beach", world="party", force=1)),
-    ("summer-timer", "Summer", dict(t=300, bomb="beach", world="beach", force=1)),
-    ("winter-timer", "Winter", dict(t=300, bomb="classic", world="snowy", force=1)),
-    ("kitchen-timer", "Kitchen", dict(t=600, bomb="potato", world="kitchen", force=1)),
-    ("egg-timer", "Egg", dict(t=360, bomb="classic", world="kitchen", force=1)),
-    ("time-bomb-timer", "Time bomb", dict(t=600, bomb="classic", world="night", force=1)),
-    ("toothbrush-timer", "Toothbrush", dict(t=120, bomb="robo", world="space", force=1)),
-    ("workout-timer", "Workout", dict(t=60, bomb="dynamite", world="canyon", force=1)),
+    ("minute-to-win-it-timer", "Minute to Win It", dict(t=60, bomb="cherry", world="party", sound="party", force=1)),
+    ("halloween-timer", "Halloween", dict(t=300, bomb="pumpkin", world="haunted", sound="spooky", force=1)),
+    ("christmas-timer", "Christmas", dict(t=300, bomb="ornament", world="snowy", sound="bells", force=1)),
+    ("new-years-countdown-timer", "New Year countdown", dict(t=60, bomb="disco", world="newyear", sound="party", force=1, midnight=1)),
+    ("game-timer", "Game", dict(t=60, bomb="dice", world="gameroom", sound="arcade", force=1)),
+    ("party-timer", "Party", dict(t=60, bomb="beach", world="party", sound="party", force=1)),
+    ("summer-timer", "Summer", dict(t=300, bomb="beach", world="beach", sound="bubbles", force=1)),
+    ("winter-timer", "Winter", dict(t=300, bomb="snowball", world="snowy", sound="bells", force=1)),
+    ("kitchen-timer", "Kitchen", dict(t=600, bomb="potato", world="kitchen", sound="kitchen", force=1)),
+    ("egg-timer", "Egg", dict(t=360, bomb="egg", world="kitchen", sound="kitchen", force=1)),
+    ("time-bomb-timer", "Time bomb", dict(t=600, bomb="clock", world="lab", sound="digital", force=1)),
+    ("toothbrush-timer", "Toothbrush", dict(t=120, bomb="tooth", world="bathroom", sound="bubbles", force=1)),
+    ("workout-timer", "Workout", dict(t=60, bomb="kettlebell", world="gym", sound="whistle", force=1)),
 ]
 INFO = {"faq": "FAQ", "about": "About", "contact": "Contact", "privacy": "Privacy", "terms": "Terms"}
 
@@ -62,7 +62,7 @@ for slug, _, c in ACTIVITIES:
     CONFIG[slug] = c
 
 FEATURES = ["Preset and custom countdown times from 5 seconds to 60 minutes", "Hidden random fuse mode for hot potato and pass-the-bomb games",
-            "8 cartoon bomb characters whose faces go from calm to panic", "10 animated backgrounds", "Ticking that speeds up at halfway and in the last 10 seconds",
+            "15 cartoon bomb characters whose faces go from calm to panic", "15 animated backgrounds", "9 sound themes, from classic ticking to jingle bells", "Ticking that speeds up at halfway and in the last 10 seconds",
             "A big 5-4-3-2-1 countdown and a cartoon explosion with sound", "Full screen with buttons that hide while the timer runs",
             "Keyboard shortcuts: Space, R and F", "Share links that carry the time, bomb and background", "Works offline and can be added to the home screen"]
 SAME_AS = ["https://github.com/Pass-And-Play-Games", "https://bsky.app/profile/passandplaygames.bsky.social",
@@ -100,7 +100,7 @@ ICON = {  # Tabler Icons 3.53.0 (MIT), outline
     "fs": "<path d=\"M4 8v-2a2 2 0 0 1 2 -2h2\" /> <path d=\"M4 16v2a2 2 0 0 0 2 2h2\" /> <path d=\"M16 4h2a2 2 0 0 1 2 2v2\" /> <path d=\"M16 20h2a2 2 0 0 0 2 -2v-2\" />",
     "down": "<path d=\"M6 9l6 6l6 -6\" />",
 }
-CHAR_HOME = {"classic": "night", "dynamite": "canyon", "potato": "kitchen", "pumpkin": "haunted", "ornament": "snowy", "cherry": "party", "robo": "space", "beach": "beach"}
+CHAR_HOME = {"classic": "night", "dynamite": "canyon", "potato": "kitchen", "pumpkin": "haunted", "ornament": "snowy", "cherry": "party", "robo": "space", "beach": "beach", "disco": "newyear", "dice": "gameroom", "snowball": "snowy", "egg": "kitchen", "clock": "lab", "tooth": "bathroom", "kettlebell": "gym"}
 
 
 ICON["lock"] = "<path d=\"M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6\" /> <path d=\"M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\" /> <path d=\"M8 11v-4a4 4 0 1 1 8 0v4\" />"
@@ -184,6 +184,7 @@ def app_html(h1, world, bomb):
     <div class="side r">
       <button type="button" class="pickcard nudge" id="pickBomb" aria-label="Choose a bomb ({len(CHAR_NAMES)} bombs)"><span class="pc-th"><img id="pcBombImg" src="/assets/pre/char-{bomb}.webp" alt="" width="64" height="70"></span><span class="pc-l" aria-hidden="true">Bombs</span><span class="pc-badge" aria-hidden="true">+{len(CHAR_NAMES) - 1}</span></button>
       <button type="button" class="pickcard nudge" id="pickWorld" aria-label="Choose a world ({len(WORLD_NAMES)} worlds)"><span class="pc-th pc-w"><img id="pcWorldImg" src="/assets/pre/world-{world}.svg" alt="" width="96" height="54"></span><span class="pc-l" aria-hidden="true">Worlds</span><span class="pc-badge" aria-hidden="true">+{len(WORLD_NAMES) - 1}</span></button>
+      <button type="button" class="pickcard nudge" id="pickSound" aria-label="Choose a bomb sound (9 sounds)"><span class="pc-th pc-s"><img id="pcSoundImg" src="/assets/props/bomb.svg" alt="" width="52" height="52"></span><span class="pc-l" aria-hidden="true">Sounds</span><span class="pc-badge" aria-hidden="true">+8</span></button>
     </div>
     <div class="end" id="end" hidden>
       <p class="end-t">BOOM! Time&#39;s up</p>
@@ -222,13 +223,17 @@ def app_html(h1, world, bomb):
   <p class="toast" id="toast" role="status" hidden></p>
   <div class="flash" aria-hidden="true"></div>
   <dialog id="dlgBomb" class="picker" aria-labelledby="dlgBombH"><div class="dlg-h"><h2 id="dlgBombH">Choose a bomb</h2>{close_btn()}</div>
-    <div class="pk-top"><div class="pk-tabs" role="group" aria-label="Pick"><button type="button" aria-pressed="true">Bombs</button><button type="button" data-switch="dlgWorld" aria-pressed="false">Worlds</button></div>
+    <div class="pk-top"><div class="pk-tabs" role="group" aria-label="Pick"><button type="button" aria-pressed="true">Bombs</button><button type="button" data-switch="dlgWorld" aria-pressed="false">Worlds</button><button type="button" data-switch="dlgSound" aria-pressed="false">Sounds</button></div>
       <p class="pk-note">Classic Bomb is free. Tap a locked bomb to unlock it for 24 hours.</p></div>
     <div class="dlg-b"><div class="grid" id="charGrid"></div></div></dialog>
   <dialog id="dlgWorld" class="picker" aria-labelledby="dlgWorldH"><div class="dlg-h"><h2 id="dlgWorldH">Choose a world</h2>{close_btn()}</div>
-    <div class="pk-top"><div class="pk-tabs" role="group" aria-label="Pick"><button type="button" data-switch="dlgBomb" aria-pressed="false">Bombs</button><button type="button" aria-pressed="true">Worlds</button></div>
+    <div class="pk-top"><div class="pk-tabs" role="group" aria-label="Pick"><button type="button" data-switch="dlgBomb" aria-pressed="false">Bombs</button><button type="button" aria-pressed="true">Worlds</button><button type="button" data-switch="dlgSound" aria-pressed="false">Sounds</button></div>
       <p class="pk-note">Night is free. Tap a locked world to unlock it for 24 hours.</p></div>
     <div class="dlg-b"><div class="grid" id="worldGrid"></div></div></dialog>
+  <dialog id="dlgSound" class="picker" aria-labelledby="dlgSoundH"><div class="dlg-h"><h2 id="dlgSoundH">Choose a bomb sound</h2>{close_btn()}</div>
+    <div class="pk-top"><div class="pk-tabs" role="group" aria-label="Pick"><button type="button" data-switch="dlgBomb" aria-pressed="false">Bombs</button><button type="button" data-switch="dlgWorld" aria-pressed="false">Worlds</button><button type="button" aria-pressed="true">Sounds</button></div>
+      <p class="pk-note">Classic is free. Press ▶ to hear a sound; tap Unlock to use it for 24 hours.</p></div>
+    <div class="dlg-b"><div class="sgrid" id="soundGrid"></div></div></dialog>
   <dialog id="dlgUnlock" aria-labelledby="dlgUnlockH"><div class="dlg-h"><h2 id="dlgUnlockH">Unlock</h2>{close_btn()}</div>
     <div class="dlg-b unl"><div class="unl-prev" id="unlPrev" aria-hidden="true"></div>
       <p class="unl-s" id="unlSub"></p>
@@ -261,6 +266,7 @@ def app_html(h1, world, bomb):
       <div class="setrow" id="rowAuto"><span>Full screen on start</span><button type="button" class="sw" role="switch" id="swAuto" aria-checked="false" aria-label="Full screen on start"></button></div>
       <div class="setrow"><span>Motion<small>Off: no shaking, still backgrounds, no flying pieces</small></span><button type="button" class="sw" role="switch" id="swMotion" aria-checked="true" aria-label="Motion"></button></div>
       <div class="setrow"><span>Hide buttons while running<small>They come back when you move the mouse, tap or press a key</small></span><button type="button" class="sw" role="switch" id="swHide" aria-checked="true" aria-label="Hide buttons while running"></button></div>
+      <div class="setrow"><span>Bomb sound<small>Ticks and the explosion, themed for each page</small></span><button type="button" class="btn sm" id="packBtn">Classic</button></div>
       <div class="setrow"><span>Game night tips<small>A small card with a free Pass and Play tool while long timers run</small></span><button type="button" class="sw" role="switch" id="swTips" aria-checked="true" aria-label="Game night tips"></button></div>
       <div class="setrow"><span>Lite mode<small>Fewer pieces for older devices</small></span><div class="seg" id="segLite" role="group" aria-label="Lite mode"><button type="button" data-v="auto">Auto</button><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div></div>
       <div class="setrow"><span>Add to home screen<small id="installTip">On iPhone: Share, then Add to Home Screen. Works offline after the first visit.</small></span><button type="button" class="btn" id="installBtn" hidden>Install</button></div>
@@ -388,6 +394,8 @@ def page_html(p, css, vers):
         data = " ".join(f'data-{k}="{v}"' for k, v in attrs.items() if v != "")
         if cfg.get("force"):
             data += ' data-force="1"'
+        if cfg.get("sound"):
+            data += f' data-sound="{cfg["sound"]}"'
         if cfg.get("midnight"):
             data += ' data-midnight="1"'
         if cfg.get("keep"):
@@ -552,7 +560,7 @@ def main():
 
     by = {p["slug"]: p for p in pages}
     llms = [f"# Bomb Timer\n\n> A free online bomb timer at {SITE}/ by Pass and Play Games. A cartoon bomb with a burning fuse counts down any time from 5 seconds to 60 minutes and explodes with sound at zero. Hidden fuse mode picks a random secret time for pass-the-bomb and hot potato games.\n",
-            "Key facts:\n- Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad. Ads appear below the timer. English only.\n- 8 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball) and 10 animated backgrounds.\n- Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.\n- Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.\n- Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed, other languages.\n",
+            "Key facts:\n- Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad. Ads appear below the timer. English only.\n- 15 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball, Disco Ball, Dice Bomb, Snowball, Egg Bomb, Alarm Clock, Tooth Bomb, Kettlebell), 15 animated backgrounds and 9 sound themes.\n- Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.\n- Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.\n- Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed, other languages.\n",
             "## Timer lengths"] + [f"- [{by[length_slug(s)]['h1']}]({url_of(length_slug(s))})" for s, _ in LENGTHS if length_slug(s) in by] + \
            ["", "## Themed and activity timers"] + [f"- [{by[s]['h1']}]({url_of(s)})" for s, _, _ in ACTIVITIES if s in by] + \
            ["", "## Help", f"- [FAQ]({SITE}/faq/)", f"- [About]({SITE}/about/)", "", "## Related",

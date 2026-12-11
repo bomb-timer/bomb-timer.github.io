@@ -89,7 +89,7 @@ function scene(kind, W, H) {
     const big = H * 0.86, sm = H * 0.40;
     s += `<div class="burst" style="left:${W*0.035}px;top:${H*0.06}px;width:${H*0.3}px;height:${H*0.3}px"></div><div class="boom" style="left:${W*0.052}px;top:${H*0.155}px;font-size:${H*0.075}px">BOOM!</div>`;
     s += `<div class="ttl" style="left:${W*0.05}px;top:${H*0.36}px;font-size:${H*0.2}px">Bomb<br>Timer</div>`;
-    s += `<div class="sub" style="left:${W*0.05}px;top:${H*0.8}px;font-size:${H*0.046}px;padding:${H*0.016}px ${H*0.036}px">Free online countdown · 8 bombs</div>`;
+    s += `<div class="sub" style="left:${W*0.05}px;top:${H*0.8}px;font-size:${H*0.046}px;padding:${H*0.016}px ${H*0.036}px">Free online countdown · 15 bombs</div>`;
     s += C('ornament', W*0.425, H*0.03, sm, -10, 1, '1:00') + C('robo', W*0.83, H*0.02, sm, 9, 1, '2:00') + C('cherry', W*0.84, H*0.55, sm*0.95, 7, 4, '0:10') + C('pumpkin', W*0.475, H*0.57, sm*0.9, -6, 1, '5:00');
     s += C('classic', W*0.53, H*0.09, big, 0, 3, '0:30');
   }

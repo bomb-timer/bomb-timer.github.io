@@ -14,18 +14,32 @@
 
   var S = {
     mode: cfg.mode === 'hidden' ? 'hidden' : 'timer', chosen: clampInt(+cfg.t, 30), min: 20, max: 60,
-    bomb: A.CHARS[cfg.bomb] ? cfg.bomb : 'classic', world: null, sound: 'loud', motion: !reduce, lite: 'auto', autoFs: false, autoHide: true, tips: true,
+    bomb: A.CHARS[cfg.bomb] ? cfg.bomb : 'classic', world: null, sound: 'loud', motion: !reduce, lite: 'auto', autoFs: false, autoHide: true, tips: true, pack: 'classic',
     phase: 'idle', booming: false, total: 0, endAt: 0, left: 0, lastTick: -1, lastSec: -1, heat: null
   };
   if (cfg.min && cfg.max) { S.min = +cfg.min; S.max = +cfg.max; }
 
   /* ---------- locks: Classic Bomb (and the page's own bomb and world) are free; one short ad unlocks one more for 24 hours ---------- */
   var UL = 'bombTimer.unlocks', UNLOCK_MS = 24 * 3600 * 1000;
-  var freeB = { classic: 1 }, freeW = { night: 1 };
+  var PACK_ORDER = ['classic', 'digital', 'kitchen', 'party', 'bells', 'spooky', 'arcade', 'whistle', 'bubbles'];
+  var PACK_INFO = {
+    classic: { name: 'Classic', icon: 'bomb', line: 'Tick tock and a big BOOM' },
+    digital: { name: 'Digital', icon: 'robot', line: 'Beeps and an electric zap' },
+    kitchen: { name: 'Kitchen ding', icon: 'cooking', line: 'Wood-block ticks and a ding ding ding' },
+    party: { name: 'Party popper', icon: 'party-popper', line: 'Claps, a party horn and confetti pops' },
+    bells: { name: 'Jingle bells', icon: 'bell', line: 'Sleigh-bell ticks and a chime' },
+    spooky: { name: 'Spooky', icon: 'ghost', line: 'Creaky knocks and a ghostly wail' },
+    arcade: { name: 'Arcade', icon: 'video-game', line: '8-bit blips and a pixel explosion' },
+    whistle: { name: 'Coach whistle', icon: 'stopwatch', line: 'Beeps and a referee whistle' },
+    bubbles: { name: 'Bubbles', icon: 'bubbles', line: 'Water drops and popping bubbles' }
+  };
+  if (PACK_ORDER.indexOf(cfg.sound) >= 0) S.pack = cfg.sound;
+  var freeB = { classic: 1 }, freeW = { night: 1 }, freeS = { classic: 1 };
+  if (PACK_ORDER.indexOf(cfg.sound) >= 0) freeS[cfg.sound] = 1;
   if (A.CHARS[cfg.bomb]) { freeB[cfg.bomb] = 1; freeW[A.CHARS[cfg.bomb].home] = 1; }
   if (cfg.world && A.WORLDS[cfg.world]) freeW[cfg.world] = 1;
   var unlocks = {}; try { unlocks = JSON.parse(localStorage.getItem(UL) || '{}') || {}; } catch (e) { }
-  function isOpen(kind, id) { return !!(kind === 'b' ? freeB : freeW)[id] || (unlocks[kind + ':' + id] || 0) > Date.now(); }
+  function isOpen(kind, id) { return !!(kind === 'b' ? freeB : kind === 'w' ? freeW : freeS)[id] || (unlocks[kind + ':' + id] || 0) > Date.now(); }
   function grant(kind, id) { unlocks[kind + ':' + id] = Date.now() + UNLOCK_MS; try { localStorage.setItem(UL, JSON.stringify(unlocks)); } catch (e) { } }
   var ICON_LOCK = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" /> <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /> <path d="M8 11v-4a4 4 0 1 1 8 0v4" /></svg>';
 
@@ -52,6 +66,7 @@
       S.autoFs = !!d.autoFs;
       if (typeof d.autoHide === 'boolean') S.autoHide = d.autoHide;
       if (typeof d.tips === 'boolean') S.tips = d.tips;
+      if (!cfg.force && PACK_ORDER.indexOf(d.pack) >= 0) S.pack = d.pack;
       if (!cfg.force) { if (A.CHARS[d.bomb]) S.bomb = d.bomb; if (A.WORLDS[d.world]) S.world = d.world; }
     }
     if (cfg.force && A.WORLDS[cfg.world]) S.world = cfg.world;
@@ -67,9 +82,10 @@
     /* an unlock that ran out falls back to a free bomb and world */
     if (!isOpen('b', S.bomb)) { S.bomb = A.CHARS[cfg.bomb] ? cfg.bomb : 'classic'; S.world = null; }
     if (!S.world || !isOpen('w', S.world)) S.world = isOpen('w', A.CHARS[S.bomb].home) ? A.CHARS[S.bomb].home : 'night';
+    if (!isOpen('s', S.pack)) S.pack = freeS[cfg.sound] ? cfg.sound : 'classic';
   })();
   function save() {
-    try { localStorage.setItem(LS, JSON.stringify({ mode: S.mode, t: S.chosen, min: S.min, max: S.max, sound: S.sound, motion: S.motion, lite: S.lite, autoFs: S.autoFs, autoHide: S.autoHide, tips: S.tips, bomb: S.bomb, world: S.world })); } catch (e) { }
+    try { localStorage.setItem(LS, JSON.stringify({ mode: S.mode, t: S.chosen, min: S.min, max: S.max, sound: S.sound, motion: S.motion, lite: S.lite, autoFs: S.autoFs, autoHide: S.autoHide, tips: S.tips, pack: S.pack, bomb: S.bomb, world: S.world })); } catch (e) { }
   }
   function liteOn() {
     if (S.lite === 'on') return true; if (S.lite === 'off') return false;
@@ -155,7 +171,9 @@
     gn.gain.setValueAtTime(0.0001, t); gn.gain.exponentialRampToValueAtTime(vol, t + 0.005); gn.gain.exponentialRampToValueAtTime(0.0001, t + len);
     o.connect(gn); gn.connect(master); o.start(t); o.stop(t + len + 0.02);
   }
-  function tickSound(h) { beep(h === 'hot' ? 1568 : h === 'mid' ? 1175 : 880, 0.07, 0.2); }
+  function classicTick(h) { beep(h === 'hot' ? 1568 : h === 'mid' ? 1175 : 880, 0.07, 0.2); }
+  function tickSound(h) { (PACKS[S.pack] || PACKS.classic).tick(h); }
+  function boomSound() { (PACKS[S.pack] || PACKS.classic).boom(); }
   function noiseBuf(sec) {
     var len = Math.floor(ac.sampleRate * sec), buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0);
     for (var i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
@@ -171,7 +189,7 @@
       sizzle = n;
     } else if (!on && sizzle) { try { sizzle.stop(); } catch (e) { } sizzle = null; }
   }
-  function boomSound() {
+  function classicBoom() {
     if (!ac || S.sound === 'off') return;
     var low = A.CHARS[S.bomb].boom || ({ potato: 0.8, pumpkin: 0.9, robo: 1.25, beach: 1.3, cherry: 1.15 }[S.bomb] || 1);
     var t = ac.currentTime, n = ac.createBufferSource(); n.buffer = noiseBuf(2.2);
@@ -187,6 +205,60 @@
       var cg = ac.createGain(), at = t + 0.25 + Math.random() * 0.9; cg.gain.setValueAtTime(0.25, at); cg.gain.exponentialRampToValueAtTime(0.001, at + 0.05);
       c.connect(cg); cg.connect(master); c.start(at); c.stop(at + 0.06);
     }
+  }
+
+  /* ---------- sound packs: synthesised in the browser, nothing to download ---------- */
+  function tone(f, at, len, vol, type, f2) {
+    if (!ac || S.sound === 'off') return;
+    var t = ac.currentTime + (at || 0), o = ac.createOscillator(), g = ac.createGain();
+    o.type = type || 'sine'; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + len);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+    o.connect(g); g.connect(master); o.start(t); o.stop(t + len + 0.03);
+  }
+  function hiss(at, len, vol, type, freq, q) {
+    if (!ac || S.sound === 'off') return;
+    var t = ac.currentTime + (at || 0), n = ac.createBufferSource(); n.buffer = noiseBuf(len + 0.05);
+    var f = ac.createBiquadFilter(); f.type = type || 'bandpass'; f.frequency.value = freq || 3000; f.Q.value = q || 1;
+    var g = ac.createGain(); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+    n.connect(f); f.connect(g); g.connect(master); n.start(t); n.stop(t + len + 0.05);
+  }
+  function thud(at, f0, len, vol) { tone(f0, at, len, vol, 'sine', 30); hiss(at, len * 0.8, vol * 0.6, 'lowpass', 900, 0.7); }
+  function warble(at, base, len, rate, depth, vol, f2) {
+    if (!ac || S.sound === 'off') return;
+    var t = ac.currentTime + at, o = ac.createOscillator(), l = ac.createOscillator(), lg = ac.createGain(), g = ac.createGain();
+    o.type = 'sine'; o.frequency.setValueAtTime(base, t); if (f2) { o.frequency.linearRampToValueAtTime(f2[0], t + len * 0.35); o.frequency.linearRampToValueAtTime(f2[1], t + len); }
+    l.frequency.value = rate; lg.gain.value = depth; l.connect(lg); lg.connect(o.frequency);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.03); g.gain.setValueAtTime(vol, t + len * 0.8); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+    o.connect(g); g.connect(master); o.start(t); l.start(t); o.stop(t + len + 0.03); l.stop(t + len + 0.03);
+  }
+  function HZ(h, a, b, c) { return h === 'hot' ? c : h === 'mid' ? b : a; }
+  var PACKS = {
+    classic: { tick: classicTick, boom: classicBoom },
+    digital: { tick: function (h) { tone(HZ(h, 1319, 1661, 2093), 0, 0.05, 0.14, 'square'); },
+      boom: function () { tone(1400, 0, 0.9, 0.25, 'sawtooth', 60); for (var i = 0; i < 4; i++) tone(2400 - i * 400, 0.15 + i * 0.12, 0.1, 0.1, 'square', 300); thud(0, 90, 0.9, 0.7); } },
+    kitchen: { tick: function (h) { tone(HZ(h, 820, 950, 1100), 0, 0.05, 0.35, 'sine', 500); hiss(0, 0.02, 0.12, 'highpass', 4000); },
+      boom: function () { thud(0, 140, 0.4, 0.5); [0.3, 0.75, 1.2].forEach(function (a) { tone(1568, a, 1.1, 0.35, 'sine'); tone(3136, a, 0.6, 0.08, 'sine'); tone(4704, a, 0.3, 0.03, 'sine'); }); } },
+    party: { tick: function (h) { hiss(0, 0.05, HZ(h, 0.25, 0.32, 0.4), 'bandpass', 1400, 0.8); hiss(0.012, 0.05, 0.2, 'bandpass', 2200, 0.8); },
+      boom: function () { thud(0, 120, 0.7, 0.7); tone(300, 0.15, 0.7, 0.2, 'sawtooth', 460); tone(304, 0.15, 0.7, 0.1, 'square', 466); for (var i = 0; i < 12; i++) hiss(0.3 + Math.random() * 1.1, 0.05, 0.3, 'bandpass', 2000 + Math.random() * 3000, 1.5); } },
+    bells: { tick: function (h) { hiss(0, 0.1, HZ(h, 0.1, 0.13, 0.17), 'highpass', 7000, 0.7); tone(HZ(h, 2093, 2349, 2637), 0, 0.12, 0.05, 'triangle'); },
+      boom: function () { thud(0, 110, 0.6, 0.6); [1047, 1319, 1568, 2093].forEach(function (f, i) { tone(f, 0.2 + i * 0.16, 1.4, 0.25, 'sine'); tone(f * 2.01, 0.2 + i * 0.16, 0.6, 0.06, 'sine'); }); for (var j = 0; j < 6; j++) hiss(0.2 + j * 0.12, 0.12, 0.12, 'highpass', 7500); } },
+    spooky: { tick: function (h) { tone(HZ(h, 150, 180, 220), 0, 0.14, 0.45, 'sine', 80); },
+      boom: function () { thud(0, 70, 1.4, 0.9); warble(0.3, 320, 1.8, 6, 18, 0.25, [620, 260]); } },
+    arcade: { tick: function (h) { var f = HZ(h, 988, 1319, 1760); tone(f, 0, 0.06, 0.12, 'square', f * 1.5); },
+      boom: function () { [880, 740, 622, 523, 440, 370, 311, 262, 220, 185].forEach(function (f, i) { tone(f, i * 0.06, 0.07, 0.15, 'square'); }); hiss(0, 0.9, 0.5, 'lowpass', 1200, 0.5); thud(0.05, 100, 0.6, 0.5); } },
+    whistle: { tick: function (h) { tone(HZ(h, 1000, 1200, 1400), 0, 0.06, 0.16, 'sine'); },
+      boom: function () { warble(0, 2900, 0.2, 32, 140, 0.28); warble(0.3, 2900, 0.65, 32, 140, 0.28); thud(1.0, 120, 0.6, 0.6); } },
+    bubbles: { tick: function (h) { tone(HZ(h, 500, 650, 800), 0, 0.08, 0.28, 'sine', HZ(h, 1400, 1700, 2000)); },
+      boom: function () { thud(0, 150, 0.4, 0.5); for (var i = 0; i < 14; i++) { var f = 300 + Math.random() * 500; tone(f, 0.15 + Math.random() * 1.1, 0.07, 0.25, 'sine', f * 3); } } }
+  };
+  var prevT = [];
+  function previewPack(id) {
+    audioInit(); if (!ac) return;
+    if (S.sound === 'off') { toast('Sound is off. Tap the speaker button to turn it on.'); return; }
+    prevT.forEach(clearTimeout); prevT = [];
+    var p = PACKS[id] || PACKS.classic;
+    ['calm', 'mid', 'hot'].forEach(function (h, i) { prevT.push(setTimeout(function () { p.tick(h); }, i * 280)); });
+    prevT.push(setTimeout(function () { p.boom(); }, 950));
   }
 
   /* ---------- wake lock, full screen ---------- */
@@ -378,20 +450,48 @@
       b.addEventListener('click', function () { if (!isOpen('w', id)) { askUnlock('w', id); return; } useWorld(id); closeDialogs(); say(w.name + ' background'); });
       wg.appendChild(b);
     });
+    fillSounds();
   }
+
   function stopNudge() { each('.pickcard.nudge', function (b) { b.classList.remove('nudge'); }); try { localStorage.setItem('bt.picked', '1'); } catch (e) { } }
   try { if (localStorage.getItem('bt.picked')) stopNudge(); } catch (e) { }
   each('[data-switch]', function (b) { b.addEventListener('click', function () { var to = b.getAttribute('data-switch'); fillPickers(); openDlg(to); }); });
   $('pickBomb').addEventListener('click', function () { stopNudge(); fillPickers(); openDlg('dlgBomb'); });
   $('pickWorld').addEventListener('click', function () { stopNudge(); fillPickers(); openDlg('dlgWorld'); });
+  $('pickSound').addEventListener('click', function () { stopNudge(); fillPickers(); openDlg('dlgSound'); });
+  $('packBtn').addEventListener('click', function () { fillPickers(); openDlg('dlgSound'); });
 
   function adSlot(id) { try { if (window.BombAds) window.BombAds.show($(id)); } catch (e) { } }
   function useBomb(id) { var c = A.CHARS[id]; S.bomb = id; if (isOpen('w', c.home)) S.world = c.home; save(); drawWorld(); drawChar(); render(); }
   function useWorld(id) { S.world = id; save(); drawWorld(); }
+  function useSound(id) { S.pack = id; save(); showPack(); }
+  function showPack() { var i = $('pcSoundImg'); if (i) i.src = '/assets/props/' + PACK_INFO[S.pack].icon + '.svg'; var b = $('packBtn'); if (b) b.textContent = PACK_INFO[S.pack].name; }
+  function fillSounds() {
+    var g = $('soundGrid'); if (!g) return; g.textContent = '';
+    PACK_ORDER.forEach(function (id) {
+      var p = PACK_INFO[id], lk = !isOpen('s', id), d = document.createElement('div');
+      d.className = 'spick' + (lk ? ' locked' : '') + (id === S.pack ? ' on' : '');
+      d.innerHTML = '<img src="/assets/props/' + p.icon + '.svg" alt="" width="44" height="44"><span class="sp-t"><b>' + p.name + '</b><small>' + p.line + '</small></span>' +
+        '<button type="button" class="sp-play" aria-label="Play ' + p.name + '">\u25B6</button>' +
+        '<button type="button" class="sp-use">' + (lk ? ICON_LOCK + 'Unlock' : id === S.pack ? '\u2713 In use' : 'Use') + '</button>';
+      d.querySelector('.sp-play').addEventListener('click', function () { previewPack(id); });
+      d.querySelector('.sp-use').addEventListener('click', function () { if (!isOpen('s', id)) { askUnlock('s', id); return; } useSound(id); fillSounds(); say(p.name + ' sound selected'); });
+      g.appendChild(d);
+    });
+  }
   /* Unlock screen: the button is a real link, so the ad opens in a new tab and is never blocked as a pop-up.
      The item unlocks 5 seconds after the ad opens (timed with Date.now, so it also finishes while the visitor is on the ad tab). */
   var pend = null, unlT = 0;
   function askUnlock(kind, id) {
+    if (kind === 's') {
+      pend = { kind: kind, id: id };
+      $('dlgUnlockH').textContent = 'Unlock ' + PACK_INFO[id].name;
+      $('unlPrev').innerHTML = '<img class="unl-snd" src="/assets/props/' + PACK_INFO[id].icon + '.svg" alt="" width="110" height="110">';
+      $('unlSub').textContent = 'Watch a short ad from our sponsor. It opens in a new tab, and the ' + PACK_INFO[id].name + ' sound unlocks on this device for 24 hours.';
+      clearInterval(unlT); $('unlGo').hidden = false; $('unlWait').hidden = true;
+      var alt0 = pickTool(); if (alt0) { $('unlAlt').href = toolHref(alt0, 'unlock'); $('unlAlt').textContent = 'Or unlock free: try the ' + TOOLS[alt0].name; $('unlAlt').hidden = false; } else $('unlAlt').hidden = true;
+      openDlg('dlgUnlock'); adSlot('adUnlock'); return;
+    }
     var isB = kind === 'b', item = isB ? A.CHARS[id] : A.WORLDS[id];
     pend = { kind: kind, id: id };
     $('dlgUnlockH').textContent = 'Unlock ' + item.name;
@@ -413,9 +513,10 @@
       if (left > 0) { $('unlWait').textContent = 'Unlocking in ' + left + '…'; return; }
       clearInterval(unlT);
       if (p.kind === 'b') { grant('b', p.id); grant('w', A.CHARS[p.id].home); useBomb(p.id); }
-      else { grant('w', p.id); useWorld(p.id); }
+      else if (p.kind === 'w') { grant('w', p.id); useWorld(p.id); }
+      else { grant('s', p.id); useSound(p.id); }
       closeDialogs(); markGallery();
-      toast((p.kind === 'b' ? A.CHARS[p.id].name : A.WORLDS[p.id].name) + ' unlocked for 24 hours');
+      toast((p.kind === 'b' ? A.CHARS[p.id].name : p.kind === 'w' ? A.WORLDS[p.id].name : PACK_INFO[p.id].name + ' sound') + ' unlocked for 24 hours');
     }, 250);
   }
   $('unlGo').addEventListener('click', startUnlock);
@@ -632,7 +733,7 @@
 
   /* ---------- boot ---------- */
   fx('init', { scene: scene, stage: stage, charEl: bombBtn, worldEl: worldEl, canvas: $('fx'), getState: function () { return { phase: S.phase, mode: S.mode }; } });
-  drawWorld(true); drawChar(); applyMotion(); markGallery();
+  drawWorld(true); drawChar(); applyMotion(); markGallery(); showPack();
   S.total = S.chosen * 1000; S.left = S.total;
   render();
 })();

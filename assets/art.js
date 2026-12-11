@@ -106,7 +106,7 @@
       });
     }
   };
-  var CHAR_ORDER = ['classic', 'dynamite', 'potato', 'pumpkin', 'ornament', 'cherry', 'robo', 'beach'];
+  var CHAR_ORDER = ['classic', 'dynamite', 'potato', 'pumpkin', 'ornament', 'cherry', 'robo', 'beach', 'disco', 'dice', 'snowball', 'egg', 'clock', 'tooth', 'kettlebell'];
 
   /* ---------------- worlds ---------------- */
   var WORLDS = {};
@@ -166,7 +166,7 @@
     }
   };
   if (root.BombWorlds) Object.keys(root.BombWorlds).forEach(function (id) { WORLDS[id] = root.BombWorlds[id]; });
-  var WORLD_ORDER = ['night', 'classroom', 'space', 'kitchen', 'haunted', 'snowy', 'party', 'beach', 'canyon', 'plain'];
+  var WORLD_ORDER = ['night', 'classroom', 'space', 'kitchen', 'haunted', 'snowy', 'party', 'beach', 'canyon', 'plain', 'newyear', 'gameroom', 'gym', 'bathroom', 'lab'];
 
   root.BombArt = { CHARS: CHARS, CHAR_ORDER: CHAR_ORDER, WORLDS: WORLDS, WORLD_ORDER: WORLD_ORDER, INK: INK };
 })(typeof window !== 'undefined' ? window : globalThis);

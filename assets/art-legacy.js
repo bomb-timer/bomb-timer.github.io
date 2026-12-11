@@ -326,5 +326,5 @@
   };
   var WORLD_ORDER = ['night', 'classroom', 'space', 'kitchen', 'haunted', 'snowy', 'party', 'beach', 'canyon', 'plain'];
 
-  root.BombArtLegacy = { CHARS: CHARS, CHAR_ORDER: CHAR_ORDER, WORLDS: WORLDS, WORLD_ORDER: WORLD_ORDER };
+  root.BombArtLegacy = { CHARS: CHARS, CHAR_ORDER: CHAR_ORDER, WORLDS: WORLDS, WORLD_ORDER: WORLD_ORDER, kit: { shell: shell, SPARK: SPARK } };
 })(typeof window !== 'undefined' ? window : globalThis);

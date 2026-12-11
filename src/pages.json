@@ -2,13 +2,13 @@
  {
   "slug": "",
   "title": "Bomb Timer: Free Online Countdown with a Burning Fuse",
-  "description": "Free online bomb timer with a burning fuse, ticking sound and a cartoon BOOM. Set up to 60 minutes, pick 8 bombs. No sign-up, works offline.",
+  "description": "Free online bomb timer with a burning fuse, ticking sound and a cartoon BOOM. Set up to 60 minutes, pick 15 bombs. No sign-up, works offline.",
   "h1": "Online Bomb Timer with a Burning Fuse",
   "lede": "This bomb timer is a free online countdown: pick a time, press Start, and a cartoon bomb burns its fuse to a BOOM.",
   "sections": [
    {
     "h2": "What can this bomb timer do?",
-    "html": "<p>In one line: a free online bomb countdown timer with a burning fuse, ticking that speeds up, a cartoon explosion, 8 bomb characters, 10 animated worlds and a hidden random fuse for hot potato.</p><ul class=\"glance\"><li><strong>Any time:</strong> presets from 10 seconds to 10 minutes, or custom from 5 seconds to 60 minutes</li><li><strong>Escalating tension:</strong> ticking speeds up at halfway and again in the last 10 seconds, then a big 5-4-3-2-1</li><li><strong>Explosion:</strong> a cartoon BOOM with sound and confetti, then Run again in one tap</li><li><strong>Hidden fuse:</strong> a secret random time for hot potato and pass-the-bomb games</li><li><strong>8 bombs, 10 worlds:</strong> Classic Bomb, Dynamite, Pumpkin, Ornament, Robo Bomb and more, in scenes from Night to Outer Space</li><li><strong>Made for a big screen:</strong> full screen, buttons that hide while it runs, and large digits for projectors and smartboards</li><li><strong>Keyboard:</strong> <kbd>Space</kbd> start/pause, <kbd>R</kbd> reset, <kbd>F</kbd> full screen</li><li><strong>No sign-up:</strong> share links keep your time, and it works offline after the first visit</li></ul>"
+    "html": "<p>In one line: a free online bomb countdown timer with a burning fuse, ticking that speeds up, a cartoon explosion, 15 bomb characters, 15 animated worlds, 9 sound themes and a hidden random fuse for hot potato.</p><ul class=\"glance\"><li><strong>Any time:</strong> presets from 10 seconds to 10 minutes, or custom from 5 seconds to 60 minutes</li><li><strong>Escalating tension:</strong> ticking speeds up at halfway and again in the last 10 seconds, then a big 5-4-3-2-1</li><li><strong>Explosion:</strong> a cartoon BOOM with sound and confetti, then Run again in one tap</li><li><strong>Hidden fuse:</strong> a secret random time for hot potato and pass-the-bomb games</li><li><strong>15 bombs, 15 worlds, 9 sounds:</strong> Classic Bomb, Dynamite, Disco Ball, Egg Bomb, Kettlebell and more, in scenes from Night to Midnight Fireworks</li><li><strong>Made for a big screen:</strong> full screen, buttons that hide while it runs, and large digits for projectors and smartboards</li><li><strong>Keyboard:</strong> <kbd>Space</kbd> start/pause, <kbd>R</kbd> reset, <kbd>F</kbd> full screen</li><li><strong>No sign-up:</strong> share links keep your time, and it works offline after the first visit</li></ul>"
    },
    {
     "h2": "How does the bomb timer work?",
@@ -28,7 +28,7 @@
    },
    {
     "h2": "Which bombs and backgrounds can I choose?",
-    "html": "<p>You can choose from 8 cartoon bombs and 10 animated worlds. Classic Bomb is ready from the start, and each of the others unlocks for 24 hours after a short ad. Any bomb can go in any world.</p><p>The bombs are Classic Bomb, Dynamite (a bundle of TNT sticks), Hot Potato, Pumpkin, Ornament (a Christmas bauble), Cherry Bomb, Robo Bomb and Beach Ball. Each has a face that follows the clock: calm early on, nervous after halfway, and panicking in the final 10 seconds. The worlds are Night, Classroom, Outer Space, Kitchen, Haunted House, Snowy Village, Party, Beach, Desert Canyon and Plain. Every bomb has a home world, but a Pumpkin floating in Outer Space works fine.</p>"
+    "html": "<p>You can choose from 15 cartoon bombs, 15 animated worlds and 9 sound themes. Classic Bomb is ready from the start, and each of the others unlocks for 24 hours after a short ad. Any bomb can go in any world.</p><p>The bombs are Classic Bomb, Dynamite (a bundle of TNT sticks), Hot Potato, Pumpkin, Ornament (a Christmas bauble), Cherry Bomb, Robo Bomb and Beach Ball. Each has a face that follows the clock: calm early on, nervous after halfway, and panicking in the final 10 seconds. The worlds are Night, Classroom, Outer Space, Kitchen, Haunted House, Snowy Village, Party, Beach, Desert Canyon and Plain. Every bomb has a home world, but a Pumpkin floating in Outer Space works fine.</p>"
    },
    {
     "h2": "Where can I use a bomb countdown timer?",
@@ -54,7 +54,7 @@
    },
    {
     "q": "Can I use a different bomb or background?",
-    "a": "Yes. All 8 bombs and all 10 worlds are free, and any bomb can go in any world."
+    "a": "Yes. Any bomb can go in any world. Classic Bomb and the Night world are always free, each themed page includes its own bomb and world, and the others unlock for 24 hours after a short ad."
    },
    {
     "q": "Is the bomb timer really free?",
@@ -138,7 +138,7 @@
    },
    {
     "h2": "Which bomb suits a 15 second game?",
-    "html": "<p>Any of the 8 bombs works for a 15 second game. Classic Bomb is ready to go, and the others unlock after a short ad. Picking one per game helps players tell games apart at a glance.</p><p>The Cherry Bomb feels right for a fast party round. The Robo Bomb in the Outer Space world suits a science lesson, and the Dynamite bundle in the Desert Canyon world fits a Wild West game night. Your choice is remembered on your device, so the next game opens with the same bomb.</p>"
+    "html": "<p>Any of the 15 bombs works for a 15 second game. Classic Bomb is ready to go, and the others unlock after a short ad. Picking one per game helps players tell games apart at a glance.</p><p>The Cherry Bomb feels right for a fast party round. The Robo Bomb in the Outer Space world suits a science lesson, and the Dynamite bundle in the Desert Canyon world fits a Wild West game night. Your choice is remembered on your device, so the next game opens with the same bomb.</p>"
    },
    {
     "h2": "How do I get back to 15 seconds?",
@@ -224,7 +224,7 @@
    },
    {
     "h2": "How do I get back to 45 seconds?",
-    "html": "<p>Reload this page or choose <strong>Custom</strong> and enter 0:45. Forty-five seconds is not one of the preset chips.</p><p>Forty-five seconds also makes a good getting-ready race for kids on school mornings. Start the bomb, and shoes, coat and backpack need to be on before it blows. Most kids can manage it, and the shaking bomb in the last ten seconds adds just enough urgency without making anyone late.</p><p>The timer also remembers your last time, bomb, world and sound on your device, so a workout set to 0:45 today starts at 0:45 tomorrow. If you like a theme while training, the Beach Ball in the Beach world or the Robo Bomb in Outer Space are fun picks, and every bomb is free.</p>"
+    "html": "<p>Reload this page or choose <strong>Custom</strong> and enter 0:45. Forty-five seconds is not one of the preset chips.</p><p>Forty-five seconds also makes a good getting-ready race for kids on school mornings. Start the bomb, and shoes, coat and backpack need to be on before it blows. Most kids can manage it, and the shaking bomb in the last ten seconds adds just enough urgency without making anyone late.</p><p>The timer also remembers your last time, bomb, world and sound on your device, so a workout set to 0:45 today starts at 0:45 tomorrow. If you like a theme while training, the Kettlebell in the Gym or the Beach Ball in the Beach world are fun picks; the <a href=\"/workout-timer/\">workout timer</a> loads the Kettlebell for free.</p>"
    }
   ],
   "faqs": [
@@ -294,7 +294,7 @@
   "sections": [
    {
     "h2": "What is a 2 minute bomb timer good for?",
-    "html": "<p>A 2 minute bomb timer suits short daily routines like brushing teeth, meeting updates and quick speeches. Two minutes feels short to adults and long to kids, which is why a visible fuse helps.</p><p>This page loads 2:00, and the 2:00 chip brings it back any time. Popular uses:</p><ul><li><strong>Tooth brushing:</strong> dentists usually suggest brushing for two minutes. Kids can brush until the bang instead of stopping after twenty seconds.</li><li><strong>Stand-up updates:</strong> give each person in a team meeting two minutes to share progress and blockers.</li><li><strong>Short speeches:</strong> a toast, a show-and-tell, or a book report summary.</li><li><strong>Warning before leaving:</strong> \"Two more minutes at the park\" lands better when kids can see the fuse.</li><li><strong>Laundry sorting race:</strong> lights, darks and towels in separate piles before it blows.</li></ul><p>For brushing teeth, the <a href=\"/toothbrush-timer/\">toothbrush timer</a> loads two minutes with a Robo Bomb in outer space.</p>"
+    "html": "<p>A 2 minute bomb timer suits short daily routines like brushing teeth, meeting updates and quick speeches. Two minutes feels short to adults and long to kids, which is why a visible fuse helps.</p><p>This page loads 2:00, and the 2:00 chip brings it back any time. Popular uses:</p><ul><li><strong>Tooth brushing:</strong> dentists usually suggest brushing for two minutes. Kids can brush until the bang instead of stopping after twenty seconds.</li><li><strong>Stand-up updates:</strong> give each person in a team meeting two minutes to share progress and blockers.</li><li><strong>Short speeches:</strong> a toast, a show-and-tell, or a book report summary.</li><li><strong>Warning before leaving:</strong> \"Two more minutes at the park\" lands better when kids can see the fuse.</li><li><strong>Laundry sorting race:</strong> lights, darks and towels in separate piles before it blows.</li></ul><p>For brushing teeth, the <a href=\"/toothbrush-timer/\">toothbrush timer</a> loads two minutes with a Tooth Bomb in a cartoon bathroom.</p>"
    },
    {
     "h2": "How to brush teeth with a bomb timer 2 minutes long",
@@ -461,7 +461,7 @@
    },
    {
     "q": "Which bomb should I use for a 5 minute timer in class?",
-    "a": "Any of the 8 bombs works. Keeping one bomb for work time and another for breaks helps students tell them apart."
+    "a": "Any of the 15 bombs works. Keeping one bomb for work time and another for breaks helps students tell them apart."
    }
   ]
  },
@@ -568,7 +568,7 @@
    },
    {
     "h2": "How to set up a 10 minute timer",
-    "html": "<p>Open this page and press Start. The 10 minute timer is already loaded, so there is nothing to type.</p><ol><li>Pick a bomb and a world if you want a change. Any of the 8 bombs and 10 worlds can be unlocked for 24 hours with a short ad.</li><li>Choose a sound level. Soft suits reading time, and loud suits a gym or a busy kitchen.</li><li>Press <kbd>F</kbd> or the full screen button if the timer goes on a projector or TV.</li><li>Press <strong>Start</strong>, tap the bomb, or press <kbd>Space</kbd>.</li><li>At the bang, press <strong>Run again</strong> for another ten minutes or <strong>Change time</strong> for something new.</li></ol>"
+    "html": "<p>Open this page and press Start. The 10 minute timer is already loaded, so there is nothing to type.</p><ol><li>Pick a bomb and a world if you want a change. Any of the 15 bombs and 15 worlds can be unlocked for 24 hours with a short ad.</li><li>Choose a sound level. Soft suits reading time, and loud suits a gym or a busy kitchen.</li><li>Press <kbd>F</kbd> or the full screen button if the timer goes on a projector or TV.</li><li>Press <strong>Start</strong>, tap the bomb, or press <kbd>Space</kbd>.</li><li>At the bang, press <strong>Run again</strong> for another ten minutes or <strong>Change time</strong> for something new.</li></ol>"
    },
    {
     "h2": "How the bomb timer 10 minutes long paces a group",
@@ -846,7 +846,7 @@
    },
    {
     "h2": "Can you change the time or the background?",
-    "html": "<p>Yes. The preset chips, Custom times from 5 seconds to 60 minutes, and the -30 s and +30 s buttons all work with the Dynamite character. You can also move it to any of the 10 worlds.</p><p>Dynamite in the Haunted House makes a good spooky mix for the <a href=\"/halloween-timer/\">Halloween timer</a>. If the shaking is too much for some viewers, turn on the Motion switch. Lite mode keeps older devices running smoothly, and sound can be loud, soft or off.</p>"
+    "html": "<p>Yes. The preset chips, Custom times from 5 seconds to 60 minutes, and the -30 s and +30 s buttons all work with the Dynamite character. You can also move it to any of the 15 worlds.</p><p>Dynamite in the Haunted House makes a good spooky mix for the <a href=\"/halloween-timer/\">Halloween timer</a>. If the shaking is too much for some viewers, turn on the Motion switch. Lite mode keeps older devices running smoothly, and sound can be loud, soft or off.</p>"
    }
   ],
   "faqs": [
@@ -958,7 +958,7 @@
    },
    {
     "q": "Which background works best for a tidy up timer?",
-    "a": "The page loads the Classroom world, but any of the 10 worlds works. Kids often like picking their own."
+    "a": "The page loads the Classroom world, but any of the 15 worlds works. Kids often like picking their own."
    }
   ]
  },
@@ -1095,7 +1095,7 @@
    },
    {
     "q": "Which background does the minute to win it timer use?",
-    "a": "It loads the Party world. You can switch to any of the 10 worlds and any of the 8 bombs at no cost."
+    "a": "It loads the Cherry Bomb in the Party world, both free on this page. Other bombs and worlds unlock for 24 hours after a short ad."
    },
    {
     "q": "Can I show the 60 second countdown on a TV?",
@@ -1142,7 +1142,7 @@
    },
    {
     "q": "Can I put a different bomb in the Haunted House?",
-    "a": "Yes. Any of the 8 bombs can go in any of the 10 worlds."
+    "a": "Yes. Any of the 15 bombs can go in any of the 15 worlds."
    },
    {
     "q": "How do I play a Halloween game where nobody knows when the pumpkin will blow?",
@@ -1200,7 +1200,7 @@
  {
   "slug": "new-years-countdown-timer",
   "title": "New Year Countdown Timer: Bomb Countdown to Midnight",
-  "description": "Free New Year countdown timer that counts down to midnight in the last hour of the year, with a cherry bomb, party lights and a BOOM at 12.",
+  "description": "Free New Year countdown timer that counts down to midnight in the last hour of the year, with a Disco Ball bomb, fireworks and a BOOM at 12.",
   "h1": "New Year Countdown Timer to Midnight",
   "lede": "This New Year countdown timer counts down to midnight: open it in the last hour of the year and it sets itself to the exact time left.",
   "sections": [
@@ -1253,7 +1253,7 @@
   "sections": [
    {
     "h2": "What can a game timer do for your game night?",
-    "html": "<p>A timer keeps turns short, settles arguments about who is taking too long and adds pressure that makes simple games exciting. This one loads one minute with the Robo Bomb in Outer Space, and you can set anything from 5 seconds to 60 minutes.</p><p>Everyone can see time running out without reading numbers: the fuse burns down, the display turns from green to amber to red, and the ticking speeds up at the halfway point and again in the last 10 seconds.</p>"
+    "html": "<p>A timer keeps turns short, settles arguments about who is taking too long and adds pressure that makes simple games exciting. This one loads one minute with the Dice Bomb in the Game Night world, and you can set anything from 5 seconds to 60 minutes.</p><p>Everyone can see time running out without reading numbers: the fuse burns down, the display turns from green to amber to red, and the ticking speeds up at the halfway point and again in the last 10 seconds.</p>"
    },
    {
     "h2": "Good time limits for common games",
@@ -1390,7 +1390,7 @@
   "title": "Winter Timer: Snowy Bomb Countdown for Games and Class",
   "description": "Free winter timer with a bomb in a snowy village for indoor recess, snow day games, cocoa breaks and classroom countdowns. No sign-up, works offline.",
   "h1": "Winter Timer with a Snowy Village",
-  "lede": "This winter timer counts down games and activities with the Classic Bomb in a snowy village, starting at five minutes.",
+  "lede": "This winter timer counts down games and activities with a Snowball bomb in a snowy village, starting at five minutes.",
   "sections": [
    {
     "h2": "What does the winter timer do?",
@@ -1416,7 +1416,7 @@
   "faqs": [
    {
     "q": "Is the winter timer the same as the Christmas timer?",
-    "a": "Both use the Snowy Village world. The winter timer uses the Classic Bomb and suits any cold-weather day, while the Christmas timer uses the Ornament bomb."
+    "a": "Both use the Snowy Village world. The winter timer uses the Snowball bomb and suits any cold-weather day, while the Christmas timer uses the Ornament bomb."
    },
    {
     "q": "Can I use the winter timer for indoor recess?",
@@ -1576,9 +1576,9 @@
  {
   "slug": "toothbrush-timer",
   "title": "Toothbrush Timer: 2 Minute Bomb Countdown for Kids",
-  "description": "Free 2 minute toothbrush timer for kids with a Robo Bomb in outer space. Brush each quarter of the mouth for 30 seconds, then enjoy the cartoon BOOM.",
+  "description": "Free 2 minute toothbrush timer for kids with a Tooth Bomb in a cartoon bathroom. Brush each quarter of the mouth for 30 seconds before the BOOM.",
   "h1": "Toothbrush Timer for Kids: Brush for 2 Minutes",
-  "lede": "This toothbrush timer counts down two minutes with a Robo Bomb in outer space, so kids brush for the full time.",
+  "lede": "This toothbrush timer counts down two minutes with a Tooth Bomb in a cartoon bathroom, so kids brush for the full time.",
   "sections": [
    {
     "h2": "Why brush for two minutes?",
@@ -1590,7 +1590,7 @@
    },
    {
     "h2": "Making brushing fun",
-    "html": "<p>Let your child choose the bomb and the world before each brush. Some children like racing the bomb, others like watching the robot's face go from calm to panic. Either way, they keep brushing until the bang.</p>"
+    "html": "<p>Let your child choose the bomb and the world before each brush. Some children like racing the bomb, others like watching the tooth's face go from calm to panic. Either way, they keep brushing until the bang.</p>"
    },
    {
     "h2": "Using the timer in the bathroom",
@@ -1623,13 +1623,13 @@
  {
   "slug": "workout-timer",
   "title": "Workout Timer: Bomb Countdown for Planks and Circuits",
-  "description": "Free workout timer with a dynamite bomb for planks, wall sits and circuit stations. Set 10 seconds to 60 minutes, add 30 s on the fly, full screen.",
+  "description": "Free workout timer with a kettlebell bomb for planks, wall sits and circuit stations. Set 10 seconds to 60 minutes, add 30 s on the fly, full screen.",
   "h1": "Workout Timer for Planks and Circuits",
-  "lede": "This workout timer counts down planks, holds and circuit stations with a stick of dynamite, starting at one minute.",
+  "lede": "This workout timer counts down planks, holds and circuit stations with a Kettlebell bomb in the Gym, starting at one minute.",
   "sections": [
    {
     "h2": "Using the bomb as a workout timer",
-    "html": "<p>The workout timer is a single countdown: set the length of one effort, press Start and work until the dynamite blows. For the next round or the next station, press <strong>Run again</strong>. It does not switch between work and rest by itself, so it suits holds and stations better than fast interval sets.</p>"
+    "html": "<p>The workout timer is a single countdown: set the length of one effort, press Start and work until the kettlebell blows. For the next round or the next station, press <strong>Run again</strong>. It does not switch between work and rest by itself, so it suits holds and stations better than fast interval sets.</p>"
    },
    {
     "h2": "Plank timer",
@@ -1706,7 +1706,7 @@
    },
    {
     "q": "What are the worlds?",
-    "a": "Worlds are the 10 animated backgrounds: Night, Classroom, Outer Space, Kitchen, Haunted House, Snowy Village, Party, Beach, Desert Canyon and Plain. Any bomb can go in any world."
+    "a": "Worlds are the 15 animated backgrounds: Night, Classroom, Outer Space, Kitchen, Haunted House, Snowy Village, Party, Beach, Desert Canyon, Plain, Midnight Fireworks, Game Night, Gym, Bathroom and Secret Lab. Any bomb can go in any world."
    },
    {
     "q": "Does the bomb timer work offline?",

@@ -4,7 +4,7 @@
 
 Key facts:
 - Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad. Ads appear below the timer. English only.
-- 8 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball) and 10 animated backgrounds.
+- 15 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball, Disco Ball, Dice Bomb, Snowball, Egg Bomb, Alarm Clock, Tooth Bomb, Kettlebell), 15 animated backgrounds and 9 sound themes.
 - Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.
 - Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.
 - Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed, other languages.
