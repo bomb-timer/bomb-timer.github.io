@@ -66,3 +66,15 @@ https://bomb-timer.github.io/fr/minuteur-5-minutes/
 https://bomb-timer.github.io/fr/minuteur-10-minutes/
 https://bomb-timer.github.io/fr/patate-chaude/
 https://bomb-timer.github.io/fr/compte-a-rebours-nouvel-an/
+https://bomb-timer.github.io/it/
+https://bomb-timer.github.io/it/timer-1-minuto/
+https://bomb-timer.github.io/it/timer-5-minuti/
+https://bomb-timer.github.io/it/timer-10-minuti/
+https://bomb-timer.github.io/it/patata-bollente/
+https://bomb-timer.github.io/it/conto-alla-rovescia-capodanno/
+https://bomb-timer.github.io/ru/
+https://bomb-timer.github.io/ru/taimer-1-minuta/
+https://bomb-timer.github.io/ru/taimer-5-minut/
+https://bomb-timer.github.io/ru/taimer-10-minut/
+https://bomb-timer.github.io/ru/goryachaya-kartoshka/
+https://bomb-timer.github.io/ru/obratnyj-otschet-novyj-god/
