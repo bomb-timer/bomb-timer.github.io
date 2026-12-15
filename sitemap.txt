@@ -4,6 +4,7 @@ https://bomb-timer.github.io/15-second-bomb-timer/
 https://bomb-timer.github.io/30-second-bomb-timer/
 https://bomb-timer.github.io/45-second-bomb-timer/
 https://bomb-timer.github.io/1-minute-bomb-timer/
+https://bomb-timer.github.io/1-minute-30-second-bomb-timer/
 https://bomb-timer.github.io/2-minute-bomb-timer/
 https://bomb-timer.github.io/3-minute-bomb-timer/
 https://bomb-timer.github.io/4-minute-bomb-timer/
