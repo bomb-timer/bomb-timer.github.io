@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /src/
+Disallow: /docs/
+
+Sitemap: https://bomb-timer.github.io/sitemap.xml
+Sitemap: https://bomb-timer.github.io/sitemap.txt

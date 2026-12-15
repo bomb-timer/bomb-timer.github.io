@@ -1,0 +1,88 @@
+# Bomb Timer
+
+> A free online bomb timer at https://bomb-timer.github.io/ by Pass and Play Games. A cartoon bomb with a burning fuse counts down any time from 5 seconds to 60 minutes and explodes with sound at zero. Hidden fuse mode picks a random secret time for pass-the-bomb and hot potato games.
+
+Key facts:
+- Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad. Ads appear below the timer. English, with Spanish, German, Brazilian Portuguese and French pages.
+- 15 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball, Disco Ball, Dice Bomb, Snowball, Egg Bomb, Alarm Clock, Tooth Bomb, Kettlebell), 15 animated backgrounds and 9 sound themes.
+- Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.
+- Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.
+- Not offered: accounts, multiplayer sync between devices, alarms that ring when the browser is closed.
+
+## Timer lengths
+- [10 Second Bomb Timer](https://bomb-timer.github.io/10-second-bomb-timer/)
+- [15 Second Bomb Timer](https://bomb-timer.github.io/15-second-bomb-timer/)
+- [30 Second Bomb Timer](https://bomb-timer.github.io/30-second-bomb-timer/)
+- [45 Second Bomb Timer](https://bomb-timer.github.io/45-second-bomb-timer/)
+- [1 Minute Bomb Timer](https://bomb-timer.github.io/1-minute-bomb-timer/)
+- [2 Minute Bomb Timer](https://bomb-timer.github.io/2-minute-bomb-timer/)
+- [3 Minute Bomb Timer](https://bomb-timer.github.io/3-minute-bomb-timer/)
+- [4 Minute Bomb Timer](https://bomb-timer.github.io/4-minute-bomb-timer/)
+- [5 Minute Bomb Timer](https://bomb-timer.github.io/5-minute-bomb-timer/)
+- [6 Minute Bomb Timer](https://bomb-timer.github.io/6-minute-bomb-timer/)
+- [8 Minute Bomb Timer](https://bomb-timer.github.io/8-minute-bomb-timer/)
+- [10 Minute Bomb Timer](https://bomb-timer.github.io/10-minute-bomb-timer/)
+- [15 Minute Bomb Timer](https://bomb-timer.github.io/15-minute-bomb-timer/)
+- [20 Minute Bomb Timer](https://bomb-timer.github.io/20-minute-bomb-timer/)
+- [30 Minute Bomb Timer](https://bomb-timer.github.io/30-minute-bomb-timer/)
+- [1 Hour Bomb Timer](https://bomb-timer.github.io/1-hour-bomb-timer/)
+
+## Themed and activity timers
+- [Hot Potato Timer](https://bomb-timer.github.io/hot-potato-timer/)
+- [Dynamite Timer](https://bomb-timer.github.io/dynamite-timer/)
+- [Classroom Timer with a Visual Fuse](https://bomb-timer.github.io/classroom-timer/)
+- [Clean Up Timer](https://bomb-timer.github.io/cleanup-timer/)
+- [Quiz Timer for Trivia and Class Reviews](https://bomb-timer.github.io/quiz-timer/)
+- [Transition Timer for Class and Home](https://bomb-timer.github.io/transition-timer/)
+- [Minute to Win It Timer for Party Games](https://bomb-timer.github.io/minute-to-win-it-timer/)
+- [Halloween Timer with a Pumpkin Bomb](https://bomb-timer.github.io/halloween-timer/)
+- [Christmas Timer with an Ornament Bomb](https://bomb-timer.github.io/christmas-timer/)
+- [New Year Countdown Timer to Midnight](https://bomb-timer.github.io/new-years-countdown-timer/)
+- [Game Timer for Board Games and Party Games](https://bomb-timer.github.io/game-timer/)
+- [Party Timer for Games and Birthday Parties](https://bomb-timer.github.io/party-timer/)
+- [Summer Timer with a Beach Ball Bomb](https://bomb-timer.github.io/summer-timer/)
+- [Winter Timer with a Snowy Village](https://bomb-timer.github.io/winter-timer/)
+- [Kitchen Timer with a Hot Potato Bomb](https://bomb-timer.github.io/kitchen-timer/)
+- [Egg Timer for Soft and Hard Boiled Eggs](https://bomb-timer.github.io/egg-timer/)
+- [Time Bomb Timer with Ticking and a Burning Fuse](https://bomb-timer.github.io/time-bomb-timer/)
+- [Toothbrush Timer for Kids: Brush for 2 Minutes](https://bomb-timer.github.io/toothbrush-timer/)
+- [Workout Timer for Planks and Circuits](https://bomb-timer.github.io/workout-timer/)
+
+## Other languages
+- [Temporizador bomba online con mecha encendida](https://bomb-timer.github.io/es/) (Español)
+- [Temporizador 1 minuto con bomba](https://bomb-timer.github.io/es/temporizador-1-minuto/) (Español)
+- [Temporizador 5 minutos con bomba y mecha](https://bomb-timer.github.io/es/temporizador-5-minutos/) (Español)
+- [Temporizador 10 minutos con bomba](https://bomb-timer.github.io/es/temporizador-10-minutos/) (Español)
+- [Papa caliente: el juego de la bomba con tiempo secreto](https://bomb-timer.github.io/es/papa-caliente/) (Español)
+- [Cuenta regresiva de Año Nuevo hasta la medianoche](https://bomb-timer.github.io/es/cuenta-regresiva-ano-nuevo/) (Español)
+- [Timer Bombe: Countdown mit brennender Lunte](https://bomb-timer.github.io/de/) (Deutsch)
+- [Timer 1 Minute mit Bombe](https://bomb-timer.github.io/de/timer-1-minute/) (Deutsch)
+- [Timer 2 Minuten mit Bombe](https://bomb-timer.github.io/de/timer-2-minuten/) (Deutsch)
+- [Timer 3 Minuten mit Bombe](https://bomb-timer.github.io/de/timer-3-minuten/) (Deutsch)
+- [Timer 5 Minuten mit Bombe](https://bomb-timer.github.io/de/timer-5-minuten/) (Deutsch)
+- [Timer 10 Minuten mit Bombe](https://bomb-timer.github.io/de/timer-10-minuten/) (Deutsch)
+- [Heiße Kartoffel Spiel mit Bomben-Timer](https://bomb-timer.github.io/de/heisse-kartoffel/) (Deutsch)
+- [Silvester Countdown bis Mitternacht](https://bomb-timer.github.io/de/silvester-countdown/) (Deutsch)
+- [Cronômetro Bomba Online com Pavio Aceso](https://bomb-timer.github.io/pt/) (Português)
+- [Timer 1 Minuto com Bomba](https://bomb-timer.github.io/pt/timer-1-minuto/) (Português)
+- [Timer 5 Minutos com Bomba](https://bomb-timer.github.io/pt/timer-5-minutos/) (Português)
+- [Timer 10 Minutos com Bomba](https://bomb-timer.github.io/pt/timer-10-minutos/) (Português)
+- [Batata Quente: Jogo da Bomba Online](https://bomb-timer.github.io/pt/batata-quente/) (Português)
+- [Contagem Regressiva Ano Novo até a Meia-Noite](https://bomb-timer.github.io/pt/contagem-regressiva-ano-novo/) (Português)
+- [Minuteur bombe en ligne avec une mèche qui brûle](https://bomb-timer.github.io/fr/) (Français)
+- [Minuteur 1 minute avec une bombe](https://bomb-timer.github.io/fr/minuteur-1-minute/) (Français)
+- [Minuteur 5 minutes avec une bombe](https://bomb-timer.github.io/fr/minuteur-5-minutes/) (Français)
+- [Minuteur 10 minutes avec une bombe](https://bomb-timer.github.io/fr/minuteur-10-minutes/) (Français)
+- [Jeu patate chaude : la bombe à mèche cachée](https://bomb-timer.github.io/fr/patate-chaude/) (Français)
+- [Compte à rebours nouvel an jusqu'à minuit](https://bomb-timer.github.io/fr/compte-a-rebours-nouvel-an/) (Français)
+
+## Help
+- [FAQ](https://bomb-timer.github.io/faq/)
+- [About](https://bomb-timer.github.io/about/)
+
+## Related
+- [Pass and Play Games](https://passandplaygames.com/): free board and party games for one shared phone
+- [Bomb timer on Pass and Play Games](https://passandplaygames.com/tools/bomb-timer): the newer version, with timers up to 2 hours, a random mode and phone vibration
+- [Hot Potato word game](https://passandplaygames.com/hot-potato)
+- [Chess Pass and Play](https://chess.passandplaygames.com/): chess for two players on one device
+- [Checkers Pass & Play](https://checkers-pass-and-play.netlify.app/): free two-player checkers

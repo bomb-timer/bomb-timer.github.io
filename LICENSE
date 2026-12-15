@@ -1,0 +1,11 @@
+Copyright (c) 2026 Bomb Timer (https://bomb-timer.github.io/). All rights reserved.
+
+This repository contains the published files of the Bomb Timer website so that
+GitHub Pages can serve them. Publishing them here does not grant any licence.
+
+You may use the website at https://bomb-timer.github.io/ for free. You may not
+copy, modify, republish, mirror or redistribute its code, text, bomb characters,
+backgrounds or other artwork, in whole or in part, without written permission.
+
+Third-party components keep their own licences; see assets/CREDITS.md and the
+licence files in assets/vendor/.
