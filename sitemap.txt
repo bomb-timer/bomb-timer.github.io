@@ -35,6 +35,15 @@ https://bomb-timer.github.io/egg-timer/
 https://bomb-timer.github.io/time-bomb-timer/
 https://bomb-timer.github.io/toothbrush-timer/
 https://bomb-timer.github.io/workout-timer/
+https://bomb-timer.github.io/word-bomb-game/
+https://bomb-timer.github.io/categories-game/
+https://bomb-timer.github.io/classroom-review-game/
+https://bomb-timer.github.io/10-second-challenge/
+https://bomb-timer.github.io/defuse-the-bomb-game/
+https://bomb-timer.github.io/daily-bomb/
+https://bomb-timer.github.io/valentines-timer/
+https://bomb-timer.github.io/easter-timer/
+https://bomb-timer.github.io/thanksgiving-timer/
 https://bomb-timer.github.io/faq/
 https://bomb-timer.github.io/about/
 https://bomb-timer.github.io/contact/

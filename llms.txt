@@ -48,6 +48,9 @@ Key facts:
 - [Time Bomb Timer with Ticking and a Burning Fuse](https://bomb-timer.github.io/time-bomb-timer/)
 - [Toothbrush Timer for Kids: Brush for 2 Minutes](https://bomb-timer.github.io/toothbrush-timer/)
 - [Workout Timer for Planks and Circuits](https://bomb-timer.github.io/workout-timer/)
+- [Valentine's Day Timer with a Cherry Bomb](https://bomb-timer.github.io/valentines-timer/)
+- [Easter Timer with an Egg Bomb](https://bomb-timer.github.io/easter-timer/)
+- [Thanksgiving Timer with a Hot Potato](https://bomb-timer.github.io/thanksgiving-timer/)
 
 ## Other languages
 - [Temporizador bomba online con mecha encendida](https://bomb-timer.github.io/es/) (Español)
