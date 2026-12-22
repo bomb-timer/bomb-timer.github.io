@@ -3,7 +3,7 @@
 > A free online bomb timer at https://bomb-timer.github.io/ by Pass and Play Games. A cartoon bomb with a burning fuse counts down any time from 5 seconds to 60 minutes and explodes with sound at zero. Hidden fuse mode picks a random secret time for pass-the-bomb and hot potato games.
 
 Key facts:
-- Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad. Ads appear below the timer. English, with Spanish, German, Brazilian Portuguese, French, Italian and Russian pages.
+- Free to use, no sign-up. Classic Bomb is always unlocked; other bombs and worlds unlock for 24 hours after a short ad that the visitor chooses to watch. Timer pages show no banner ads. English, with Spanish, German, Brazilian Portuguese, French, Italian and Russian pages.
 - 15 bomb characters (Classic Bomb, Dynamite, Hot Potato, Pumpkin, Ornament, Cherry Bomb, Robo Bomb, Beach Ball, Disco Ball, Dice Bomb, Snowball, Egg Bomb, Alarm Clock, Tooth Bomb, Kettlebell), 15 animated backgrounds and 10 sound themes (including tidy-up music).
 - Presets 0:10 to 10:00, custom 0:05 to 60:00, +/-30 s while running, sound loud/soft/off, full screen, motion and lite settings.
 - Share links carry the time (?t=120), bomb and world. Works offline after the first visit and can be added to the home screen.
@@ -91,6 +91,10 @@ Key facts:
 - [Таймер 10 минут с бомбой](https://bomb-timer.github.io/ru/taimer-10-minut/) (Русский)
 - [Горячая картошка: игра с бомбой и секретным временем](https://bomb-timer.github.io/ru/goryachaya-kartoshka/) (Русский)
 - [Обратный отсчёт до Нового года до полуночи](https://bomb-timer.github.io/ru/obratnyj-otschet-novyj-god/) (Русский)
+
+## Guides
+- [How to Play Hot Potato](https://bomb-timer.github.io/how-to-play-hot-potato/): Hot potato rules for groups and kids: setup, passing, lives, forfeits and 8 bomb games you can play with one phone. Works without music.
+- [Bomb Timer for Kids](https://bomb-timer.github.io/bomb-timer-for-kids/): How to use a bomb timer with kids: which length fits which task, routines for teeth, tidying and screens, quiet settings and classroom games.
 
 ## Help
 - [FAQ](https://bomb-timer.github.io/faq/)
