@@ -46,6 +46,7 @@ Key facts:
 - [Kitchen Timer with a Hot Potato Bomb](https://bomb-timer.github.io/kitchen-timer/)
 - [Egg Timer for Soft and Hard Boiled Eggs](https://bomb-timer.github.io/egg-timer/)
 - [Time Bomb Timer with Ticking and a Burning Fuse](https://bomb-timer.github.io/time-bomb-timer/)
+- [Bomb Timer Sound Effects](https://bomb-timer.github.io/bomb-timer-sound-effects/)
 - [Toothbrush Timer for Kids: Brush for 2 Minutes](https://bomb-timer.github.io/toothbrush-timer/)
 - [Workout Timer for Planks and Circuits](https://bomb-timer.github.io/workout-timer/)
 - [Valentine's Day Timer with a Cherry Bomb](https://bomb-timer.github.io/valentines-timer/)

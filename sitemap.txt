@@ -33,6 +33,7 @@ https://bomb-timer.github.io/winter-timer/
 https://bomb-timer.github.io/kitchen-timer/
 https://bomb-timer.github.io/egg-timer/
 https://bomb-timer.github.io/time-bomb-timer/
+https://bomb-timer.github.io/bomb-timer-sound-effects/
 https://bomb-timer.github.io/toothbrush-timer/
 https://bomb-timer.github.io/workout-timer/
 https://bomb-timer.github.io/word-bomb-game/
